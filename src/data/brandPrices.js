@@ -11,41 +11,16 @@
  * which always wins when present.
  */
 import { allProducts } from './products';
+import { DUPLICATE_IMAGE_FILES_BY_FOLDER } from './galleryImageIndex';
+import { FOLDER_BY_BRAND_ID } from './brandFolders';
+
+export { FOLDER_BY_BRAND_ID };
 
 const BRAND_IMAGE_CONTEXT = require.context(
   '../../image/Perfume brands',
   true,
   /\.(?:png|jpe?g|webp)$/i
 );
-
-export const FOLDER_BY_BRAND_ID = {
-  afnan: 'Afnan',
-  'al-majed-oud': 'Al Majed Oud',
-  assaf: 'Assaf',
-  ibraq: 'Ibraq',
-  'jean-antoine': 'Jean Antoine',
-  match: 'Match',
-  rasasi: 'Rasasi',
-  reef: 'Reef',
-  lattafa: 'Lattafa',
-  'al-qurashi': 'Abdul Samad Al Qurashi',
-  'al-mas': 'Al Mas Perfumes',
-  'dkhoon-emirates': 'Dkhoon Emirates',
-  amarah: 'Amarah',
-  Laverne: 'Laverne',
-  laverne: 'Laverne',
-  lador: "L'ador",
-  lithioo: 'Lithioo',
-  'arabian-oud': 'Arabian Oud',
-  armaf: 'Armaf',
-  'al-khitam': 'Al Khitam',
-  irth: 'Irth',
-  jadayel: 'Jadayel',
-  'lady-sukoon': 'Lady Sukoon',
-  prestige: 'Prestige',
-  'laura-mars': 'Laura Mars',
-  other: 'Other',
-};
 
 const ASSAF_PRICE_BY_NAME = {
   'assaf arrogate pink rose': 2700,
@@ -237,28 +212,96 @@ const getPriceForProduct = (fileName, basePrice = null) => {
   return mappedPrice || directPrice || basePrice || null;
 };
 
+const scoreGalleryName = (name) => {
+  const text = String(name || '');
+  const words = text.split(/\s+/).filter(Boolean);
+  let score = 0;
+  if (/[\u0600-\u06FF]/.test(text)) score += 20;
+  score += Math.min(words.length, 6);
+  if (text.length <= 50) score += 6;
+  if (text.length > 80) score -= 10;
+  if (!/\s/.test(text) && /[-_]/.test(text)) score -= 6;
+  if (/\bby\b|\bfrom\b/i.test(text)) score += 3;
+  return score;
+};
+
 export const getBrandGalleryProducts = (brandId) => {
   const folder = FOLDER_BY_BRAND_ID[brandId];
   if (!folder) return [];
 
-  const grouped = BRAND_IMAGE_CONTEXT.keys()
+  const filePaths = BRAND_IMAGE_CONTEXT.keys()
     .filter((filePath) => filePath.startsWith(`./${folder}/`))
-    .sort((a, b) => a.localeCompare(b, undefined, { numeric: true }))
-    .reduce((products, filePath) => {
-      const fileName = filePath.split('/').pop().replace(/\.[^.]+$/, '');
-      const name = normalizeProductName(fileName);
-      const key = name.toLowerCase();
-      const product = products[key] || { name, images: [], price: getPriceForProduct(fileName) };
-      const img = BRAND_IMAGE_CONTEXT(filePath);
-      if (!product.images.includes(img)) {
-        product.images.push(img);
-      }
-      product.price = product.price || getPriceForProduct(fileName, product.price);
-      products[key] = product;
-      return products;
-    }, {});
+    .sort((a, b) => a.localeCompare(b, undefined, { numeric: true }));
 
-  return Object.values(grouped);
+  const duplicateGroupByFile = new Map();
+  (DUPLICATE_IMAGE_FILES_BY_FOLDER[folder] || []).forEach((group, index) => {
+    group.forEach((fileName) => duplicateGroupByFile.set(fileName, `dup-${index}`));
+  });
+
+  // Union-find: files that are the same product (same cleaned name, or
+  // byte-identical images saved under two different names) become one card.
+  const parent = filePaths.map((_, index) => index);
+  const find = (index) => {
+    let current = index;
+    while (parent[current] !== current) {
+      parent[current] = parent[parent[current]];
+      current = parent[current];
+    }
+    return current;
+  };
+  const union = (a, b) => {
+    const rootA = find(a);
+    const rootB = find(b);
+    if (rootA !== rootB) parent[rootB] = rootA;
+  };
+
+  const nameOwner = new Map();
+  const duplicateOwner = new Map();
+  const items = filePaths.map((filePath, index) => {
+    const fileName = filePath.split('/').pop().replace(/\.[^.]+$/, '');
+    const name = normalizeProductName(fileName);
+    const nameKey = name.toLowerCase();
+
+    if (nameOwner.has(nameKey)) union(nameOwner.get(nameKey), index);
+    else nameOwner.set(nameKey, index);
+
+    const duplicateGroup = duplicateGroupByFile.get(fileName);
+    if (duplicateGroup) {
+      if (duplicateOwner.has(duplicateGroup)) union(duplicateOwner.get(duplicateGroup), index);
+      else duplicateOwner.set(duplicateGroup, index);
+    }
+
+    return { filePath, fileName, name, price: getPriceForProduct(fileName) };
+  });
+
+  const grouped = new Map();
+  items.forEach((item, index) => {
+    const root = find(index);
+    if (!grouped.has(root)) {
+      grouped.set(root, {
+        name: '',
+        names: [],
+        files: [],
+        images: [],
+        price: null,
+        bestScore: -Infinity,
+      });
+    }
+    const product = grouped.get(root);
+    product.names.push(item.name);
+    product.files.push(item.fileName);
+    const image = BRAND_IMAGE_CONTEXT(item.filePath);
+    if (!product.images.includes(image)) product.images.push(image);
+    product.price = product.price || item.price;
+
+    const score = scoreGalleryName(item.name);
+    if (score > product.bestScore) {
+      product.bestScore = score;
+      product.name = item.name;
+    }
+  });
+
+  return [...grouped.values()].map(({ bestScore, ...product }) => product);
 };
 
 const toValidPrice = (price) => {

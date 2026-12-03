@@ -2,11 +2,11 @@ import React, { useEffect, useMemo, useState } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import { FiArrowLeft, FiPackage } from 'react-icons/fi';
 import { useLanguage } from '../contexts/LanguageContext';
-import { BRAND_LOGOS, getBrandById, getBrandLabel, getBrandIdByName } from '../data/brands';
+import { BRAND_LOGOS, getBrandById, getBrandLabel } from '../data/brands';
 import { allProducts } from '../data/products';
 import { fetchAllProducts } from '../services/products';
 import { getBrandGalleryProducts } from '../data/brandPrices';
-import { resolveGalleryProductNames } from '../data/productArabic';
+import { buildBrandProducts } from '../utils/brandPageProducts';
 import ProductCard from '../components/ProductCard';
 
 const BrandPage = () => {
@@ -45,112 +45,11 @@ const BrandPage = () => {
 
   const brandProducts = useMemo(() => {
     if (!brand) return [];
-    const brandIdNorm = brand.id.toLowerCase();
-    const brandNameLower = brand.name?.trim().toLowerCase();
-    const brandArLower = (brand.nameAr || '').trim().toLowerCase();
-
-    // 1. Catalog products matching this brand
-    const catalogMatches = productsList.filter((product) => {
-      const pBrandId = (product.brandId || getBrandIdByName(product.brand) || '').toLowerCase();
-      if (pBrandId === brandIdNorm) return true;
-      if (!product.brand) return false;
-      const pb = product.brand.trim().toLowerCase();
-      return pb === brandNameLower || (brandArLower && pb === brandArLower);
+    return buildBrandProducts({
+      brand,
+      productsList,
+      galleryProducts: getBrandGalleryProducts(brand.id) || [],
     });
-
-    // 2. Gallery products for this brand
-    const galleryMatches = getBrandGalleryProducts(brand.id) || [];
-
-    // Helper for normalizing product titles (strips size, brand suffix, trailing numbers/symbols/parentheses)
-    const cleanKey = (str) =>
-      (str || '')
-        .toLowerCase()
-        .replace(/\b(?:edp|eau de parfum|eau de toilette|for men|for women|unisex|perfume|100ml|150ml|200ml|by assaf|by ibraq|by afnan|by le bonheur|by ibraheem al qurashi|by ibrahim al qurashi)\b/g, '')
-        .replace(/\s*\(\s*\d+\s*\)\s*(?:\d{3,4}\s*(?:egp|ج)?)?$/gi, '')
-        .replace(/(?:\d{3,4}\s*(?:egp|ج)?)\s*\(\s*\d+\s*\)$/gi, '')
-        .replace(/\s*\(\s*\d+\s*\)\s*$/g, '')
-        .replace(/[\s\-_#]+(\d+|[a-z])\s*$/gi, '')
-        .replace(/[\s\-_#]+$/g, '')
-        .replace(/[^a-z0-9\u0600-\u06FF]/g, '')
-        .trim();
-
-    // 1. Enhance catalog matches with gallery images if available
-    const enhancedCatalogMatches = catalogMatches.map((product) => {
-      const key = cleanKey(product.nameEn || product.name);
-      const matchedGallery = galleryMatches.find((gp) => cleanKey(gp.name) === key);
-      if (!matchedGallery || !matchedGallery.images?.length) return product;
-
-      const combinedImages = [
-        ...(product.detailImages || [product.image, product.imageHover]),
-        ...matchedGallery.images,
-      ].filter(Boolean);
-      const uniqueImages = [...new Set(combinedImages)];
-
-      return {
-        ...product,
-        image: product.image || uniqueImages[0],
-        imageHover: product.imageHover || uniqueImages[1] || uniqueImages[0],
-        detailImages: uniqueImages,
-      };
-    });
-
-    const catalogKeys = new Set();
-    catalogMatches.forEach((p) => {
-      if (p.nameEn) catalogKeys.add(cleanKey(p.nameEn));
-      if (p.name) catalogKeys.add(cleanKey(p.name));
-      if (p.nameAr) catalogKeys.add(cleanKey(p.nameAr));
-    });
-
-    // 2. Convert gallery products not in catalog to full product cards, merging duplicate variants
-    const extraByKey = new Map();
-
-    galleryMatches.forEach((gp) => {
-      const key = cleanKey(gp.name);
-      if (catalogKeys.has(key)) return; // already merged with catalog!
-
-      if (extraByKey.has(key)) {
-        const existing = extraByKey.get(key);
-        gp.images.forEach((img) => {
-          if (!existing.images.includes(img)) existing.images.push(img);
-        });
-        if (!existing.price && gp.price) existing.price = gp.price;
-      } else {
-        extraByKey.set(key, { ...gp, images: [...gp.images] });
-      }
-    });
-
-    const extraGalleryCards = Array.from(extraByKey.values()).map((gp, index) => {
-      const { nameEn, nameAr } = resolveGalleryProductNames(gp.name);
-      return {
-        id: `brand-gallery-${brand.id}-${index}-${(nameEn || gp.name).toLowerCase().replace(/[^a-z0-9]+/g, '-')}`,
-        name: nameEn || gp.name,
-        nameEn: nameEn || gp.name,
-        nameAr: nameAr || gp.name,
-        brand: brand.name,
-        brandAr: brand.nameAr || brand.name,
-        brandId: brand.id,
-        section: 'original',
-        category: brand.name,
-        categoryAr: brand.nameAr || brand.name,
-        price: gp.price || 0,
-        image: gp.images[0],
-        imageHover: gp.images[1] || gp.images[0],
-        detailImages: gp.images,
-        description: `${nameEn || gp.name} by ${brand.name}.`,
-        descriptionAr: `${nameAr || gp.name} من ${brand.nameAr || brand.name}.`,
-        ingredients: ['Natural Oils', 'Signature Accords', 'Luxury Base Notes'],
-        ingredientsAr: ['زيوت عطرية نقية', 'نفحات مميزة', 'قاعدة شرقية فاخرة'],
-        benefits: ['Long lasting fragrance', 'Authentic brand packaging'],
-        benefitsAr: ['ثبات عالي يدوم طويلاً', 'تغليف أصلي معتمد'],
-        hideSizes: true,
-        sizes: [],
-        inStock: true,
-        rating: 4.8,
-        reviews: 35 + ((index * 7) % 40),
-      };
-    });
-
-    return [...enhancedCatalogMatches, ...extraGalleryCards];
   }, [brand, productsList]);
 
   const displayName = brand ? getBrandLabel(brand, language) : '';

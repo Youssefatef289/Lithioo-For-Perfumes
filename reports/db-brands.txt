@@ -1,0 +1,247 @@
+﻿total products: 206
+
+[(none)] 110
+  - 212 Men NYC | men-24
+  - Accento | special-103
+  - Acqua Di Gio | men-6
+  - Agua Del Sol | women-45
+  - Al Fares Al Asmar | special-78
+  - Al Ghareeb | special-83
+  - Al Hajar Al Aswad (The Black Stone) | special-98
+  - Alf Leila Wa Leila (1001 Nights) | special-96
+  - Amber Desire | special-73
+  - Amber Malaki | special-101
+  - Arabians Tonka | special-112
+  - Aventus | men-3
+  - Azzaro Chrome | men-21
+  - Baccarat Rouge 540 | special-110
+  - Bare Vanilla | women-42
+  - Because It's You | women-43
+  - Bianco Latte | special-84
+  - Black Afgano | special-76
+  - Black Opium | women-46
+  - Black Orchid | special-81
+  - Black XS L'Exces | men-11
+  - Black XS Potion | women-53
+  - Bombshell | women-44
+  - Boss The Scent | men-10
+  - Box Prestige Ruby and Prestige Pearl | original-146
+  - Burberry Her | women-60
+  - Deja Vu | special-94
+  - Dunhill Desire | men-16
+  - Erba Pura | special-100
+  - Eros | men-12
+  - Escada Collection | women-36
+  - Fahrenheit | men-4
+  - Fantasy | women-59
+  - Gobar El Thahab | special-111
+  - Goddess | women-52
+  - Good Girl | women-35
+  - Hacivat | special-97
+  - Hair Length Oil | original-128
+  - Hersh Laheeb | special-91
+  - Id├┤le | women-33
+  - Imperial Valley | special-99
+  - Invictus | men-28
+  - J'adore | women-56
+  - Jasphil Chill | special-86
+  - K | men-29
+  - Kalan | special-85
+  - Katy Perry | women-66
+  - L'ador Box Hair Care Set | nd-lador-box
+  - La Nuit Tr├⌐sor | women-37
+  - La Vie Est Belle | women-57
+  - Lacoste Black | men-5
+  - Lacoste White | men-14
+  - Layton | special-87
+  - Le Male Elixir | men-22
+  - Legend | men-8
+  - Libre | women-38
+  - Love Is Heavenly | women-62
+  - Manifesto | special-114
+  - Marbelt Man | men-25
+  - Mashaaer Silver | nd-other-mashaaer-silver
+  - Megamare | special-106
+  - Midnight Fantasy | women-49
+  - Miss Dior Ch├⌐rie | women-65
+  - Modern Princess | women-41
+  - Moon Sparkle | women-32
+  - Mukhalaat Maa El Thahab | special-72
+  - Musk Al Tahara | special-74
+  - Musk Al Tahara Pomegranate | special-88
+  - Musk Cherry | special-75
+  - Olympea | women-58
+  - One Million Elixir | men-18
+  - One Million Lucky | men-19
+  - Paris Hilton | women-64
+  - Percival | special-93
+  - Phantom | men-27
+  - Pomegranate Musk | special-107
+  - Private Show | women-51
+  - Roberto Cavalli | women-40
+  - Roses Vanille | women-55
+  - Sauvage | men-20
+  - Scandal | women-39
+  - Seqmesk | special-77
+  - Shaghaf | special-109
+  - She Oud | special-71
+  - S├¡ | women-54
+  - S├¡ Passione | women-48
+  - Signature | women-50
+  - Silk Musk | special-79
+  - Silk Musk Eau De Parfum (UAE) | nd-lithioo-silk-musk-uae
+  - Silver Mountain Water | men-26
+  - Silver Scent | men-30
+  - Special Nisho | special-105
+  - Splandid Pour Homme | nl-splandid
+  - Strawberry Musk | special-82
+  - Stronger With You | men-9
+  - Stronger With You Amber | special-95
+  - Sweet Edition Collection | nd-sweet-edition-set
+  - Sweet Musk | special-90
+  - The Most Wanted | men-23
+  - The One | men-7
+  - Tuxedo | special-89
+  - Ultra Male | men-13
+  - Vanilla 28 | women-34
+  - Vanilla Candy Rock Sugar | women-47
+  - Very Sexy Now | women-61
+  - Voce Viva | women-68
+  - Voyage | men-15
+  - Wanted Girl | women-63
+  - Xerjoff | special-69
+  - Y | men-17
+
+[afnan] 3
+  - 9 PM NIGHT OUT | 9-pm-night-out
+  - Afnan 9 PM Elixir | nd-afnan-9pm-elixir
+  - Historic Sahara | special-104
+
+[al-majed-oud] 5
+  - Candy Musk | original-120
+  - Prestige Ruby | original-132
+  - Satin Body Oud | original-138
+  - SEKOON | original-129
+  - Serious | original-147
+
+[al-qurashi] 6
+  - Al Khitam Musk | original-115
+  - Black Star | original-116
+  - Cedar of Lebanon | original-121
+  - Ranat Khalkhal | original-133
+  - Ranet Khalkhal | original-134
+  - Tobacco Body Oud | original-143
+
+[amarah] 1
+  - Rehal Forest AMARAH by LE BONHEUR | nd-amarah-rehal-forest
+
+[arabian-oud] 9
+  - Asrar | asrar-100ml
+  - Ehsas | ehsas-100ml
+  - Ehsas Khas | ehsas-khas-100ml
+  - Faris Al Arabiya | faris-al-arabiya-100ml
+  - Kalemat | kalemat-100ml
+  - Madera | madera-100ml
+  - Maghnawi | maghnawi-100ml
+  - Titanium | titanium-100ml
+  - Tuwaiq | tuwaiq-100ml
+
+[arabiyat-prestige] 5
+  - AQRIZ | aqriz-100ml
+  - Kohl by Arabiyat Prestige | nd-arabiyat-kohl
+  - RAEES AURUM | raees-aurum-arabiyat
+  - Raees Aurum by Arabiyat Prestige | nd-arabiyat-raees-aurum
+  - Revolt Uncaged by Arabiyat Prestige | nd-arabiyat-revolt
+
+[armaf] 1
+  - Club De Nuit Intense Man | nd-armaf-club-de-nuit
+
+[assaf] 14
+  - Assaf Arrogate Girl | nd-assaf-arrogate-girl
+  - Assaf Arrogate Pink Rose | nd-assaf-arrogate-pink-rose
+  - Assaf Box Rouge Pink | nd-assaf-box-rouge-pink
+  - Assaf Lip Stick | nd-assaf-lip-stick
+  - Assaf Luxury Bukhoor Gift Set | nd-assaf-luxury-bukhoor-collection
+  - Aventus Black Elixir (200ml) | nd-assaf-aventus-black-elixir-1900
+  - Boisee - Classic Collection | nd-assaf-boisee-classic
+  - Miracle Eau De Parfum | nd-assaf-miracle
+  - Miss Gres Intense | nd-assaf-miss-grey-intense
+  - Noir - Classic Collection | nd-assaf-noir-classic
+  - Pink Queen by Assaf | nd-assaf-pink-queen
+  - Risk Comet by Assaf | nd-assaf-risk-comet
+  - Triple Aura Set | nd-assaf-triple-aura-set
+  - Wild Colt by Assaf | nd-assaf-wild-colt
+
+[chanel] 1
+  - Bleu de Chanel | men-1
+
+[dkhoon-emirates] 3
+  - Dakhoon Al Emarateya - Diva Box | nd-dkhoon-diva-box
+  - Dakhoon Al Emarateya - Special Edition 2 Box | nd-dkhoon-special-edition-2-box
+  - Signature Rose Gold | nd-dkhoon-signature-rose-gold
+
+[frensh-avanu] 1
+  - Extrait de Parfum Marmara | nd-french-avenue-marmara
+
+[hogo-boss] 1
+  - Boss Bottled | men-2
+
+[ibraq] 23
+  - Al Shams Musk20┘à | original-126
+  - Balas Rose | nl-balas-rose
+  - Black Carbon Diamond | original-124
+  - Black Diamond Incense | nl-black-diamond-incense
+  - Blue Diamond Aqua | original-117
+  - Brazilian Tobacco | original-123
+  - Diamond Collection Mini 10 in 1 | original-125
+  - Emerald Soul | original-122
+  - Grey Diamond Collection | nl-grey-diamond-collection
+  - Grey Pearl Diamond | nl-grey-pearl-diamond
+  - Irth Collection | original-127
+  - Maroon Diamond Box | nl-maroon-diamond-box
+  - Mini Diamond Collection | nl-mini-diamond-collection
+  - Moon Collection | nl-moon-collection
+  - Musk Abuk Pomegranate | nl-musk-abazh
+  - Musk Al Fajr | nl-musk-al-fajr
+  - Nude Coral Diamond | original-131
+  - Pink Diamond Sakura | nl-pink-diamond-sakura
+  - Powder Musk | nl-powder-musk
+  - Sapphire Leather | nl-sapphire-leather
+  - Spanish Tobacco | original-140
+  - Summer Collection | original-141
+  - White Regent Diamond | original-145
+
+[jean-antoine] 3
+  - Jean Antoine - Elviera Edition Blush Set | nd-jean-antoine-elviera-blush-set
+  - Jean Antoine - Elviera Edition Imperio Set | nd-jean-antoine-elviera-imperio-set
+  - Jean Antoine - Elviera Edition Yum Yum Set | nd-jean-antoine-elviera-yum-yum-set
+
+[lattafa] 5
+  - Ana Abiyedh | special-113
+  - Khamrah | special-92
+  - Lattafa Oud Mood | nd-lattafa-oud-mood
+  - Sir Al Khulood | special-108
+  - Yara Candy | women-31
+
+[laverne] 1
+  - Blue Laverne for Men | nd-laverne-blue
+
+[rasasi] 7
+  - Daarej | original-135
+  - Daarej | special-102
+  - Icon | women-67
+  - Rasasi Hawas for Men | nd-rasasi-hawas-men
+  - Royale | original-137
+  - Royale Blue | original-136
+  - Shahra | original-139
+
+[reef] 7
+  - Arab Obaya Body Spray | nl-arab-obaya
+  - Lady Reef | nl-lady-reef
+  - Reef 29 | nl-reef-29
+  - Reef 33 White | nl-reef-33
+  - Reef Bluest | nl-reef-bluest
+  - Reef Summer Pink | nl-reef-summer-pink
+  - Rif Arab | nl-rif-arab
+
+[DUPLICATE] rasasi [["Daarej","Daarej"]]

@@ -169,7 +169,22 @@ const BRAND_ALIASES = {
   afnan: ['afnan', 'أفنان', 'افنان'],
   rasasi: ['rasasi', 'رساسي'],
   reef: ['reef', 'ريف'],
-  'arabiyat-prestige': ['arabiyat prestige', 'arabiyat-prestige', 'arabiyat', 'عربيات برستيج', 'برستيج'],
+  'arabiyat-prestige': [
+    'arabiyat prestige',
+    'arabiyat-prestige',
+    'arabiyat',
+    'عربيات برستيج',
+  ],
+  // Brands that have their own image folders but are not currently shown in
+  // the header. Keeping their ids here lets brand pages exclude their products.
+  prestige: ['prestige', 'prestige black', 'prestige ruby'],
+  irth: ['irth', 'إرث', 'ارث'],
+  'lady-sukoon': ['lady sukoon', 'lady-sukoon', 'sukoon', 'sekoon', 'سكون'],
+  'laura-mars': ['laura mars', 'laura-mars', 'splandid'],
+  'al-khitam': ['al khitam', 'al-khitam', 'الختام'],
+  'al-mas': ['al mas', 'al mas perfumes'],
+  lador: ["l'ador", 'lador', 'لادور'],
+  jadayel: ['jadayel', 'جدائل'],
 };
 
 export const getBrandIdByName = (brandName) => {
@@ -190,6 +205,75 @@ export const getBrandIdByName = (brandName) => {
   );
 
   return matched?.id || null;
+};
+
+/** Brand names that do not have a page of their own yet, but still must never
+ *  appear inside another brand's gallery. */
+const EXTERNAL_BRAND_TERMS = {
+  'jordi fernandez': '__external__',
+  jordi: '__external__',
+  fernandez: '__external__',
+  'french avenue': '__external__',
+};
+
+const normalizeBrandText = (value) =>
+  String(value || '')
+    .toLowerCase()
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/[إأآٱ]/g, 'ا')
+    .replace(/ى/g, 'ي')
+    .replace(/ة/g, 'ه')
+    .replace(/[\u064B-\u0652\u0670\u0640]/g, '')
+    .replace(/\s+/g, ' ')
+    .trim();
+
+const escapeTerm = (value) => String(value).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+
+const BRAND_MENTION_PATTERNS = [
+  ...Object.entries(BRAND_ALIASES).flatMap(([id, aliases]) =>
+    aliases.map((alias) => ({ id, term: normalizeBrandText(alias) }))
+  ),
+  ...Object.entries(EXTERNAL_BRAND_TERMS).map(([term, id]) => ({
+    id,
+    term: normalizeBrandText(term),
+  })),
+]
+  .filter((item) => item.term)
+  .sort((a, b) => b.term.length - a.term.length)
+  .map((item) => ({
+    id: item.id,
+    pattern: new RegExp(
+      `(^|[^a-z0-9\\u0600-\\u06FF])${item.term
+        .split(' ')
+        .map(escapeTerm)
+        .join('[^a-z0-9\\u0600-\\u06FF]+')}(?=$|[^a-z0-9\\u0600-\\u06FF])`,
+      'i'
+    ),
+  }));
+
+/** Brand ids mentioned by name in a product title (own brand included). */
+export const getBrandMentions = (name) => {
+  const text = normalizeBrandText(name);
+  if (!text) return [];
+  const ids = new Set();
+  for (const { id, pattern } of BRAND_MENTION_PATTERNS) {
+    if (pattern.test(text)) ids.add(id);
+  }
+  return [...ids];
+};
+
+/**
+ * Brands mentioned in a title that are NOT the page brand. An empty array means
+ * the title is safe to show on the page.
+ */
+export const getForeignBrandMentions = (name, currentBrandId) => {
+  const canonical = (value) => String(value || '').toLowerCase().replace(/[^a-z0-9]/g, '');
+  const current = canonical(currentBrandId);
+  const mentions = getBrandMentions(name);
+  if (!current) return mentions;
+  if (mentions.some((id) => canonical(id) === current)) return [];
+  return mentions;
 };
 
 export const getBrandLabel = (brand, language = 'en') => {

@@ -1,3 +1,5 @@
+import { cleanDisplayName } from '../utils/productMatching.js';
+
 /** Arabic product names keyed by English name */
 export const PRODUCT_NAMES_AR = {
   'Bleu de Chanel': 'بلو دي شانيل',
@@ -491,6 +493,10 @@ export const GALLERY_NAMES_TRANSLATION = {
     nameEn: 'Raees Aurum (180ml)',
     nameAr: 'رئيس أوروم (180 مل)',
   },
+  'rabiyat raees 2300ج': {
+    nameEn: 'Raees Aurum (180ml)',
+    nameAr: 'رئيس أوروم (180 مل)',
+  },
   'Extrait de parfum Marmara 100 ml - French Avenue 2500ج': {
     nameEn: 'Marmara Extrait de Parfum - French Avenue (100ml)',
     nameAr: 'مرمرة إكستري دو بارفان (100 مل)',
@@ -539,11 +545,119 @@ export const GALLERY_NAMES_TRANSLATION = {
     nameEn: 'Maghnawi (100ml)',
     nameAr: 'مغناوي (100 مل)',
   },
+
+  // Long marketplace titles that are shown as gallery-only cards. Keeping a
+  // short, consistent title makes brand pages readable.
+  'Arrogate Comete by Assaf for Unisex Eau de Parfum 200ml': {
+    nameEn: 'Arrogate Comete (200 ml)',
+    nameAr: 'أروجيت كوميت (200 مل)',
+  },
+  'Assaf Discovery Box 8 pic 25 ml': {
+    nameEn: 'Assaf Discovery Box 8 Pcs (25 ml)',
+    nameAr: 'صندوق الديسكفري من عساف 8 قطع (25 مل)',
+  },
+  'Assaf Distribution Package 5 Pieces 10 Ml': {
+    nameEn: 'Assaf Distribution Package (5 x 10 ml)',
+    nameAr: 'باكدج التوزيع من عساف (5 × 10 مل)',
+  },
+  'ASSAF GLITCH Eau De Parfum Arrogate Collection Long Lasting Fragrance for Men & Women 150ml': {
+    nameEn: 'Assaf Glitch (150 ml)',
+    nameAr: 'عساف جليتش (150 مل)',
+  },
+  'French Tobacco by Ibrahim Al Qurashi Extrait De Parfum 100 Ml Unisex': {
+    nameEn: 'French Tobacco (100 ml)',
+    nameAr: 'فرنش توباكو (100 مل)',
+  },
+  'IBRAQ Chasing Waves Eau De Perfume 100Ml For Women And Men': {
+    nameEn: 'Chasing Waves (100 ml)',
+    nameAr: 'تشيسينج ويفز (100 مل)',
+  },
+  'ibraq diamond collection Diamond Perfume Set 3 Pcs': {
+    nameEn: 'Diamond Collection Set (3 Pcs)',
+    nameAr: 'مجموعة دايموند (3 قطع)',
+  },
+  'Mini Collection 6 in 1 Eau de Parfum Set 6 x 10ml Mini Perfume Gift Set for Men & Women Long Lasting Luxury Fragrance Variety Pack': {
+    nameEn: 'Mini Collection 6 in 1 (6 x 10 ml)',
+    nameAr: 'مجموعة ميني 6 في 1 (6 × 10 مل)',
+  },
+  'Musk Collection By Ibraq 12 x 20 ml Eau De Parfum Unisex': {
+    nameEn: 'Musk Collection (12 x 20 ml)',
+    nameAr: 'مجموعة المسك (12 × 20 مل)',
+  },
+  'vintage tobacco': {
+    nameEn: 'Vintage Tobacco',
+    nameAr: 'فينتاج توباكو',
+  },
+  'Couture by Dukhoon Emirates Eau de Parfum 100 ml': {
+    nameEn: 'Couture (100 ml)',
+    nameAr: 'كوتور (100 مل)',
+  },
+  'Discovery Set Distributions from Match 6 Perfume Sprays with Sachets': {
+    nameEn: 'Match Discovery Set (6 Sprays)',
+    nameAr: 'مجموعة ديسكفري من ماتش (6 بخاخات)',
+  },
+  'Match Box 9 Pic 20ml Match Musk Collection': {
+    nameEn: 'Match Musk Collection Box (9 x 20 ml)',
+    nameAr: 'بوكس مجموعة مسك ماتش (9 × 20 مل)',
+  },
+  'Match 6 Perfume Set 10ml': {
+    nameEn: 'Match 6 Perfume Set (10 ml)',
+    nameAr: 'مجموعة ماتش 6 عطور (10 مل)',
+  },
+  'Rasasi Hawas Ice for Men Eau de Parfum Spray 3.4 Oz 100 ml': {
+    nameEn: 'Hawas Ice (100 ml)',
+    nameAr: 'هواس آيس (100 مل)',
+  },
+  "Rasasi Men's Hawas Kobra EDP Spray 3.4 oz Fragrances": {
+    nameEn: 'Hawas Kobra (3.4 oz)',
+    nameAr: 'هواس كوبرا (3.4 أونصة)',
+  },
+  'Hawas Elixir for Men Eau de Parfum 100ml': {
+    nameEn: 'Hawas Elixir (100 ml)',
+    nameAr: 'هواس إليكسير (100 مل)',
+  },
+  'Princess Reef Perfume for Women 100 ml': {
+    nameEn: 'Princess Reef (100 ml)',
+    nameAr: 'برينسيس ريف (100 مل)',
+  },
+  '9Pm Diva Afnan 100ml': {
+    nameEn: '9 PM Diva (100 ml)',
+    nameAr: '9 بي إم ديفا (100 مل)',
+  },
+  'Rare Reef by Afnan for Men Extrait de Parfum 100ml': {
+    nameEn: 'Rare Reef (100 ml)',
+    nameAr: 'رار ريف (100 مل)',
+  },
+  '99 White Eau de Parfum 15ml': {
+    nameEn: '99 White (15 ml)',
+    nameAr: '99 وايت (15 مل)',
+  },
+  'AL MAJED FOR OUD MISTRAL': {
+    nameEn: 'Mistral',
+    nameAr: 'ميسترال',
+  },
+  'Aris From Classic Collection 150ml EDP': {
+    nameEn: 'Aris Classic Collection (150 ml)',
+    nameAr: 'أريس من مجموعة كلاسيك (150 مل)',
+  },
+  'عطر البرنس من مجموعة كلاسيك 100مل او دو بارفيوم': {
+    nameEn: 'Al Prince Classic Collection (100 ml)',
+    nameAr: 'عطر البرنس من مجموعة كلاسيك (100 مل)',
+  },
+  'LAVERNE I WAS HERE 100ml': {
+    nameEn: 'I Was Here (100 ml)',
+    nameAr: 'آي واز هير (100 مل)',
+  },
+  'أمير العرب': {
+    nameEn: 'Amir Al Arab',
+    nameAr: 'أمير العرب',
+  },
 };
 
 const cleanNameStr = (str) =>
   (str || '')
     .toLowerCase()
+    .replace(/[×✕]/g, 'x')
     .replace(/\s*\(\s*\d+\s*(?:ml)?\s*\)/gi, '')
     .replace(/\s*\(\s*\d+\s*\)\s*(?:\d{3,4}\s*(?:egp|ج)?)?$/gi, '')
     .replace(/(?:\d{3,4}\s*(?:egp|ج)?)\s*\(\s*\d+\s*\)$/gi, '')
@@ -554,9 +668,12 @@ const cleanNameStr = (str) =>
     .trim();
 
 export const resolveGalleryProductNames = (rawName) => {
-  const norm = cleanNameStr(rawName);
+  const candidates = new Set([
+    cleanNameStr(rawName),
+    cleanNameStr(cleanDisplayName(rawName)),
+  ]);
   for (const [k, v] of Object.entries(GALLERY_NAMES_TRANSLATION)) {
-    if (cleanNameStr(k) === norm) {
+    if (candidates.has(cleanNameStr(k))) {
       return v;
     }
   }

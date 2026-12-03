@@ -1,0 +1,23 @@
+﻿node : 
+file:///D:/Bsma%20Agency%20%20Digital%20Marketing/Work%20website/Lithioo%20Perfumes/scripts/migrate-products.mjs:131
+At line:1 char:1
++ node --experimental-default-type=module scripts/migrate-products.mjs  ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (file:///D:/Bsma...roducts.mjs:131:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+    dkhoon-emirates: 'Dkhoon Emirates',
+          ^
+
+SyntaxError: Unexpected token '-'
+    at compileSourceTextModule (node:internal/modules/esm/utils:346:16)
+    at ModuleLoader.moduleStrategy (node:internal/modules/esm/translators:107:18)
+    at #translate (node:internal/modules/esm/loader:546:20)
+    at afterLoad (node:internal/modules/esm/loader:596:29)
+    at ModuleLoader.loadAndTranslate (node:internal/modules/esm/loader:601:12)
+    at #createModuleJob (node:internal/modules/esm/loader:624:36)
+    at #getJobFromResolveResult (node:internal/modules/esm/loader:343:34)
+    at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:311:41)
+    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:664:25)
+
+Node.js v22.20.0

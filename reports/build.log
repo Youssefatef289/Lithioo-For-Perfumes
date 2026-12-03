@@ -1,0 +1,49 @@
+﻿
+> lithioo-for-perfumes@1.0.0 build
+> react-scripts build
+
+Creating an optimized production build...
+node.exe : Browserslist: browsers data (caniuse-lite) is 7 months old. Please run:
+At line:1 char:1
++ & "C:\Program Files\nodejs/node.exe" "C:\Program Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Browserslist: b...ld. Please run::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+Browserslist: browsers data (caniuse-lite) is 7 months old. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+Compiled successfully.
+
+File sizes after gzip:
+
+  420.06 kB (+4.77 kB)  build\static\js\main.ea49e6fd.js
+  120.53 kB             build\static\js\28.008f585f.chunk.js
+  16.87 kB (+9 B)       build\static\css\main.50e2e6a7.css
+  9.94 kB               build\static\js\514.730e64a3.chunk.js
+  8.93 kB               build\static\js\376.c8d089c3.chunk.js
+  7.4 kB                build\static\js\917.3c447827.chunk.js
+  6.66 kB               build\static\js\30.097f7004.chunk.js
+  5.55 kB               build\static\js\784.350eb014.chunk.js
+  3.45 kB               build\static\js\623.4a618aaa.chunk.js
+  3.26 kB               build\static\js\71.6218b875.chunk.js
+  3.13 kB               build\static\js\911.47214823.chunk.js
+  3.11 kB               build\static\js\874.2ee2acdf.chunk.js
+  2.21 kB               build\static\js\785.950d87a4.chunk.js
+  1.97 kB               build\static\js\265.5faa6b35.chunk.js
+
+The project was built assuming it is hosted at /.
+You can control this with the homepage field in your package.json.
+
+The build folder is ready to be deployed.
+You may serve it with a static server:
+
+  npm install -g serve
+  serve -s build
+
+Find out more about deployment here:
+
+  https://cra.link/deployment
+

@@ -1,0 +1,194 @@
+﻿node : (node:10432) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of 
+file:///D:/Bsma%20Agency%20%20Digital%20Marketing/Work%20website/Lithioo%20Perfumes/src/utils/brandPageProducts.js is 
+not specified and it doesn't parse as CommonJS.
+At line:1 char:1
++ node scripts/simulate-brand-pages.mjs 2>&1 | Out-File reports/brand-p ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ((node:10432) [M...se as CommonJS.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to D:\Bsma Agency  Digital Marketing\Work website\Lithioo 
+Perfumes\package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+[assaf] 34 cards (folder: Assaf)
+  - Assaf Arrogate Pink Rose | 2400
+  - Assaf Arrogate Girl | 2600
+  - Assaf Lip Stick | 2400
+  - Assaf Luxury Bukhoor Gift Set | 4500
+  - Boisee - Classic Collection | 3500
+  - Miracle Eau De Parfum | 2000
+  - Noir - Classic Collection | 3500
+  - Pink Queen by Assaf | 2600
+  - Risk Comet by Assaf | 2400
+  - Miss Gres Intense | 1900
+  - Aventus Black Elixir (200ml) | 2600
+  - Wild Colt by Assaf | 2600
+  - Assaf Box Rouge Pink | 4200
+  - Triple Aura Set | 3500
+  - Arrogate Comete by Assaf for Unisex Eau de Parfum 200ml | -
+  - ASSAF Discovery Box (6 x 5ml) | -
+  - Assaf Discovery Box 8 Pcs (10ml) | -
+  - Assaf Discovery Box 8 pic 25 ml | -
+  - Assaf Distribution Package 5 Pieces 10 Ml | -
+  - ASSAF GLITCH Eau De Parfum Arrogate Collection Long Lasting Fragrance for Men & Women 150ml | -
+  - FLOWER POWDER BLOOM | -
+  - Frankel Imagination (100ml) | -
+  - Frankel Imagination by Assaf (200ml) | -
+  - FRANKEL STORM 100 ML | -
+  - Gris Erik (100ml) | -
+  - Hook Blue (200ml) | -
+  - Lady Supreme (100ml) | -
+  - MISS ARROGATE 200ml | -
+  - Miss Flora (100ml) | -
+  - miss sukora 100 ml | -
+  - Morning Girl (100ml) | -
+  - Pink Lady (100ml) | -
+  - Strike Black Assaf (125ml) | -
+  - WILD PEGASUS 100ml | -
+  !! DUPLICATES
+      8 => ["Assaf Discovery Box 8 Pcs (10ml)","Assaf Discovery Box 8 pic 25 ml"]
+      frankel imagination => ["Frankel Imagination (100ml)","Frankel Imagination by Assaf (200ml)"]
+
+[ibraq] 38 cards (folder: Ibraq)
+  - Black Star | 2800
+  - Blue Diamond Aqua | 1700
+  - Cedar of Lebanon | 3500
+  - Emerald Soul | 1700
+  - Brazilian Tobacco | 1700
+  - Black Carbon Diamond | 1700
+  - Diamond Collection Mini 10 in 1 | 3000
+  - Al Shams Musk20┘à | 500
+  - Nude Coral Diamond | 1700
+  - Satin Body Oud | 3500
+  - Spanish Tobacco | 1900
+  - Summer Collection | 2000
+  - Tobacco Body Oud | 3500
+  - White Regent Diamond | 1700
+  - Pink Diamond Sakura | 1700
+  - Grey Pearl Diamond | 1700
+  - Balas Rose | 1700
+  - Sapphire Leather | 1700
+  - Black Diamond Incense | 1700
+  - Mini Diamond Collection | 4500
+  - Moon Collection | 3500
+  - Grey Diamond Collection | 3500
+  - Maroon Diamond Box | 3500
+  - Musk Abuk Pomegranate | 500
+  - Musk Al Fajr | 500
+  - Powder Musk | 500
+  - Body Oud Cardamom | -
+  - Dominican Tobacco (100ml) | -
+  - French Tobacco by Ibrahim Al Qurashi ΓÇô Extrait De Parfum ΓÇô100 Ml Unisex | -
+  - Greek Tobacco (100ml) | -
+  - IBRAQ Chasing Waves Eau De Perfume 100Ml For Women And Men | -
+  - ibraq diamond collection Diamond Perfume Set 3 Pcs | -
+  - Jamaican Tobacco (100ml) | -
+  - Mini Collection 6 in 1 Eau de Parfum Set ΓÇô 6 x 10ml Mini Perfume Gift Set for Men & Women ΓÇô Long Lasting Luxury Fragrance Variety Pack | -
+  - Musk Collection By Ibraq 12 ├ù 20 ml Eau De Parfum Unisex | -
+  - Sunrise Melody by Ibrahim Al Qurashi (100ml) | -
+  - Tooq Burnt Rose (50ml) | -
+  - vintage tobacco | -
+
+[dkhoon-emirates] 7 cards (folder: Dkhoon Emirates)
+  - Signature Rose Gold | 1950
+  - Dakhoon Al Emarateya - Diva Box | 4500
+  - Dakhoon Al Emarateya - Special Edition 2 Box | 4500
+  - Couture by Dukhoon Emirates ΓÇô Eau de Parfum 100 ml | -
+  - Doha Skyline (100ml) | -
+  - Khalifa (100ml) | -
+  - ╪¿┘ê┘â╪│ ╪¬╪▒╪º┘ü┘è┘ä ┘â┘è╪¬ | -
+
+[al-qurashi] 1 cards (folder: Abdul Samad Al Qurashi)
+  - Ranat Khalkhal | 3500
+
+[match] 3 cards (folder: Match)
+  - Discovery Set Distributions from Match 6 Perfume Sprays with Sachets | -
+  - Match 6 Perfume Set 10ml | -
+  - Match Box (9 Pic 20ml) Match Musk Collection | -
+
+[afnan] 7 cards (folder: Afnan)
+  - 9 PM NIGHT OUT | 2300
+  - Historic Sahara | 700
+  - Afnan 9 PM Elixir | 2100
+  - 9 PM Rebel | -
+  - 9Pm Diva Afnan (100ml) | -
+  - Delicious Bouquet | -
+  - Rare Reef by Afnan for Men Extrait de Parfum 100ml | -
+
+[rasasi] 8 cards (folder: Rasasi)
+  - Daarej | 1500
+  - Royale Blue | 1000
+  - Royale | 1000
+  - Shahra | 1500
+  - Rasasi Hawas for Men | 1900
+  - Hawas Elixir for Men ΓÇô Eau de Parfum 100ml | -
+  - Rasasi Hawas Ice for Men Eau de Parfum Spray 3.4 Oz 100 ml | -
+  - Rasasi Men's Hawas Kobra EDP Spray 3.4 oz Fragrances | -
+
+[al-majed-oud] 6 cards (folder: Al Majed Oud)
+  - Candy Musk | 3000
+  - 99 White Eau de Parfum 15ml | -
+  - AL MAJED FOR OUD MISTRAL | -
+  - Aris From Classic Collection 150ml EDP | -
+  - Rannan VIP EDP (100ml) | -
+  - ╪╣╪╖╪▒ ╪º┘ä╪¿╪▒┘å╪│ ┘à┘å ┘à╪¼┘à┘ê╪╣╪⌐ ┘â┘ä╪º╪│┘è┘â 100┘à┘ä ╪º┘ê ╪»┘ê ╪¿╪º╪▒┘ü┘è┘ê┘à | -
+
+[Laverne] 2 cards (folder: Laverne)
+  - Blue Laverne for Men | 2500
+  - LAVERNE I WAS HERE 100ml | -
+
+[jean-antoine] 4 cards (folder: Jean Antoine)
+  - Jean Antoine - Elviera Edition Yum Yum Set | 3000
+  - Jean Antoine - Elviera Edition Blush Set | 3000
+  - Jean Antoine - Elviera Edition Imperio Set | 3000
+  - Jean Antoine Sens (200ml + 15ml Box) | -
+
+[arabiyat-prestige] 4 cards (folder: arabiyat prestige)
+  - AQRIZ | 2300
+  - Raees Aurum by Arabiyat Prestige | 2300
+  - Kohl by Arabiyat Prestige | 2200
+  - Revolt Uncaged by Arabiyat Prestige | 2300
+
+[reef] 19 cards (folder: Reef)
+  - Lady Reef | 2300
+  - Reef Bluest | 750
+  - Reef 33 White | 750
+  - Reef Summer Pink | 750
+  - Reef 29 | 750
+  - Rif Arab | 750
+  - Arab Obaya Body Spray | 700
+  - Arab Al Ula | -
+  - Arab Diriyah Perfume | -
+  - Mini Bluest Perfume | -
+  - Princess Reef Perfume for Women 100 ml | -
+  - Reef 15 Perfume | -
+  - Reef 19 Perfume | -
+  - Reef 21 (100ml) | -
+  - Reef 33 Perfume | -
+  - Reef 36 Perfume | -
+  - Reef 42 Perfume | -
+  - reef summer pink body spray | -
+  - Veridian Body Spray 125ML | -
+
+[arabian-oud] 9 cards (folder: Arabian Oud)
+  - Asrar | 3200
+  - Ehsas | 3000
+  - Ehsas Khas | 4200
+  - Madera | 4200
+  - Titanium | 3200
+  - Tuwaiq | 3200
+  - Faris Al Arabiya | 3200
+  - Kalemat | 4200
+  - Maghnawi | 3000
+
+[prestige] 2 cards (folder: Prestige)
+  - Prestige Ruby | 3000
+  - Serious | 3000
+
+[irth] 1 cards (folder: Irth)
+  - Irth Collection | 4000
+
+[lady-sukoon] 1 cards (folder: Lady Sukoon)
+  - SEKOON | 2300

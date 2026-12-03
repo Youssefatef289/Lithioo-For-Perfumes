@@ -1,0 +1,118 @@
+﻿node : (node:30788) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of 
+file:///D:/Bsma%20Agency%20%20Digital%20Marketing/Work%20website/Lithioo%20Perfumes/src/utils/brandPageProducts.js is 
+not specified and it doesn't parse as CommonJS.
+At line:1 char:1
++ node scripts/report-gallery-only.mjs 2>&1 | Out-File reports/gallery- ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ((node:30788) [M...se as CommonJS.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to D:\Bsma Agency  Digital Marketing\Work website\Lithioo 
+Perfumes\package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+[assaf] catalog=14 gallery=20
+    Arrogate Comete 200 ml
+    ASSAF Discovery Box (6 x 5 ml)
+    Assaf Discovery Box 8 Pcs (10 ml)
+    Assaf Discovery Box 8 pic 25 ml
+    Assaf Distribution Package 5 Pieces 10 ml
+    ASSAF GLITCH Arrogate Collection 150 ml
+    Flower Powder Bloom
+    Frankel Imagination (100 ml)
+    Frankel Imagination (200 ml)
+    Frankel Storm 100 ml
+    Gris Erik (100 ml)
+    Hook Blue (200 ml)
+    Lady Supreme (100 ml)
+    Miss Arrogate 200 ml
+    Miss Flora (100 ml)
+    miss sukora 100 ml
+    Morning Girl (100 ml)
+    Pink Lady (100 ml)
+    Strike Black Assaf (125 ml)
+    Wild Pegasus 100 ml
+
+[ibraq] catalog=26 gallery=12
+    Body Oud Cardamom
+    Dominican Tobacco (100 ml)
+    French Tobacco 100 ml
+    Greek Tobacco (100 ml)
+    IBRAQ Chasing Waves 100 ml
+    ibraq diamond collection Diamond Set 3 Pc
+    Jamaican Tobacco (100 ml)
+    Mini Collection 6 in 1 Set 6 x 10 ml Mini Gift Set Variety Pack
+    Musk Collection 12 ├ù 20 ml
+    Sunrise Melody (100 ml)
+    Tooq Burnt Rose (50 ml)
+    vintage tobacco
+
+[dkhoon-emirates] catalog=3 gallery=4
+    Couture 100 ml
+    Doha Skyline (100 ml)
+    Khalifa (100 ml)
+    ╪¿┘ê┘â╪│ ╪¬╪▒╪º┘ü┘è┘ä ┘â┘è╪¬
+
+[al-qurashi] catalog=1 gallery=0
+
+[match] catalog=0 gallery=3
+    Discovery Set Distributions from Match 6 Sprays with Sachets
+    Match 6 Set 10 ml
+    Match Box (9 Pic 20 ml) Match Musk Collection
+
+[afnan] catalog=3 gallery=4
+    9 PM Rebel
+    9Pm Diva Afnan (100 ml)
+    Delicious Bouquet
+    Rare Reef 100 ml
+
+[rasasi] catalog=6 gallery=3
+    Hawas Elixir 100 ml
+    Rasasi Hawas Ice Spray 100 ml
+    Rasasi Men's Hawas Kobra Spray 3.4 oz
+
+[al-majed-oud] catalog=1 gallery=5
+    99 White 15 ml
+    Aris From Classic Collection 150 ml
+    Mistral
+    Rannan VIP (100 ml)
+    ╪╣╪╖╪▒ ╪º┘ä╪¿╪▒┘å╪│ ┘à┘å ┘à╪¼┘à┘ê╪╣╪⌐ ┘â┘ä╪º╪│┘è┘â 100┘à┘ä ╪º┘ê ╪»┘ê ╪¿╪º╪▒┘ü┘è┘ê┘à
+
+[Laverne] catalog=1 gallery=1
+    Laverne I Was Here 100 ml
+
+[jean-antoine] catalog=3 gallery=1
+    Sens (200 ml + 15 ml Box)
+
+[arabiyat-prestige] catalog=4 gallery=0
+
+[reef] catalog=7 gallery=13
+    Arab Al Ula
+    Arab Diriyah
+    Mini Bluest
+    Princess Reef 100 ml
+    Reef 15
+    Reef 19
+    Reef 21 (100 ml)
+    Reef 33
+    Reef 36
+    Reef 42
+    reef summer pink body spray 1
+    reef summer pink body spray 2
+    Veridian Body Spray 125 ML
+
+[arabian-oud] catalog=9 gallery=0
+
+[lattafa] catalog=5 gallery=1
+    ╪ú┘à┘è╪▒ ╪º┘ä╪╣╪▒╪¿
+
+[amarah] catalog=1 gallery=0
+
+[armaf] catalog=1 gallery=0
+
+[prestige] catalog=3 gallery=0
+
+[irth] catalog=1 gallery=0
+
+[lady-sukoon] catalog=1 gallery=0

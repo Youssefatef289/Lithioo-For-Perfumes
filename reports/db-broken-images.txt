@@ -1,0 +1,8 @@
+﻿{"slug":"nd-assaf-aventus-black-elixir-1900","name":"Aventus Black Elixir (200ml)","brand":"assaf","missing":["/image/Perfume brands/Assaf/╪╣╪╖╪▒ ┘ü╪▒╪º┘å┘â┘ä ╪ú┘ü┘è┘å╪¬┘ê╪│ ╪¿┘ä╪º┘â ╪Ñ┘ä┘è┘â╪│┘è╪▒ ┘à┘å ╪╣╪│╪º┘ü ┘ä┘ä╪▒╪¼╪º┘ä - ╪ú┘ê ╪»┘ê ╪¿╪º╪▒┘ü╪º┘å - 200 ┘à┘ä 1900egp (1).png","/image/Perfume brands/Assaf/╪╣╪╖╪▒ ┘ü╪▒╪º┘å┘â┘ä ╪ú┘ü┘è┘å╪¬┘ê╪│ ╪¿┘ä╪º┘â ╪Ñ┘ä┘è┘â╪│┘è╪▒ ┘à┘å ╪╣╪│╪º┘ü ┘ä┘ä╪▒╪¼╪º┘ä - ╪ú┘ê ╪»┘ê ╪¿╪º╪▒┘ü╪º┘å - 200 ┘à┘ä 1900egp (2).png","/image/Perfume brands/Assaf/╪╣╪╖╪▒ ┘ü╪▒╪º┘å┘â┘ä ╪ú┘ü┘è┘å╪¬┘ê╪│ ╪¿┘ä╪º┘â ╪Ñ┘ä┘è┘â╪│┘è╪▒ ┘à┘å ╪╣╪│╪º┘ü ┘ä┘ä╪▒╪¼╪º┘ä - ╪ú┘ê ╪»┘ê ╪¿╪º╪▒┘ü╪º┘å - 200 ┘à┘ä 1900egp (3).png"]}
+node : broken: 1 of 206
+At line:1 char:1
++ node scripts/audit-db-broken-images.mjs 2>&1 | Out-File -FilePath rep ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (broken: 1 of 206:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 

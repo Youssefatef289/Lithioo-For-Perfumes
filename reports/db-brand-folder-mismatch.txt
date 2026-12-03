@@ -1,0 +1,10 @@
+﻿folder/brand mismatches: 9
+{"slug":"original-115","name":"Al Khitam Musk","current":"al-qurashi","folder":"Al Khitam","expected":"al-khitam","image":"/image/Perfume brands/Al Khitam/al-khitam-musk-1.jpg"}
+{"slug":"original-116","name":"Black Star","current":"al-qurashi","folder":"Ibraq","expected":"ibraq","image":"/image/Perfume brands/Ibraq/black-star-1.webp"}
+{"slug":"original-121","name":"Cedar of Lebanon","current":"al-qurashi","folder":"Ibraq","expected":"ibraq","image":"/image/Perfume brands/Ibraq/cedar-of-lebanon-1.jpg"}
+{"slug":"original-127","name":"Irth Collection","current":"ibraq","folder":"Irth","expected":"irth","image":"/image/Perfume brands/Irth/irth-collection-100-ml-1.png"}
+{"slug":"original-132","name":"Prestige Ruby","current":"al-majed-oud","folder":"Prestige","expected":"prestige","image":"/image/Perfume brands/Prestige/prestige-black-perfume-1.jpg"}
+{"slug":"original-138","name":"Satin Body Oud","current":"al-majed-oud","folder":"Ibraq","expected":"ibraq","image":"/image/Perfume brands/Ibraq/satin-body-oud-1.webp"}
+{"slug":"original-129","name":"SEKOON","current":"al-majed-oud","folder":"Lady Sukoon","expected":"lady-sukoon","image":"/image/Perfume brands/Lady Sukoon/lady-sukoon-perfume-100ml-1.jpg"}
+{"slug":"original-147","name":"Serious","current":"al-majed-oud","folder":"Prestige","expected":"prestige","image":"/image/Perfume brands/Prestige/serious-1.jpg"}
+{"slug":"original-143","name":"Tobacco Body Oud","current":"al-qurashi","folder":"Ibraq","expected":"ibraq","image":"/image/Perfume brands/Ibraq/tobacoo-body-oud-1.webp"}
