@@ -135,7 +135,10 @@ const mergeCatalogProducts = (products) => {
     const identityImages = getIdentityImages(product);
     const existing = groups.find(
       (group) =>
-        (name && group.names.some((known) => isSameProductName(known, name))) ||
+        (name &&
+          group.names.some(
+            (known) => isSameProductName(known, name) && !sizesConflict(known, name)
+          )) ||
         sharesImage(group.identityImages, identityImages, DUPLICATE_STEM_PAIRS)
     );
 
@@ -162,15 +165,42 @@ const mergeCatalogProducts = (products) => {
   return groups.map(({ product, images }) => withResolvedImages(product, images));
 };
 
+/** Normalize the many ways a pack size is written (English + Arabic). */
+const SIZE_UNITS = {
+  ml: 'ml',
+  'm l': 'ml',
+  oz: 'oz',
+  pcs: 'pcs',
+  pic: 'pcs',
+  piece: 'pcs',
+  pieces: 'pcs',
+  'قطع': 'pcs',
+  'قطعة': 'pcs',
+  'مل': 'ml',
+};
+
 /** Explicit sizes/counts that make two titles different products. */
 const getSizeSignature = (name) => {
-  const matches =
-    String(name || '')
-      .toLowerCase()
-      .match(/\d+(?:\.\d+)?\s*(?:ml|m\s*l|oz|pcs|pic|pieces?|x\s*\d+)/g) || [];
-  return [...new Set(matches.map((item) => item.replace(/\s+/g, ' ').trim()))]
-    .sort()
-    .join('|');
+  const text = String(name || '').toLowerCase();
+  const tokens = [];
+  const unitPattern = /(\d+(?:\.\d+)?)\s*(ml|m\s*l|oz|pcs|pic|pieces?|قطع|قطعة|مل)/g;
+  let match;
+  while ((match = unitPattern.exec(text))) {
+    const unit = SIZE_UNITS[match[2].replace(/\s+/g, ' ')] || match[2].replace(/\s+/g, ' ');
+    tokens.push(`${Number(match[1])}${unit}`);
+  }
+  const packPattern = /(\d+)\s*[x×]\s*(\d+(?:\.\d+)?)/g;
+  while ((match = packPattern.exec(text))) {
+    tokens.push(`${Number(match[1])}x${Number(match[2])}`);
+  }
+  return [...new Set(tokens)].sort().join('|');
+};
+
+/** True when both titles declare a size and those sizes differ (100ml vs 200ml). */
+const sizesConflict = (a, b) => {
+  const sizeA = getSizeSignature(a);
+  const sizeB = getSizeSignature(b);
+  return Boolean(sizeA && sizeB && sizeA !== sizeB);
 };
 
 /**
@@ -312,7 +342,10 @@ export const buildBrandProducts = ({ brand, productsList = [], galleryProducts =
     // Already represented by a catalog product of this brand → append photos.
     const existing = catalogGroups.find(
       (group) =>
-        (galleryName && group.names.some((name) => isSameProductName(name, galleryName))) ||
+        (galleryName &&
+          group.names.some(
+            (name) => isSameProductName(name, galleryName) && !sizesConflict(name, galleryName)
+          )) ||
         sharesImage(
           group.images.filter((image) => !isPlaceholderImage(image)),
           galleryKeys,
@@ -342,7 +375,8 @@ export const buildBrandProducts = ({ brand, productsList = [], galleryProducts =
     const galleryKeys = getGalleryFileKeys(galleryProduct);
     const existing = extraGroups.find(
       (group) =>
-        isSameProductName(group.name, galleryProduct.name) ||
+        (isSameProductName(group.name, galleryProduct.name) &&
+          !sizesConflict(group.name, galleryProduct.name)) ||
         sharesImage(group.files, galleryKeys, DUPLICATE_STEM_PAIRS)
     );
 

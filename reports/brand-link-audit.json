@@ -1,9 +1,9 @@
 {
-  "created_at": "2026-12-09T23:35:39.824Z",
+  "created_at": "2026-12-09T23:45:16.709Z",
   "totals": {
     "brands": 16,
-    "products": 261,
-    "linked_products": 150,
+    "products": 264,
+    "linked_products": 153,
     "unlinked_products": 111,
     "broken_brand_links": 0
   },
@@ -149,7 +149,7 @@
       "sort_order": 68,
       "logo_url": "/image/brands/assaf.png",
       "starting_price_override": null,
-      "product_count": 29
+      "product_count": 32
     },
     {
       "id": "41f5c0af-ce7c-4448-9fb1-8f38d66122b9",
@@ -1880,6 +1880,11 @@
         "name_en": "ASSAF Discovery Box (6 x 5 ml)"
       },
       {
+        "id": "68f10ace-5f8b-45b6-af72-eefb400ae8ea",
+        "slug": "assaf-assaf-discovery-box-8-pcs-10-ml",
+        "name_en": "Assaf Discovery Box 8 Pcs (10 ml)"
+      },
+      {
         "id": "c4caec68-717d-4635-930b-222063e703a7",
         "slug": "assaf-assaf-discovery-box-8-pcs-25-ml",
         "name_en": "Assaf Discovery Box 8 Pcs (25 ml)"
@@ -1915,6 +1920,11 @@
         "name_en": "Flower Powder Bloom"
       },
       {
+        "id": "88efd3c2-4590-4d72-9c2d-fdec6131900d",
+        "slug": "assaf-frankel-imagination-100-ml",
+        "name_en": "Frankel Imagination (100 ml)"
+      },
+      {
         "id": "867c9fa1-bdc3-4054-9999-8cb1d60406f9",
         "slug": "assaf-frankel-imagination-200-ml",
         "name_en": "Frankel Imagination (200 ml)"
@@ -1928,6 +1938,11 @@
         "id": "a264277e-3724-47ab-83b9-deb6019a6273",
         "slug": "assaf-gris-erik-100-ml",
         "name_en": "Gris Erik (100 ml)"
+      },
+      {
+        "id": "6954227c-cc54-4335-93dc-230b82004eda",
+        "slug": "assaf-gris-erik-200-ml",
+        "name_en": "Gris Erik (200 ml)"
       },
       {
         "id": "5b58f62d-dc44-48fb-860f-364c0216b688",

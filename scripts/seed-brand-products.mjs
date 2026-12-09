@@ -377,11 +377,51 @@ const newRows = [];
 const newKeys = new Set();
 const summary = [];
 
+/** Normalize the many ways a pack size is written (English + Arabic). */
+const SIZE_UNITS = {
+  ml: 'ml',
+  'm l': 'ml',
+  oz: 'oz',
+  pcs: 'pcs',
+  pic: 'pcs',
+  piece: 'pcs',
+  pieces: 'pcs',
+  'قطع': 'pcs',
+  'قطعة': 'pcs',
+  'مل': 'ml',
+};
+
+/** Explicit size in a title ("100 ml", "8 pcs", "6 x 10 ml", "8 قطع (25 مل)"). */
+const getSizeSignature = (name) => {
+  const text = String(name || '').toLowerCase();
+  const tokens = [];
+  const unitPattern = /(\d+(?:\.\d+)?)\s*(ml|m\s*l|oz|pcs|pic|pieces?|قطع|قطعة|مل)/g;
+  let match;
+  while ((match = unitPattern.exec(text))) {
+    const unit = SIZE_UNITS[match[2].replace(/\s+/g, ' ')] || match[2].replace(/\s+/g, ' ');
+    tokens.push(`${Number(match[1])}${unit}`);
+  }
+  // Multipacks written as "6 x 10" / "6 × 10".
+  const packPattern = /(\d+)\s*[x×]\s*(\d+(?:\.\d+)?)/g;
+  while ((match = packPattern.exec(text))) {
+    tokens.push(`${Number(match[1])}x${Number(match[2])}`);
+  }
+  return [...new Set(tokens)].sort().join('|');
+};
+
+/** Same title, unless both titles declare a different explicit size. */
+const sameProductName = (a, b) => {
+  const sizeA = getSizeSignature(a);
+  const sizeB = getSizeSignature(b);
+  if (sizeA && sizeB && sizeA !== sizeB) return false;
+  return isSameProductName(a, b);
+};
+
 const productNameMatches = (product, nameEn, nameAr, rawName) =>
-  isSameProductName(product.name_en, nameEn) ||
-  isSameProductName(product.name_en, rawName) ||
+  sameProductName(product.name_en, nameEn) ||
+  sameProductName(product.name_en, rawName) ||
   (product.name_ar &&
-    (isSameProductName(product.name_ar, nameAr) || isSameProductName(product.name_ar, rawName)));
+    (sameProductName(product.name_ar, nameAr) || sameProductName(product.name_ar, rawName)));
 
 const sharesWithDatabase = (files) =>
   existingImageSets.some((images) => sharesImage(images, files, DUPLICATE_STEM_PAIRS));
@@ -423,13 +463,15 @@ for (const brand of brands) {
       productNameMatches(product, nameEn, nameAr, rawName)
     );
     const duplicateKey = normalizeProductKey(nameEn);
-    const queueKey = `${brand.id}:${duplicateKey || nameEn.toLowerCase()}`;
+    const queueKey = `${brand.id}:${duplicateKey || nameEn.toLowerCase()}:${getSizeSignature(
+      nameEn
+    )}`;
     const alreadyQueued =
       newKeys.has(queueKey) ||
       newRows.some(
         (row) =>
           row.brand_id === brand.id &&
-          (isSameProductName(row.name_en, nameEn) || isSameProductName(row.name_en, rawName))
+          (sameProductName(row.name_en, nameEn) || sameProductName(row.name_en, rawName))
       );
 
     if (alreadyInBrand || alreadyQueued || sharesWithDatabase(group.files)) {

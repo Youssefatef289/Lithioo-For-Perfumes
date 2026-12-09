@@ -48,16 +48,28 @@ Date: 2026-12-10
 | lattafa | 5 | 5 |
 | amarah | 1 | 1 |
 | armaf | 1 | 1 |
-| assaf | 10 | 29 |
+| assaf | 10 | 32 |
 | dkhoon-emirates | 3 | 5 |
 | arabiyat-prestige | 5 | 5 |
 | jean-antoine | 4 | 5 |
 
-- Total products: **205 → 261**
-- Products linked to a brand: **93 → 150**
-- **56** new products imported.
+- Total products: **205 → 264**
+- Products linked to a brand: **93 → 153**
+- **59** new products imported.
 - **0** duplicate slugs.
 - **0** broken brand links.
+
+### Completeness check
+
+- Every image group shown on a storefront brand page now exists as a product row
+  in the database: **0 gallery-only cards** across all 16 brands.
+- Size variants are kept apart, both when seeding and on the storefront. Size
+  detection now understands English and Arabic units (`100 ml`, `8 pcs`,
+  `6 x 5 ml`, `8 قطع`, `(25 مل)`), so e.g. *Frankel Imagination 100 ml* and
+  `200 ml`, or *Discovery Box* `10 ml` / `25 ml` / `6 x 5 ml`, are separate
+  products.
+- The 32 Assaf products in the database now produce 32 distinct storefront
+  cards.
 
 The 111 products that still have no brand belong to brands that are not in the
 `brands` table (Chanel, Dior, Creed, Tom Ford, Victoria's Secret, …). They are
