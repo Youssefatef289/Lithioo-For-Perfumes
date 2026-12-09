@@ -1,5 +1,6 @@
 import React, { useState, useEffect, useCallback } from 'react';
-import { FiPlus, FiEdit2, FiTrash2 } from 'react-icons/fi';
+import { useNavigate } from 'react-router-dom';
+import { FiPlus, FiEdit2, FiTrash2, FiPackage } from 'react-icons/fi';
 import { useAdminLang } from '../contexts/AdminLangContext';
 import { useToast } from '../components/ui/Toast';
 import { supabase, isSupabaseConfigured } from '../../lib/supabaseClient';
@@ -17,6 +18,7 @@ import {
 export default function BrandsPage() {
   const { t, language } = useAdminLang();
   const toast = useToast();
+  const navigate = useNavigate();
 
   const [brands, setBrands] = useState([]);
   const [modalOpen, setModalOpen] = useState(false);
@@ -113,6 +115,12 @@ export default function BrandsPage() {
       is_active: brand.is_active !== false,
     });
     setModalOpen(true);
+  };
+
+  const openBrandProducts = (brand) => {
+    const slug = brand.slug || brand.id;
+    if (!slug) return;
+    navigate(`/admin/brands/${encodeURIComponent(slug)}`);
   };
 
   const handleSave = async (e) => {
@@ -216,8 +224,12 @@ export default function BrandsPage() {
           <Card
             key={b.id || b.slug}
             className="flex flex-col justify-between cursor-pointer hover:border-brand/70 hover:shadow-md transition group"
-            onClick={() => openEdit(b)}
-            title={language === 'ar' ? `اضغط لتعديل براند ${b.name_ar || b.name_en}` : `Click to edit ${b.name_en}`}
+            onClick={() => openBrandProducts(b)}
+            title={
+              language === 'ar'
+                ? `اضغط لعرض منتجات براند ${b.name_ar || b.name_en}`
+                : `Click to view ${b.name_en} products`
+            }
           >
             <div>
               <div className="flex h-24 w-full items-center justify-center rounded-xl bg-neutral-50 p-3 dark:bg-neutral-800 transition group-hover:bg-brand/5">
@@ -275,6 +287,17 @@ export default function BrandsPage() {
               </div>
 
               <div className="flex items-center gap-1">
+                <button
+                  type="button"
+                  onClick={(e) => {
+                    e.stopPropagation();
+                    openBrandProducts(b);
+                  }}
+                  className="rounded-lg p-1.5 text-neutral-400 hover:bg-neutral-100 hover:text-brand dark:hover:bg-neutral-800"
+                  title={language === 'ar' ? 'منتجات البراند' : 'Brand products'}
+                >
+                  <FiPackage size={15} />
+                </button>
                 <button
                   type="button"
                   onClick={(e) => {

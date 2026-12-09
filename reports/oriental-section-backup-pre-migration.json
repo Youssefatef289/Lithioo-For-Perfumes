@@ -1,0 +1,3140 @@
+{
+  "created_at": "2026-12-04T19:11:47.088Z",
+  "sections": [
+    {
+      "id": "6e441f55-84f7-41d2-a464-4473b7136d2e",
+      "slug": "men",
+      "name_en": "Men",
+      "name_ar": "رجالي",
+      "is_active": true
+    },
+    {
+      "id": "b96d3799-1995-486a-b8d8-711b6357915a",
+      "slug": "women",
+      "name_en": "Women",
+      "name_ar": "نسائي",
+      "is_active": true
+    },
+    {
+      "id": "a3cea774-a625-487b-b408-2302087161ef",
+      "slug": "special",
+      "name_en": "Special",
+      "name_ar": "مميز",
+      "is_active": true
+    },
+    {
+      "id": "b3744364-9d25-4869-a952-4b6e4659d331",
+      "slug": "oriental",
+      "name_en": "Oriental",
+      "name_ar": "شرقي",
+      "is_active": true
+    },
+    {
+      "id": "66d33c2f-f953-4086-ac78-78106d5a5928",
+      "slug": "original",
+      "name_en": "Original",
+      "name_ar": "أصلي",
+      "is_active": true
+    },
+    {
+      "id": "18e08c90-f14f-4a0d-8669-62aa577ca3ec",
+      "slug": "variety",
+      "name_en": "Various Products",
+      "name_ar": "منتجات متنوعة",
+      "is_active": true
+    },
+    {
+      "id": "3e261eed-ef20-4cbb-bd6c-90740e576098",
+      "slug": "new-luxury",
+      "name_en": "New Luxury",
+      "name_ar": "فاخر جديد",
+      "is_active": true
+    },
+    {
+      "id": "908c13bf-6976-47c4-9435-a54ddb72b5c9",
+      "slug": "new-diverse",
+      "name_en": "New Collection",
+      "name_ar": "تشكيلة جديدة",
+      "is_active": true
+    }
+  ],
+  "products": [
+    {
+      "id": "587ad725-0d9c-483c-81b6-cbda797a39c8",
+      "slug": "men-24",
+      "name_en": "212 Men NYC",
+      "name_ar": null,
+      "base_price": 450,
+      "brand_id": null,
+      "section_id": "6e441f55-84f7-41d2-a464-4473b7136d2e",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "5dedc69d-43bc-4e3b-8257-ac5ad49ea706",
+      "slug": "9-pm-night-out",
+      "name_en": "9 PM NIGHT OUT",
+      "name_ar": "ناين بي إم نايت أوت",
+      "base_price": 2300,
+      "brand_id": "acbc4466-07cf-4b14-ad87-920ede7a7afc",
+      "section_id": "66d33c2f-f953-4086-ac78-78106d5a5928",
+      "created_at": "2026-11-14T21:23:41.399966+00:00"
+    },
+    {
+      "id": "76150b75-f7e4-4a4d-b2f6-380f7c9ac0d9",
+      "slug": "special-103",
+      "name_en": "Accento",
+      "name_ar": null,
+      "base_price": 700,
+      "brand_id": null,
+      "section_id": "a3cea774-a625-487b-b408-2302087161ef",
+      "created_at": "2026-10-28T18:42:10.322858+00:00"
+    },
+    {
+      "id": "a5076ce0-17bf-46c6-bb25-185fadcb42b7",
+      "slug": "men-6",
+      "name_en": "Acqua Di Gio",
+      "name_ar": null,
+      "base_price": 450,
+      "brand_id": null,
+      "section_id": "6e441f55-84f7-41d2-a464-4473b7136d2e",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "563cc402-7a2b-43e4-a664-ff08e77bacfe",
+      "slug": "nd-afnan-9pm-elixir",
+      "name_en": "Afnan 9 PM Elixir",
+      "name_ar": "عطر أفنان 9 مساءً إكسير",
+      "base_price": 2100,
+      "brand_id": "acbc4466-07cf-4b14-ad87-920ede7a7afc",
+      "section_id": "908c13bf-6976-47c4-9435-a54ddb72b5c9",
+      "created_at": "2026-10-28T18:42:10.322858+00:00"
+    },
+    {
+      "id": "ca628bb8-62c9-42c5-a16f-4ed2859a1010",
+      "slug": "women-45",
+      "name_en": "Agua Del Sol",
+      "name_ar": null,
+      "base_price": 450,
+      "brand_id": null,
+      "section_id": "b96d3799-1995-486a-b8d8-711b6357915a",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "a08645e4-a49c-42cb-9235-3cd7eee480c1",
+      "slug": "special-78",
+      "name_en": "Al Fares Al Asmar",
+      "name_ar": null,
+      "base_price": 700,
+      "brand_id": null,
+      "section_id": "a3cea774-a625-487b-b408-2302087161ef",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "9ef8407c-7240-41a7-b1d4-0ddac29a3254",
+      "slug": "special-83",
+      "name_en": "Al Ghareeb",
+      "name_ar": null,
+      "base_price": 700,
+      "brand_id": null,
+      "section_id": "a3cea774-a625-487b-b408-2302087161ef",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "473d05b2-0a8d-48e4-a67f-ba92d7bc3dd1",
+      "slug": "special-98",
+      "name_en": "Al Hajar Al Aswad (The Black Stone)",
+      "name_ar": null,
+      "base_price": 700,
+      "brand_id": null,
+      "section_id": "a3cea774-a625-487b-b408-2302087161ef",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "12674cd6-8a17-4d2b-99d8-8f1fd67c569e",
+      "slug": "original-115",
+      "name_en": "Al Khitam Musk",
+      "name_ar": null,
+      "base_price": 3500,
+      "brand_id": "029a8fa9-3874-45f3-818d-7f6cd6a8a7b5",
+      "section_id": "66d33c2f-f953-4086-ac78-78106d5a5928",
+      "created_at": "2026-10-28T18:42:10.322858+00:00"
+    },
+    {
+      "id": "737cdaa0-05b5-4e7c-a307-f12e88ea6c10",
+      "slug": "original-126",
+      "name_en": "Al Shams Musk20م",
+      "name_ar": null,
+      "base_price": 500,
+      "brand_id": "44563a21-c547-4dfa-851f-b5000b50e46a",
+      "section_id": "66d33c2f-f953-4086-ac78-78106d5a5928",
+      "created_at": "2026-10-28T18:42:10.322858+00:00"
+    },
+    {
+      "id": "1e8de79e-3053-4158-aaec-4398f6328f5c",
+      "slug": "special-96",
+      "name_en": "Alf Leila Wa Leila (1001 Nights)",
+      "name_ar": null,
+      "base_price": 900,
+      "brand_id": null,
+      "section_id": "a3cea774-a625-487b-b408-2302087161ef",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "988d628e-d157-4f00-b4e6-4b63bed1529d",
+      "slug": "special-73",
+      "name_en": "Amber Desire",
+      "name_ar": null,
+      "base_price": 700,
+      "brand_id": null,
+      "section_id": "a3cea774-a625-487b-b408-2302087161ef",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "06b7ada7-6a6f-4347-8d7c-2203b316d149",
+      "slug": "special-101",
+      "name_en": "Amber Malaki",
+      "name_ar": null,
+      "base_price": 700,
+      "brand_id": null,
+      "section_id": "a3cea774-a625-487b-b408-2302087161ef",
+      "created_at": "2026-10-28T18:42:10.322858+00:00"
+    },
+    {
+      "id": "caafa0d0-27f9-49a2-834e-4d04ba359d43",
+      "slug": "special-113",
+      "name_en": "Ana Abiyedh",
+      "name_ar": null,
+      "base_price": 700,
+      "brand_id": "5b70c96d-cb37-4211-8d19-83c6d1318bfe",
+      "section_id": "a3cea774-a625-487b-b408-2302087161ef",
+      "created_at": "2026-10-28T18:42:10.322858+00:00"
+    },
+    {
+      "id": "b1ecea5c-2123-40bf-89ad-08844018d75f",
+      "slug": "aqriz-100ml",
+      "name_en": "AQRIZ",
+      "name_ar": "أقريز",
+      "base_price": 2300,
+      "brand_id": "3fb1b491-2c7e-489f-86dc-ca097e4c8a15",
+      "section_id": "66d33c2f-f953-4086-ac78-78106d5a5928",
+      "created_at": "2026-11-14T21:23:41.399966+00:00"
+    },
+    {
+      "id": "874a0455-ad1f-4ee6-af15-7f383570fa32",
+      "slug": "nl-arab-obaya",
+      "name_en": "Arab Obaya Body Spray",
+      "name_ar": "بخاخ العباية العربي",
+      "base_price": 700,
+      "brand_id": "69db80ca-2b19-403e-b878-ad9c0bae15d9",
+      "section_id": "3e261eed-ef20-4cbb-bd6c-90740e576098",
+      "created_at": "2026-10-28T18:42:10.322858+00:00"
+    },
+    {
+      "id": "8beba253-e537-4049-a8f5-e2b5b2c8a4b6",
+      "slug": "special-112",
+      "name_en": "Arabians Tonka",
+      "name_ar": null,
+      "base_price": 700,
+      "brand_id": null,
+      "section_id": "a3cea774-a625-487b-b408-2302087161ef",
+      "created_at": "2026-10-28T18:42:10.322858+00:00"
+    },
+    {
+      "id": "73085880-c046-4795-a56c-2e5b594d958f",
+      "slug": "asrar-100ml",
+      "name_en": "Asrar",
+      "name_ar": "أسرار",
+      "base_price": 3200,
+      "brand_id": "516d4e05-0399-4b4d-bca0-500e9a87f965",
+      "section_id": "66d33c2f-f953-4086-ac78-78106d5a5928",
+      "created_at": "2026-11-20T16:02:13.034479+00:00"
+    },
+    {
+      "id": "9f3176c9-4279-4842-8c36-3d735a4e48a3",
+      "slug": "nd-assaf-arrogate-girl",
+      "name_en": "Assaf Arrogate Girl",
+      "name_ar": "عساف أروغيت جيرل",
+      "base_price": 2600,
+      "brand_id": "715b53f7-3330-4e99-90c3-f71e0e68c235",
+      "section_id": "908c13bf-6976-47c4-9435-a54ddb72b5c9",
+      "created_at": "2026-10-28T18:42:10.322858+00:00"
+    },
+    {
+      "id": "e4fbd3b1-b83d-4f08-90d4-73b64880dd94",
+      "slug": "nd-assaf-arrogate-pink-rose",
+      "name_en": "Assaf Arrogate Pink Rose",
+      "name_ar": "عساف أروغيت بينك روز",
+      "base_price": 2400,
+      "brand_id": "715b53f7-3330-4e99-90c3-f71e0e68c235",
+      "section_id": "908c13bf-6976-47c4-9435-a54ddb72b5c9",
+      "created_at": "2026-10-28T18:42:10.322858+00:00"
+    },
+    {
+      "id": "bfdc5658-367b-4169-a1a9-dd0b8889ee32",
+      "slug": "nd-assaf-box-rouge-pink",
+      "name_en": "Assaf Box Rouge Pink",
+      "name_ar": "عساف بوكس أروجيت بينك",
+      "base_price": 4200,
+      "brand_id": "715b53f7-3330-4e99-90c3-f71e0e68c235",
+      "section_id": "908c13bf-6976-47c4-9435-a54ddb72b5c9",
+      "created_at": "2026-11-07T16:09:37.881611+00:00"
+    },
+    {
+      "id": "77157b56-58c1-4c9a-a7dd-4f96ab7adcda",
+      "slug": "nd-assaf-lip-stick",
+      "name_en": "Assaf Lip Stick",
+      "name_ar": "عساف عطر لب ستيك",
+      "base_price": 2400,
+      "brand_id": "715b53f7-3330-4e99-90c3-f71e0e68c235",
+      "section_id": "908c13bf-6976-47c4-9435-a54ddb72b5c9",
+      "created_at": "2026-10-28T18:42:10.322858+00:00"
+    },
+    {
+      "id": "1124a37c-2818-442c-b537-221ec3a0002a",
+      "slug": "nd-assaf-luxury-bukhoor-collection",
+      "name_en": "Assaf Luxury Bukhoor Gift Set",
+      "name_ar": "مجموعة بخور عساف الفاخرة",
+      "base_price": 4500,
+      "brand_id": "715b53f7-3330-4e99-90c3-f71e0e68c235",
+      "section_id": "908c13bf-6976-47c4-9435-a54ddb72b5c9",
+      "created_at": "2026-10-28T18:42:10.322858+00:00"
+    },
+    {
+      "id": "26d9fdf8-ccbc-4b6f-835a-9c5ba209734f",
+      "slug": "men-3",
+      "name_en": "Aventus",
+      "name_ar": null,
+      "base_price": 450,
+      "brand_id": null,
+      "section_id": "6e441f55-84f7-41d2-a464-4473b7136d2e",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "31eb3895-8c9d-458e-beb1-b884f13d3198",
+      "slug": "nd-assaf-aventus-black-elixir-1900",
+      "name_en": "Aventus Black Elixir (200ml)",
+      "name_ar": "عطر أفينتوس بلاك إليكسير 200 مل",
+      "base_price": 2600,
+      "brand_id": null,
+      "section_id": "908c13bf-6976-47c4-9435-a54ddb72b5c9",
+      "created_at": "2026-10-28T18:42:10.322858+00:00"
+    },
+    {
+      "id": "1ea2c390-44ad-4ab7-b470-8b07713b8cb4",
+      "slug": "men-21",
+      "name_en": "Azzaro Chrome",
+      "name_ar": null,
+      "base_price": 450,
+      "brand_id": null,
+      "section_id": "6e441f55-84f7-41d2-a464-4473b7136d2e",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "b783aded-b1b4-4ef0-9395-605e79f4fdba",
+      "slug": "special-110",
+      "name_en": "Baccarat Rouge 540",
+      "name_ar": null,
+      "base_price": 700,
+      "brand_id": null,
+      "section_id": "a3cea774-a625-487b-b408-2302087161ef",
+      "created_at": "2026-10-28T18:42:10.322858+00:00"
+    },
+    {
+      "id": "4e289a04-08e4-4199-a67f-ac252141c51d",
+      "slug": "nl-balas-rose",
+      "name_en": "Balas Rose",
+      "name_ar": "بالاس روز",
+      "base_price": 1700,
+      "brand_id": "44563a21-c547-4dfa-851f-b5000b50e46a",
+      "section_id": "3e261eed-ef20-4cbb-bd6c-90740e576098",
+      "created_at": "2026-10-28T18:42:10.322858+00:00"
+    },
+    {
+      "id": "c3aaaf96-8461-4e21-942b-ebec288d2fda",
+      "slug": "women-42",
+      "name_en": "Bare Vanilla",
+      "name_ar": null,
+      "base_price": 450,
+      "brand_id": null,
+      "section_id": "b96d3799-1995-486a-b8d8-711b6357915a",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "ebce48da-49b6-4498-bda8-cfedb019d6a1",
+      "slug": "women-43",
+      "name_en": "Because It's You",
+      "name_ar": null,
+      "base_price": 450,
+      "brand_id": null,
+      "section_id": "b96d3799-1995-486a-b8d8-711b6357915a",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "82f1052a-80a5-45e2-8e08-503115f09d0d",
+      "slug": "special-84",
+      "name_en": "Bianco Latte",
+      "name_ar": null,
+      "base_price": 700,
+      "brand_id": null,
+      "section_id": "a3cea774-a625-487b-b408-2302087161ef",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "d61bca94-4d46-4607-923b-83dd45486373",
+      "slug": "special-76",
+      "name_en": "Black Afgano",
+      "name_ar": null,
+      "base_price": 700,
+      "brand_id": null,
+      "section_id": "a3cea774-a625-487b-b408-2302087161ef",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "549bb2b5-f91d-457b-ade0-6b4d316301fe",
+      "slug": "original-124",
+      "name_en": "Black Carbon Diamond",
+      "name_ar": null,
+      "base_price": 1700,
+      "brand_id": "44563a21-c547-4dfa-851f-b5000b50e46a",
+      "section_id": "66d33c2f-f953-4086-ac78-78106d5a5928",
+      "created_at": "2026-10-28T18:42:10.322858+00:00"
+    },
+    {
+      "id": "8cca72af-898b-4422-8979-b96e613eb92b",
+      "slug": "nl-black-diamond-incense",
+      "name_en": "Black Diamond Incense",
+      "name_ar": "بلاك دايموند بخور",
+      "base_price": 1700,
+      "brand_id": "44563a21-c547-4dfa-851f-b5000b50e46a",
+      "section_id": "3e261eed-ef20-4cbb-bd6c-90740e576098",
+      "created_at": "2026-10-28T18:42:10.322858+00:00"
+    },
+    {
+      "id": "ca030e55-b9b4-4bd6-b413-e48aff2d235e",
+      "slug": "women-46",
+      "name_en": "Black Opium",
+      "name_ar": null,
+      "base_price": 450,
+      "brand_id": null,
+      "section_id": "b96d3799-1995-486a-b8d8-711b6357915a",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "dc394620-486c-434e-8fd8-f0c225d3c880",
+      "slug": "special-81",
+      "name_en": "Black Orchid",
+      "name_ar": null,
+      "base_price": 700,
+      "brand_id": null,
+      "section_id": "a3cea774-a625-487b-b408-2302087161ef",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "83842b4a-ae87-40b3-841c-82f22bcb6e5a",
+      "slug": "original-116",
+      "name_en": "Black Star",
+      "name_ar": null,
+      "base_price": 2800,
+      "brand_id": "029a8fa9-3874-45f3-818d-7f6cd6a8a7b5",
+      "section_id": "66d33c2f-f953-4086-ac78-78106d5a5928",
+      "created_at": "2026-10-28T18:42:10.322858+00:00"
+    },
+    {
+      "id": "7eb7c627-6b38-473a-b45c-b23f55871c81",
+      "slug": "men-11",
+      "name_en": "Black XS L'Exces",
+      "name_ar": null,
+      "base_price": 450,
+      "brand_id": null,
+      "section_id": "6e441f55-84f7-41d2-a464-4473b7136d2e",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "e2fe0583-0f44-4f1c-b241-9d91ffd7c3ea",
+      "slug": "women-53",
+      "name_en": "Black XS Potion",
+      "name_ar": null,
+      "base_price": 450,
+      "brand_id": null,
+      "section_id": "b96d3799-1995-486a-b8d8-711b6357915a",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "ad84bf2f-9e01-4330-99df-8214bb632996",
+      "slug": "men-1",
+      "name_en": "Bleu de Chanel",
+      "name_ar": null,
+      "base_price": 450,
+      "brand_id": "0fe7aaf5-dae5-4814-9938-0c22ac160e17",
+      "section_id": "6e441f55-84f7-41d2-a464-4473b7136d2e",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "adfb0b7d-5955-4d8a-b082-ff028badca33",
+      "slug": "original-117",
+      "name_en": "Blue Diamond Aqua",
+      "name_ar": null,
+      "base_price": 1700,
+      "brand_id": "44563a21-c547-4dfa-851f-b5000b50e46a",
+      "section_id": "66d33c2f-f953-4086-ac78-78106d5a5928",
+      "created_at": "2026-10-28T18:42:10.322858+00:00"
+    },
+    {
+      "id": "d01145b7-c7dd-4cf0-892d-44d0a7a69e28",
+      "slug": "nd-laverne-blue",
+      "name_en": "Blue Laverne for Men",
+      "name_ar": "لافيرن الأزرق للرجال",
+      "base_price": 2500,
+      "brand_id": "1a69b6c8-45e0-4ddc-b0a4-86ccab9ed5fd",
+      "section_id": "908c13bf-6976-47c4-9435-a54ddb72b5c9",
+      "created_at": "2026-10-28T18:42:10.322858+00:00"
+    },
+    {
+      "id": "9690e29b-9679-4962-81ff-307c3677907f",
+      "slug": "nd-assaf-boisee-classic",
+      "name_en": "Boisee - Classic Collection",
+      "name_ar": "عطر عساف بواسيه - المجموعة الكلاسيكية",
+      "base_price": 3500,
+      "brand_id": "543edbd7-ef0b-4a84-820a-90d4d2bf335c",
+      "section_id": null,
+      "created_at": "2026-10-28T18:42:10.322858+00:00"
+    },
+    {
+      "id": "7ae4b2c9-7846-4e0b-a36b-60515786c52e",
+      "slug": "women-44",
+      "name_en": "Bombshell",
+      "name_ar": null,
+      "base_price": 450,
+      "brand_id": null,
+      "section_id": "b96d3799-1995-486a-b8d8-711b6357915a",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "8e8abc2b-6db0-46c7-8a17-d35ca3e17b2d",
+      "slug": "men-2",
+      "name_en": "Boss Bottled",
+      "name_ar": null,
+      "base_price": 450,
+      "brand_id": "15150d5d-599a-409c-965f-e33f2c930cfa",
+      "section_id": "6e441f55-84f7-41d2-a464-4473b7136d2e",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "84b22c3a-64e8-445c-9c3d-a8c7d4768625",
+      "slug": "men-10",
+      "name_en": "Boss The Scent",
+      "name_ar": null,
+      "base_price": 450,
+      "brand_id": null,
+      "section_id": "6e441f55-84f7-41d2-a464-4473b7136d2e",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "cfa69031-7d68-40bf-9beb-aacab8485a5e",
+      "slug": "original-146",
+      "name_en": "Box Prestige Ruby and Prestige Pearl",
+      "name_ar": null,
+      "base_price": 4500,
+      "brand_id": "543edbd7-ef0b-4a84-820a-90d4d2bf335c",
+      "section_id": "66d33c2f-f953-4086-ac78-78106d5a5928",
+      "created_at": "2026-10-28T18:42:10.322858+00:00"
+    },
+    {
+      "id": "ee2029e3-2911-456f-a63d-d449c41f53fb",
+      "slug": "original-123",
+      "name_en": "Brazilian Tobacco",
+      "name_ar": null,
+      "base_price": 1700,
+      "brand_id": "44563a21-c547-4dfa-851f-b5000b50e46a",
+      "section_id": "66d33c2f-f953-4086-ac78-78106d5a5928",
+      "created_at": "2026-10-28T18:42:10.322858+00:00"
+    },
+    {
+      "id": "95b8ab78-c3d6-4ffe-9ff5-3fd0e0f26c57",
+      "slug": "women-60",
+      "name_en": "Burberry Her",
+      "name_ar": null,
+      "base_price": 450,
+      "brand_id": null,
+      "section_id": "b96d3799-1995-486a-b8d8-711b6357915a",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "697fb750-f72b-4fdc-88fc-9a7799666a34",
+      "slug": "original-120",
+      "name_en": "Candy Musk",
+      "name_ar": null,
+      "base_price": 3000,
+      "brand_id": "543edbd7-ef0b-4a84-820a-90d4d2bf335c",
+      "section_id": "66d33c2f-f953-4086-ac78-78106d5a5928",
+      "created_at": "2026-10-28T18:42:10.322858+00:00"
+    },
+    {
+      "id": "33a6bed1-ab4c-4cee-8dcd-59841d276691",
+      "slug": "original-121",
+      "name_en": "Cedar of Lebanon",
+      "name_ar": null,
+      "base_price": 3500,
+      "brand_id": "029a8fa9-3874-45f3-818d-7f6cd6a8a7b5",
+      "section_id": "66d33c2f-f953-4086-ac78-78106d5a5928",
+      "created_at": "2026-10-28T18:42:10.322858+00:00"
+    },
+    {
+      "id": "679f440e-69b1-463e-bd2c-4677ea6354ac",
+      "slug": "nd-armaf-club-de-nuit",
+      "name_en": "Club De Nuit Intense Man",
+      "name_ar": "كلوب دي نوي إنتنس للرجال",
+      "base_price": 2300,
+      "brand_id": "9637a366-1056-4305-84dd-321351f8379d",
+      "section_id": "908c13bf-6976-47c4-9435-a54ddb72b5c9",
+      "created_at": "2026-10-28T18:42:10.322858+00:00"
+    },
+    {
+      "id": "476e14c4-2c18-4a4d-9d15-842b71c89f9b",
+      "slug": "original-135",
+      "name_en": "Daarej",
+      "name_ar": null,
+      "base_price": 1500,
+      "brand_id": "93bf3527-a0c3-487b-8ad1-beb32eb85508",
+      "section_id": "66d33c2f-f953-4086-ac78-78106d5a5928",
+      "created_at": "2026-10-28T18:42:10.322858+00:00"
+    },
+    {
+      "id": "6b92667d-1b57-44c2-ab5a-53691395fe55",
+      "slug": "special-102",
+      "name_en": "Daarej",
+      "name_ar": null,
+      "base_price": 700,
+      "brand_id": "93bf3527-a0c3-487b-8ad1-beb32eb85508",
+      "section_id": "a3cea774-a625-487b-b408-2302087161ef",
+      "created_at": "2026-10-28T18:42:10.322858+00:00"
+    },
+    {
+      "id": "a58628ec-b7c4-4b0b-98e3-6d00c7745ff1",
+      "slug": "nd-dkhoon-diva-box",
+      "name_en": "Dakhoon Al Emarateya - Diva Box",
+      "name_ar": "بوكس ديفا من دخون الإماراتية",
+      "base_price": 4500,
+      "brand_id": "41f5c0af-ce7c-4448-9fb1-8f38d66122b9",
+      "section_id": "908c13bf-6976-47c4-9435-a54ddb72b5c9",
+      "created_at": "2026-11-07T16:09:37.881611+00:00"
+    },
+    {
+      "id": "4c23b3f6-2501-424c-afeb-7467258f4290",
+      "slug": "nd-dkhoon-special-edition-2-box",
+      "name_en": "Dakhoon Al Emarateya - Special Edition 2 Box",
+      "name_ar": "بوكس سبيشال إديشن 2 من دخون الإماراتية",
+      "base_price": 4500,
+      "brand_id": "41f5c0af-ce7c-4448-9fb1-8f38d66122b9",
+      "section_id": "908c13bf-6976-47c4-9435-a54ddb72b5c9",
+      "created_at": "2026-11-07T16:09:37.881611+00:00"
+    },
+    {
+      "id": "4637c0b8-2d1b-4913-897b-40a8943598da",
+      "slug": "special-94",
+      "name_en": "Deja Vu",
+      "name_ar": null,
+      "base_price": 700,
+      "brand_id": null,
+      "section_id": "a3cea774-a625-487b-b408-2302087161ef",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "ab13a66a-652b-4e66-8c96-3a98f6969b67",
+      "slug": "original-125",
+      "name_en": "Diamond Collection Mini 10 in 1",
+      "name_ar": null,
+      "base_price": 3000,
+      "brand_id": "44563a21-c547-4dfa-851f-b5000b50e46a",
+      "section_id": "66d33c2f-f953-4086-ac78-78106d5a5928",
+      "created_at": "2026-10-28T18:42:10.322858+00:00"
+    },
+    {
+      "id": "2a4badb0-57e4-4f9f-b644-7b1d8a46c286",
+      "slug": "men-16",
+      "name_en": "Dunhill Desire",
+      "name_ar": null,
+      "base_price": 450,
+      "brand_id": null,
+      "section_id": "6e441f55-84f7-41d2-a464-4473b7136d2e",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "47a5af91-6c4d-4355-89a5-f5f1f72e1e9c",
+      "slug": "ehsas-100ml",
+      "name_en": "Ehsas",
+      "name_ar": "إحساس",
+      "base_price": 3000,
+      "brand_id": "516d4e05-0399-4b4d-bca0-500e9a87f965",
+      "section_id": "66d33c2f-f953-4086-ac78-78106d5a5928",
+      "created_at": "2026-11-20T16:02:13.034479+00:00"
+    },
+    {
+      "id": "c6c71e8f-da52-4c1e-aa78-18190a1d43a9",
+      "slug": "ehsas-khas-100ml",
+      "name_en": "Ehsas Khas",
+      "name_ar": "إحساس خاص",
+      "base_price": 4200,
+      "brand_id": "516d4e05-0399-4b4d-bca0-500e9a87f965",
+      "section_id": "66d33c2f-f953-4086-ac78-78106d5a5928",
+      "created_at": "2026-11-20T16:02:13.034479+00:00"
+    },
+    {
+      "id": "106e9038-6ac4-4531-a77a-cb8eb4d0da16",
+      "slug": "original-122",
+      "name_en": "Emerald Soul",
+      "name_ar": null,
+      "base_price": 1700,
+      "brand_id": "44563a21-c547-4dfa-851f-b5000b50e46a",
+      "section_id": "66d33c2f-f953-4086-ac78-78106d5a5928",
+      "created_at": "2026-10-28T18:42:10.322858+00:00"
+    },
+    {
+      "id": "74f629e0-4aa0-47ad-8176-452e6d5378a3",
+      "slug": "special-100",
+      "name_en": "Erba Pura",
+      "name_ar": null,
+      "base_price": 700,
+      "brand_id": null,
+      "section_id": "a3cea774-a625-487b-b408-2302087161ef",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "fa577599-2f79-4588-b9e1-529dce7d6aae",
+      "slug": "men-12",
+      "name_en": "Eros",
+      "name_ar": null,
+      "base_price": 450,
+      "brand_id": null,
+      "section_id": "6e441f55-84f7-41d2-a464-4473b7136d2e",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "57cb884b-bda6-41aa-bbfd-3e117a57b14b",
+      "slug": "women-36",
+      "name_en": "Escada Collection",
+      "name_ar": null,
+      "base_price": 450,
+      "brand_id": null,
+      "section_id": "b96d3799-1995-486a-b8d8-711b6357915a",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "d272ccc0-44b0-4919-ae7d-155de3872254",
+      "slug": "nd-french-avenue-marmara",
+      "name_en": "Extrait de Parfum Marmara",
+      "name_ar": "عطر مرمرة إكستري دي بارفان",
+      "base_price": 2500,
+      "brand_id": "f30c5669-3fab-446e-ac04-7ce77705e11f",
+      "section_id": "908c13bf-6976-47c4-9435-a54ddb72b5c9",
+      "created_at": "2026-10-28T18:42:10.322858+00:00"
+    },
+    {
+      "id": "8a3ea325-a506-457b-8c8e-7abeeb6a9791",
+      "slug": "men-4",
+      "name_en": "Fahrenheit",
+      "name_ar": null,
+      "base_price": 450,
+      "brand_id": null,
+      "section_id": "6e441f55-84f7-41d2-a464-4473b7136d2e",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "b638f081-700a-4e49-8192-b801f0a32225",
+      "slug": "women-59",
+      "name_en": "Fantasy",
+      "name_ar": null,
+      "base_price": 450,
+      "brand_id": null,
+      "section_id": "b96d3799-1995-486a-b8d8-711b6357915a",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "12b869fa-3809-4b82-a539-c15540d22c37",
+      "slug": "faris-al-arabiya-100ml",
+      "name_en": "Faris Al Arabiya",
+      "name_ar": "فارس العربية",
+      "base_price": 3200,
+      "brand_id": "516d4e05-0399-4b4d-bca0-500e9a87f965",
+      "section_id": "66d33c2f-f953-4086-ac78-78106d5a5928",
+      "created_at": "2026-11-20T16:02:13.034479+00:00"
+    },
+    {
+      "id": "9b5ec660-07c1-4966-b2a6-5d27a547fc31",
+      "slug": "special-111",
+      "name_en": "Gobar El Thahab",
+      "name_ar": null,
+      "base_price": 700,
+      "brand_id": null,
+      "section_id": "a3cea774-a625-487b-b408-2302087161ef",
+      "created_at": "2026-10-28T18:42:10.322858+00:00"
+    },
+    {
+      "id": "2fe441be-607c-4245-a7ab-91e0b40e067a",
+      "slug": "women-52",
+      "name_en": "Goddess",
+      "name_ar": null,
+      "base_price": 450,
+      "brand_id": null,
+      "section_id": "b96d3799-1995-486a-b8d8-711b6357915a",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "4d2eb3f8-1a38-4440-a075-f726752e825e",
+      "slug": "women-35",
+      "name_en": "Good Girl",
+      "name_ar": null,
+      "base_price": 450,
+      "brand_id": null,
+      "section_id": "b96d3799-1995-486a-b8d8-711b6357915a",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "508977df-5cbc-4225-905e-5d251b9083c4",
+      "slug": "nl-grey-diamond-collection",
+      "name_en": "Grey Diamond Collection",
+      "name_ar": "جراي دايموند كوليكشن",
+      "base_price": 3500,
+      "brand_id": "44563a21-c547-4dfa-851f-b5000b50e46a",
+      "section_id": "3e261eed-ef20-4cbb-bd6c-90740e576098",
+      "created_at": "2026-10-28T18:42:10.322858+00:00"
+    },
+    {
+      "id": "28068ad1-4615-4813-9317-d47c4a79c697",
+      "slug": "nl-grey-pearl-diamond",
+      "name_en": "Grey Pearl Diamond",
+      "name_ar": "جراي بيرل دايموند",
+      "base_price": 1700,
+      "brand_id": "44563a21-c547-4dfa-851f-b5000b50e46a",
+      "section_id": "3e261eed-ef20-4cbb-bd6c-90740e576098",
+      "created_at": "2026-10-28T18:42:10.322858+00:00"
+    },
+    {
+      "id": "c2c14769-3a75-4148-8068-7967699c3fc1",
+      "slug": "special-97",
+      "name_en": "Hacivat",
+      "name_ar": null,
+      "base_price": 700,
+      "brand_id": null,
+      "section_id": "a3cea774-a625-487b-b408-2302087161ef",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "edbae61b-2d93-4554-b8b2-2e4e795030f3",
+      "slug": "original-128",
+      "name_en": "Hair Length Oil",
+      "name_ar": null,
+      "base_price": 1500,
+      "brand_id": "029a8fa9-3874-45f3-818d-7f6cd6a8a7b5",
+      "section_id": "66d33c2f-f953-4086-ac78-78106d5a5928",
+      "created_at": "2026-10-28T18:42:10.322858+00:00"
+    },
+    {
+      "id": "63a487f5-231a-4d50-b34a-e808439b92bb",
+      "slug": "special-91",
+      "name_en": "Hersh Laheeb",
+      "name_ar": null,
+      "base_price": 700,
+      "brand_id": null,
+      "section_id": "a3cea774-a625-487b-b408-2302087161ef",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "2ec896eb-2eca-48b3-9fd3-46b0f0b8c851",
+      "slug": "special-104",
+      "name_en": "Historic Sahara",
+      "name_ar": null,
+      "base_price": 700,
+      "brand_id": "acbc4466-07cf-4b14-ad87-920ede7a7afc",
+      "section_id": "a3cea774-a625-487b-b408-2302087161ef",
+      "created_at": "2026-10-28T18:42:10.322858+00:00"
+    },
+    {
+      "id": "9536b3aa-8556-4546-803d-7f329eaef216",
+      "slug": "women-67",
+      "name_en": "Icon",
+      "name_ar": null,
+      "base_price": 450,
+      "brand_id": "93bf3527-a0c3-487b-8ad1-beb32eb85508",
+      "section_id": "b96d3799-1995-486a-b8d8-711b6357915a",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "26c87c69-1764-4ca1-bae1-d2580c86c38a",
+      "slug": "women-33",
+      "name_en": "Idôle",
+      "name_ar": null,
+      "base_price": 450,
+      "brand_id": null,
+      "section_id": "b96d3799-1995-486a-b8d8-711b6357915a",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "8853aeb3-8169-431b-bed3-c54e57592e00",
+      "slug": "special-99",
+      "name_en": "Imperial Valley",
+      "name_ar": null,
+      "base_price": 700,
+      "brand_id": null,
+      "section_id": "a3cea774-a625-487b-b408-2302087161ef",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "faa7c2bf-7988-4681-a182-8b262595d739",
+      "slug": "men-28",
+      "name_en": "Invictus",
+      "name_ar": null,
+      "base_price": 450,
+      "brand_id": null,
+      "section_id": "6e441f55-84f7-41d2-a464-4473b7136d2e",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "80b89823-375e-447e-8030-c3cc070a8e8f",
+      "slug": "original-127",
+      "name_en": "Irth Collection",
+      "name_ar": null,
+      "base_price": 4000,
+      "brand_id": "44563a21-c547-4dfa-851f-b5000b50e46a",
+      "section_id": "66d33c2f-f953-4086-ac78-78106d5a5928",
+      "created_at": "2026-10-28T18:42:10.322858+00:00"
+    },
+    {
+      "id": "1a1a6488-1cca-4e69-b6fa-704e8f96feeb",
+      "slug": "women-56",
+      "name_en": "J'adore",
+      "name_ar": null,
+      "base_price": 450,
+      "brand_id": null,
+      "section_id": "b96d3799-1995-486a-b8d8-711b6357915a",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "3249d35c-7161-4980-b38f-f28dc9195952",
+      "slug": "special-86",
+      "name_en": "Jasphil Chill",
+      "name_ar": null,
+      "base_price": 700,
+      "brand_id": null,
+      "section_id": "a3cea774-a625-487b-b408-2302087161ef",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "eae69910-0c84-454e-a11d-29da69d03645",
+      "slug": "nd-jean-antoine-elviera-blush-set",
+      "name_en": "Jean Antoine - Elviera Edition Blush Set",
+      "name_ar": "جان أنطوان - مجموعة إلفيرا إديشن بلش",
+      "base_price": 3000,
+      "brand_id": "01aa106f-beab-46a1-96b0-2d2bb84abb0a",
+      "section_id": "908c13bf-6976-47c4-9435-a54ddb72b5c9",
+      "created_at": "2026-11-07T16:09:37.881611+00:00"
+    },
+    {
+      "id": "7992979d-147c-4b76-887c-e7049669cfdf",
+      "slug": "nd-jean-antoine-elviera-imperio-set",
+      "name_en": "Jean Antoine - Elviera Edition Imperio Set",
+      "name_ar": "جان أنطوان - مجموعة إلفيرا إديشن إمبريو",
+      "base_price": 3000,
+      "brand_id": "01aa106f-beab-46a1-96b0-2d2bb84abb0a",
+      "section_id": "908c13bf-6976-47c4-9435-a54ddb72b5c9",
+      "created_at": "2026-11-07T16:09:37.881611+00:00"
+    },
+    {
+      "id": "00fb52a7-1ef9-46e4-b99c-4582ee573f79",
+      "slug": "nd-jean-antoine-elviera-yum-yum-set",
+      "name_en": "Jean Antoine - Elviera Edition Yum Yum Set",
+      "name_ar": "جان أنطوان - مجموعة إلفيرا إديشن يم يم",
+      "base_price": 3000,
+      "brand_id": "01aa106f-beab-46a1-96b0-2d2bb84abb0a",
+      "section_id": "908c13bf-6976-47c4-9435-a54ddb72b5c9",
+      "created_at": "2026-11-07T16:09:37.881611+00:00"
+    },
+    {
+      "id": "768f54c2-092a-4e4f-b2ed-b8238dd419df",
+      "slug": "men-29",
+      "name_en": "K",
+      "name_ar": null,
+      "base_price": 450,
+      "brand_id": null,
+      "section_id": "6e441f55-84f7-41d2-a464-4473b7136d2e",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "b118398a-3cb7-431a-a3c7-e87bf7f11f50",
+      "slug": "special-85",
+      "name_en": "Kalan",
+      "name_ar": null,
+      "base_price": 700,
+      "brand_id": null,
+      "section_id": "a3cea774-a625-487b-b408-2302087161ef",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "8fdc6f37-3bc9-441c-bcf3-09065850e1e4",
+      "slug": "kalemat-100ml",
+      "name_en": "Kalemat",
+      "name_ar": "كلمات",
+      "base_price": 4200,
+      "brand_id": "516d4e05-0399-4b4d-bca0-500e9a87f965",
+      "section_id": "66d33c2f-f953-4086-ac78-78106d5a5928",
+      "created_at": "2026-11-20T16:02:13.034479+00:00"
+    },
+    {
+      "id": "e50f6847-bb90-480f-93cc-6722239c1117",
+      "slug": "women-66",
+      "name_en": "Katy Perry",
+      "name_ar": null,
+      "base_price": 450,
+      "brand_id": null,
+      "section_id": "b96d3799-1995-486a-b8d8-711b6357915a",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "ac97bc28-35df-4cee-ada1-ef20598e79f3",
+      "slug": "special-92",
+      "name_en": "Khamrah",
+      "name_ar": null,
+      "base_price": 700,
+      "brand_id": "5b70c96d-cb37-4211-8d19-83c6d1318bfe",
+      "section_id": "a3cea774-a625-487b-b408-2302087161ef",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "0cd49420-a0d4-4d5a-b712-bf8f8be65630",
+      "slug": "nd-arabiyat-kohl",
+      "name_en": "Kohl by Arabiyat Prestige",
+      "name_ar": "عطر كحل من عربيات برستيج",
+      "base_price": 2200,
+      "brand_id": "3fb1b491-2c7e-489f-86dc-ca097e4c8a15",
+      "section_id": "908c13bf-6976-47c4-9435-a54ddb72b5c9",
+      "created_at": "2026-10-28T18:42:10.322858+00:00"
+    },
+    {
+      "id": "cae4a0b5-8b2d-444e-9afc-956b42d17dad",
+      "slug": "nd-lador-box",
+      "name_en": "L'ador Box Hair Care Set",
+      "name_ar": "مجموعة لا دور للعناية بالشعر",
+      "base_price": 3000,
+      "brand_id": null,
+      "section_id": "908c13bf-6976-47c4-9435-a54ddb72b5c9",
+      "created_at": "2026-10-28T18:42:10.322858+00:00"
+    },
+    {
+      "id": "b74c80d7-b791-4594-982d-6a0f794de2e7",
+      "slug": "women-37",
+      "name_en": "La Nuit Trésor",
+      "name_ar": null,
+      "base_price": 450,
+      "brand_id": null,
+      "section_id": "b96d3799-1995-486a-b8d8-711b6357915a",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "c7f1f4e7-f554-4798-9444-9753a3b2e52a",
+      "slug": "women-57",
+      "name_en": "La Vie Est Belle",
+      "name_ar": null,
+      "base_price": 450,
+      "brand_id": null,
+      "section_id": "b96d3799-1995-486a-b8d8-711b6357915a",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "9f4bd9fa-8ba4-48e6-99e6-2b15f4c1c182",
+      "slug": "men-5",
+      "name_en": "Lacoste Black",
+      "name_ar": null,
+      "base_price": 450,
+      "brand_id": null,
+      "section_id": "6e441f55-84f7-41d2-a464-4473b7136d2e",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "940fc640-d23e-4d52-837b-db81793107c8",
+      "slug": "men-14",
+      "name_en": "Lacoste White",
+      "name_ar": null,
+      "base_price": 450,
+      "brand_id": null,
+      "section_id": "6e441f55-84f7-41d2-a464-4473b7136d2e",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "581cd312-23be-4a70-a82a-27a526e22925",
+      "slug": "nl-lady-reef",
+      "name_en": "Lady Reef",
+      "name_ar": "ليدي ريف",
+      "base_price": 2300,
+      "brand_id": "69db80ca-2b19-403e-b878-ad9c0bae15d9",
+      "section_id": "3e261eed-ef20-4cbb-bd6c-90740e576098",
+      "created_at": "2026-10-28T18:42:10.322858+00:00"
+    },
+    {
+      "id": "5fbb53d5-3f92-4b04-9a90-1533f63d7ff6",
+      "slug": "nd-lattafa-oud-mood",
+      "name_en": "Lattafa Oud Mood",
+      "name_ar": "عطر لطافة عود مود",
+      "base_price": 1200,
+      "brand_id": "5b70c96d-cb37-4211-8d19-83c6d1318bfe",
+      "section_id": "908c13bf-6976-47c4-9435-a54ddb72b5c9",
+      "created_at": "2026-10-28T18:42:10.322858+00:00"
+    },
+    {
+      "id": "50b7dd31-f3df-4590-8bef-f9e237eb0967",
+      "slug": "special-87",
+      "name_en": "Layton",
+      "name_ar": null,
+      "base_price": 700,
+      "brand_id": null,
+      "section_id": "a3cea774-a625-487b-b408-2302087161ef",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "2d19fcd1-1645-494f-a092-6c18c7857624",
+      "slug": "men-22",
+      "name_en": "Le Male Elixir",
+      "name_ar": null,
+      "base_price": 450,
+      "brand_id": null,
+      "section_id": "6e441f55-84f7-41d2-a464-4473b7136d2e",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "3152411f-de79-434a-b894-fc1012dac9f9",
+      "slug": "men-8",
+      "name_en": "Legend",
+      "name_ar": null,
+      "base_price": 450,
+      "brand_id": null,
+      "section_id": "6e441f55-84f7-41d2-a464-4473b7136d2e",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "f13dc9b5-e6b9-4e93-9a8c-c89d39d6e340",
+      "slug": "women-38",
+      "name_en": "Libre",
+      "name_ar": null,
+      "base_price": 450,
+      "brand_id": null,
+      "section_id": "b96d3799-1995-486a-b8d8-711b6357915a",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "fc4f0976-bfea-4e16-96a8-bb733513f8b0",
+      "slug": "women-62",
+      "name_en": "Love Is Heavenly",
+      "name_ar": null,
+      "base_price": 450,
+      "brand_id": null,
+      "section_id": "b96d3799-1995-486a-b8d8-711b6357915a",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "6b0968c3-5cae-4362-9e5f-54d484212660",
+      "slug": "madera-100ml",
+      "name_en": "Madera",
+      "name_ar": "ماديرا",
+      "base_price": 4200,
+      "brand_id": "516d4e05-0399-4b4d-bca0-500e9a87f965",
+      "section_id": "66d33c2f-f953-4086-ac78-78106d5a5928",
+      "created_at": "2026-11-20T16:02:13.034479+00:00"
+    },
+    {
+      "id": "570de006-3b2f-4c17-a417-a4ebf8d858e4",
+      "slug": "maghnawi-100ml",
+      "name_en": "Maghnawi",
+      "name_ar": "مغناوي",
+      "base_price": 3000,
+      "brand_id": "516d4e05-0399-4b4d-bca0-500e9a87f965",
+      "section_id": "66d33c2f-f953-4086-ac78-78106d5a5928",
+      "created_at": "2026-11-20T20:53:08.131727+00:00"
+    },
+    {
+      "id": "94a3f781-f705-4f7d-8ec1-9f1eeacec540",
+      "slug": "special-114",
+      "name_en": "Manifesto",
+      "name_ar": null,
+      "base_price": 700,
+      "brand_id": null,
+      "section_id": "a3cea774-a625-487b-b408-2302087161ef",
+      "created_at": "2026-10-28T18:42:10.322858+00:00"
+    },
+    {
+      "id": "76f044dc-83d4-4c51-8d96-e0afc23ce8f5",
+      "slug": "men-25",
+      "name_en": "Marbelt Man",
+      "name_ar": null,
+      "base_price": 450,
+      "brand_id": null,
+      "section_id": "6e441f55-84f7-41d2-a464-4473b7136d2e",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "a40f1c74-3467-4a6d-b4b7-59bf80d429f1",
+      "slug": "nl-maroon-diamond-box",
+      "name_en": "Maroon Diamond Box",
+      "name_ar": "مارون دايموند بوكس",
+      "base_price": 3500,
+      "brand_id": "44563a21-c547-4dfa-851f-b5000b50e46a",
+      "section_id": "3e261eed-ef20-4cbb-bd6c-90740e576098",
+      "created_at": "2026-10-28T18:42:10.322858+00:00"
+    },
+    {
+      "id": "25aafeb2-c5e2-4565-8324-3b79d85be0c5",
+      "slug": "nd-other-mashaaer-silver",
+      "name_en": "Mashaaer Silver",
+      "name_ar": "مشاعر فضي",
+      "base_price": 2500,
+      "brand_id": null,
+      "section_id": "908c13bf-6976-47c4-9435-a54ddb72b5c9",
+      "created_at": "2026-10-28T18:42:10.322858+00:00"
+    },
+    {
+      "id": "e7f47df1-567d-4d8a-a671-5797edbd787f",
+      "slug": "special-106",
+      "name_en": "Megamare",
+      "name_ar": null,
+      "base_price": 700,
+      "brand_id": null,
+      "section_id": "a3cea774-a625-487b-b408-2302087161ef",
+      "created_at": "2026-10-28T18:42:10.322858+00:00"
+    },
+    {
+      "id": "fb8d8a71-5552-4c25-81b5-d79ce2c0ff7d",
+      "slug": "women-49",
+      "name_en": "Midnight Fantasy",
+      "name_ar": null,
+      "base_price": 450,
+      "brand_id": null,
+      "section_id": "b96d3799-1995-486a-b8d8-711b6357915a",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "ee181a17-7f12-4656-9b8e-b867f6e50e72",
+      "slug": "nl-mini-diamond-collection",
+      "name_en": "Mini Diamond Collection",
+      "name_ar": "مجموعة ميني دايموند",
+      "base_price": 4500,
+      "brand_id": "44563a21-c547-4dfa-851f-b5000b50e46a",
+      "section_id": "3e261eed-ef20-4cbb-bd6c-90740e576098",
+      "created_at": "2026-10-28T18:42:10.322858+00:00"
+    },
+    {
+      "id": "9c99582b-0fcd-4832-a8c9-66746700cc69",
+      "slug": "nd-assaf-miracle",
+      "name_en": "Miracle Eau De Parfum",
+      "name_ar": "عطر عساف ميراكل",
+      "base_price": 2000,
+      "brand_id": "01aa106f-beab-46a1-96b0-2d2bb84abb0a",
+      "section_id": null,
+      "created_at": "2026-10-28T18:42:10.322858+00:00"
+    },
+    {
+      "id": "2cf59358-6e06-4bbc-a036-059d1f001651",
+      "slug": "women-65",
+      "name_en": "Miss Dior Chérie",
+      "name_ar": null,
+      "base_price": 450,
+      "brand_id": null,
+      "section_id": "b96d3799-1995-486a-b8d8-711b6357915a",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "24adf9ed-59ad-4677-b7a0-e031c45780e8",
+      "slug": "nd-assaf-miss-grey-intense",
+      "name_en": "Miss Gres Intense",
+      "name_ar": "عطر ميس جريس انتنس للنساء",
+      "base_price": 1900,
+      "brand_id": "715b53f7-3330-4e99-90c3-f71e0e68c235",
+      "section_id": "908c13bf-6976-47c4-9435-a54ddb72b5c9",
+      "created_at": "2026-10-28T18:42:10.322858+00:00"
+    },
+    {
+      "id": "3893bbc1-521b-4477-b656-917de7202229",
+      "slug": "women-41",
+      "name_en": "Modern Princess",
+      "name_ar": null,
+      "base_price": 450,
+      "brand_id": null,
+      "section_id": "b96d3799-1995-486a-b8d8-711b6357915a",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "d538540c-f187-4e4f-9902-e79ffbfcef5b",
+      "slug": "nl-moon-collection",
+      "name_en": "Moon Collection",
+      "name_ar": "مون كوليكشن",
+      "base_price": 3500,
+      "brand_id": "44563a21-c547-4dfa-851f-b5000b50e46a",
+      "section_id": "3e261eed-ef20-4cbb-bd6c-90740e576098",
+      "created_at": "2026-10-28T18:42:10.322858+00:00"
+    },
+    {
+      "id": "ec350d17-79d7-4361-ae3f-0f8f3cd5461e",
+      "slug": "women-32",
+      "name_en": "Moon Sparkle",
+      "name_ar": null,
+      "base_price": 450,
+      "brand_id": null,
+      "section_id": "b96d3799-1995-486a-b8d8-711b6357915a",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "8a75588c-fed1-407b-8bd6-074869ac2710",
+      "slug": "special-72",
+      "name_en": "Mukhalaat Maa El Thahab",
+      "name_ar": null,
+      "base_price": 700,
+      "brand_id": null,
+      "section_id": "a3cea774-a625-487b-b408-2302087161ef",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "86d86e4d-a9bb-4c7e-83bf-8360bbc6529f",
+      "slug": "nl-musk-abazh",
+      "name_en": "Musk Abuk Pomegranate",
+      "name_ar": "مسك عبق لرمان",
+      "base_price": 500,
+      "brand_id": "44563a21-c547-4dfa-851f-b5000b50e46a",
+      "section_id": "3e261eed-ef20-4cbb-bd6c-90740e576098",
+      "created_at": "2026-10-28T18:42:10.322858+00:00"
+    },
+    {
+      "id": "a361e2a4-c7cf-44a0-88af-1719b8805492",
+      "slug": "nl-musk-al-fajr",
+      "name_en": "Musk Al Fajr",
+      "name_ar": "مسك الفجر",
+      "base_price": 500,
+      "brand_id": "44563a21-c547-4dfa-851f-b5000b50e46a",
+      "section_id": "3e261eed-ef20-4cbb-bd6c-90740e576098",
+      "created_at": "2026-10-28T18:42:10.322858+00:00"
+    },
+    {
+      "id": "6acf9de2-cd18-4534-9c65-e60bff20605c",
+      "slug": "special-74",
+      "name_en": "Musk Al Tahara",
+      "name_ar": null,
+      "base_price": 700,
+      "brand_id": null,
+      "section_id": "a3cea774-a625-487b-b408-2302087161ef",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "581eaaa6-e28a-4f7c-a7d5-bac7432aca01",
+      "slug": "special-88",
+      "name_en": "Musk Al Tahara Pomegranate",
+      "name_ar": null,
+      "base_price": 700,
+      "brand_id": null,
+      "section_id": "a3cea774-a625-487b-b408-2302087161ef",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "a180e4a5-3496-49d5-bb65-16b34045cfe2",
+      "slug": "special-75",
+      "name_en": "Musk Cherry",
+      "name_ar": null,
+      "base_price": 700,
+      "brand_id": null,
+      "section_id": "a3cea774-a625-487b-b408-2302087161ef",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "37e21367-b230-4052-84b3-68398cf8e61b",
+      "slug": "nd-assaf-noir-classic",
+      "name_en": "Noir - Classic Collection",
+      "name_ar": "عطر عساف نوار - المجموعة الكلاسيكية",
+      "base_price": 3500,
+      "brand_id": "543edbd7-ef0b-4a84-820a-90d4d2bf335c",
+      "section_id": null,
+      "created_at": "2026-10-28T18:42:10.322858+00:00"
+    },
+    {
+      "id": "a277b626-3ba6-48db-aff7-96e17e604750",
+      "slug": "original-131",
+      "name_en": "Nude Coral Diamond",
+      "name_ar": null,
+      "base_price": 1700,
+      "brand_id": "44563a21-c547-4dfa-851f-b5000b50e46a",
+      "section_id": "66d33c2f-f953-4086-ac78-78106d5a5928",
+      "created_at": "2026-10-28T18:42:10.322858+00:00"
+    },
+    {
+      "id": "f6f083ac-3d35-44e6-bafc-1b8d7bec5acd",
+      "slug": "women-58",
+      "name_en": "Olympea",
+      "name_ar": null,
+      "base_price": 450,
+      "brand_id": null,
+      "section_id": "b96d3799-1995-486a-b8d8-711b6357915a",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "91de8a3c-6d60-4a8d-82ff-82fbbed8265a",
+      "slug": "men-18",
+      "name_en": "One Million Elixir",
+      "name_ar": null,
+      "base_price": 450,
+      "brand_id": null,
+      "section_id": "6e441f55-84f7-41d2-a464-4473b7136d2e",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "0c3b806a-70b4-47c0-85e1-acfa88378703",
+      "slug": "men-19",
+      "name_en": "One Million Lucky",
+      "name_ar": null,
+      "base_price": 450,
+      "brand_id": null,
+      "section_id": "6e441f55-84f7-41d2-a464-4473b7136d2e",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "034ef321-76f2-4396-a623-25275a9171c3",
+      "slug": "women-64",
+      "name_en": "Paris Hilton",
+      "name_ar": null,
+      "base_price": 450,
+      "brand_id": null,
+      "section_id": "b96d3799-1995-486a-b8d8-711b6357915a",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "d640570c-ad7f-4e6f-8fd3-d8d2b58f4f95",
+      "slug": "special-93",
+      "name_en": "Percival",
+      "name_ar": null,
+      "base_price": 700,
+      "brand_id": null,
+      "section_id": "a3cea774-a625-487b-b408-2302087161ef",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "3f686677-5e90-4a1c-87e3-df3a26144565",
+      "slug": "men-27",
+      "name_en": "Phantom",
+      "name_ar": null,
+      "base_price": 450,
+      "brand_id": null,
+      "section_id": "6e441f55-84f7-41d2-a464-4473b7136d2e",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "d442b56f-40c6-4763-99f3-6c33ba00e157",
+      "slug": "nl-pink-diamond-sakura",
+      "name_en": "Pink Diamond Sakura",
+      "name_ar": "بينك دايموند ساكورا",
+      "base_price": 1700,
+      "brand_id": "44563a21-c547-4dfa-851f-b5000b50e46a",
+      "section_id": "3e261eed-ef20-4cbb-bd6c-90740e576098",
+      "created_at": "2026-10-28T18:42:10.322858+00:00"
+    },
+    {
+      "id": "e4833ecb-190c-441d-a67d-be5cd1e1dd6c",
+      "slug": "nd-assaf-pink-queen",
+      "name_en": "Pink Queen by Assaf",
+      "name_ar": "عساف بينك كوين",
+      "base_price": 2600,
+      "brand_id": "715b53f7-3330-4e99-90c3-f71e0e68c235",
+      "section_id": "908c13bf-6976-47c4-9435-a54ddb72b5c9",
+      "created_at": "2026-10-28T18:42:10.322858+00:00"
+    },
+    {
+      "id": "fd919ade-a5ff-4a06-b1f6-928971d4b19a",
+      "slug": "special-107",
+      "name_en": "Pomegranate Musk",
+      "name_ar": null,
+      "base_price": 700,
+      "brand_id": null,
+      "section_id": "a3cea774-a625-487b-b408-2302087161ef",
+      "created_at": "2026-10-28T18:42:10.322858+00:00"
+    },
+    {
+      "id": "dd753c8e-23ae-44a8-b6eb-c4eed328ca6b",
+      "slug": "nl-powder-musk",
+      "name_en": "Powder Musk",
+      "name_ar": "باودر مسك",
+      "base_price": 500,
+      "brand_id": "44563a21-c547-4dfa-851f-b5000b50e46a",
+      "section_id": "3e261eed-ef20-4cbb-bd6c-90740e576098",
+      "created_at": "2026-10-28T18:42:10.322858+00:00"
+    },
+    {
+      "id": "37993829-27f9-4f79-8c94-355e291437aa",
+      "slug": "original-132",
+      "name_en": "Prestige Ruby",
+      "name_ar": null,
+      "base_price": 3000,
+      "brand_id": "543edbd7-ef0b-4a84-820a-90d4d2bf335c",
+      "section_id": "66d33c2f-f953-4086-ac78-78106d5a5928",
+      "created_at": "2026-10-28T18:42:10.322858+00:00"
+    },
+    {
+      "id": "93292d43-9a14-477f-94b1-c4ee77b7351b",
+      "slug": "women-51",
+      "name_en": "Private Show",
+      "name_ar": null,
+      "base_price": 450,
+      "brand_id": null,
+      "section_id": "b96d3799-1995-486a-b8d8-711b6357915a",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "d5ce28b4-0b73-48a7-b24d-9e67b0989ed0",
+      "slug": "raees-aurum-arabiyat",
+      "name_en": "RAEES AURUM",
+      "name_ar": "رئيس أوروم",
+      "base_price": 2300,
+      "brand_id": "3fb1b491-2c7e-489f-86dc-ca097e4c8a15",
+      "section_id": "66d33c2f-f953-4086-ac78-78106d5a5928",
+      "created_at": "2026-11-14T21:23:41.399966+00:00"
+    },
+    {
+      "id": "fb6d0e66-29e4-4ebb-8a8e-6d373e779667",
+      "slug": "nd-arabiyat-raees-aurum",
+      "name_en": "Raees Aurum by Arabiyat Prestige",
+      "name_ar": "عطر رئيس أوروم من عربيات برستيج",
+      "base_price": 2300,
+      "brand_id": "3fb1b491-2c7e-489f-86dc-ca097e4c8a15",
+      "section_id": "908c13bf-6976-47c4-9435-a54ddb72b5c9",
+      "created_at": "2026-10-28T18:42:10.322858+00:00"
+    },
+    {
+      "id": "d301b7a7-4bac-4eb1-8bf2-c7dabe502040",
+      "slug": "original-133",
+      "name_en": "Ranat Khalkhal",
+      "name_ar": null,
+      "base_price": 3500,
+      "brand_id": "029a8fa9-3874-45f3-818d-7f6cd6a8a7b5",
+      "section_id": "66d33c2f-f953-4086-ac78-78106d5a5928",
+      "created_at": "2026-10-28T18:42:10.322858+00:00"
+    },
+    {
+      "id": "7190ab44-0ab2-487a-90cc-4c755cb88b82",
+      "slug": "original-134",
+      "name_en": "Ranet Khalkhal",
+      "name_ar": null,
+      "base_price": 3500,
+      "brand_id": "029a8fa9-3874-45f3-818d-7f6cd6a8a7b5",
+      "section_id": "66d33c2f-f953-4086-ac78-78106d5a5928",
+      "created_at": "2026-10-28T18:42:10.322858+00:00"
+    },
+    {
+      "id": "d1efaf61-ee69-468c-9964-aead3c104a2d",
+      "slug": "nd-rasasi-hawas-men",
+      "name_en": "Rasasi Hawas for Men",
+      "name_ar": "عطر رصاصي هوس للرجال",
+      "base_price": 1900,
+      "brand_id": "93bf3527-a0c3-487b-8ad1-beb32eb85508",
+      "section_id": "908c13bf-6976-47c4-9435-a54ddb72b5c9",
+      "created_at": "2026-10-28T18:42:10.322858+00:00"
+    },
+    {
+      "id": "ab72d5dd-11fd-4b20-b19b-fab1dce7b57e",
+      "slug": "nl-reef-29",
+      "name_en": "Reef 29",
+      "name_ar": "ريف 29",
+      "base_price": 750,
+      "brand_id": "69db80ca-2b19-403e-b878-ad9c0bae15d9",
+      "section_id": "3e261eed-ef20-4cbb-bd6c-90740e576098",
+      "created_at": "2026-10-28T18:42:10.322858+00:00"
+    },
+    {
+      "id": "bd9af7f7-7e32-4be5-96b6-3d65d0e58733",
+      "slug": "nl-reef-33",
+      "name_en": "Reef 33 White",
+      "name_ar": "ريف 33 الأبيض",
+      "base_price": 750,
+      "brand_id": "69db80ca-2b19-403e-b878-ad9c0bae15d9",
+      "section_id": "3e261eed-ef20-4cbb-bd6c-90740e576098",
+      "created_at": "2026-10-28T18:42:10.322858+00:00"
+    },
+    {
+      "id": "67a211db-52b6-4054-beed-051511ce6619",
+      "slug": "nl-reef-bluest",
+      "name_en": "Reef Bluest",
+      "name_ar": "ريف بلوست",
+      "base_price": 750,
+      "brand_id": "69db80ca-2b19-403e-b878-ad9c0bae15d9",
+      "section_id": "3e261eed-ef20-4cbb-bd6c-90740e576098",
+      "created_at": "2026-10-28T18:42:10.322858+00:00"
+    },
+    {
+      "id": "865423c4-efc1-4a0c-a8de-3db5d6a13505",
+      "slug": "nl-reef-summer-pink",
+      "name_en": "Reef Summer Pink",
+      "name_ar": "ريف سمر بينك",
+      "base_price": 750,
+      "brand_id": "69db80ca-2b19-403e-b878-ad9c0bae15d9",
+      "section_id": "3e261eed-ef20-4cbb-bd6c-90740e576098",
+      "created_at": "2026-10-28T18:42:10.322858+00:00"
+    },
+    {
+      "id": "5363674c-3327-4402-8809-315f2aecc39c",
+      "slug": "nd-amarah-rehal-forest",
+      "name_en": "Rehal Forest AMARAH by LE BONHEUR",
+      "name_ar": "عطر رحال فورست أمارة من لو بونور",
+      "base_price": 2500,
+      "brand_id": "4053779e-ed55-4c43-aa70-b7ae2cd7aecf",
+      "section_id": "908c13bf-6976-47c4-9435-a54ddb72b5c9",
+      "created_at": "2026-10-28T18:42:10.322858+00:00"
+    },
+    {
+      "id": "20adae2c-2af0-42c4-8c50-15f474fa4f8a",
+      "slug": "nd-arabiyat-revolt",
+      "name_en": "Revolt Uncaged by Arabiyat Prestige",
+      "name_ar": "عطر ريفولت أنكيجد من عربيات برستيج",
+      "base_price": 2300,
+      "brand_id": "3fb1b491-2c7e-489f-86dc-ca097e4c8a15",
+      "section_id": "908c13bf-6976-47c4-9435-a54ddb72b5c9",
+      "created_at": "2026-10-28T18:42:10.322858+00:00"
+    },
+    {
+      "id": "0bb58b3d-afe6-4231-94b0-ea42bbb383ee",
+      "slug": "nl-rif-arab",
+      "name_en": "Rif Arab",
+      "name_ar": "ريف العرب",
+      "base_price": 750,
+      "brand_id": "69db80ca-2b19-403e-b878-ad9c0bae15d9",
+      "section_id": "3e261eed-ef20-4cbb-bd6c-90740e576098",
+      "created_at": "2026-10-28T18:42:10.322858+00:00"
+    },
+    {
+      "id": "73558e3e-6587-4da2-a0de-07b7d6f54bc1",
+      "slug": "nd-assaf-risk-comet",
+      "name_en": "Risk Comet by Assaf",
+      "name_ar": "عطر ريسك كوميت من عساف",
+      "base_price": 2400,
+      "brand_id": "715b53f7-3330-4e99-90c3-f71e0e68c235",
+      "section_id": "908c13bf-6976-47c4-9435-a54ddb72b5c9",
+      "created_at": "2026-10-28T18:42:10.322858+00:00"
+    },
+    {
+      "id": "6800587c-3f27-40e8-9179-d6997687875c",
+      "slug": "women-40",
+      "name_en": "Roberto Cavalli",
+      "name_ar": null,
+      "base_price": 450,
+      "brand_id": null,
+      "section_id": "b96d3799-1995-486a-b8d8-711b6357915a",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "ff6e059d-ecd3-4f48-847d-92f98b0d00e9",
+      "slug": "women-55",
+      "name_en": "Roses Vanille",
+      "name_ar": null,
+      "base_price": 450,
+      "brand_id": null,
+      "section_id": "b96d3799-1995-486a-b8d8-711b6357915a",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "ad3cdd90-01d2-4bad-a400-748b527a0ecd",
+      "slug": "original-137",
+      "name_en": "Royale",
+      "name_ar": null,
+      "base_price": 1000,
+      "brand_id": "93bf3527-a0c3-487b-8ad1-beb32eb85508",
+      "section_id": "66d33c2f-f953-4086-ac78-78106d5a5928",
+      "created_at": "2026-10-28T18:42:10.322858+00:00"
+    },
+    {
+      "id": "9983a30b-f972-45e6-bf8f-fa31f716cc85",
+      "slug": "original-136",
+      "name_en": "Royale Blue",
+      "name_ar": null,
+      "base_price": 1000,
+      "brand_id": "93bf3527-a0c3-487b-8ad1-beb32eb85508",
+      "section_id": "66d33c2f-f953-4086-ac78-78106d5a5928",
+      "created_at": "2026-10-28T18:42:10.322858+00:00"
+    },
+    {
+      "id": "6ce9f705-facf-4be4-a1d2-f21d9089796a",
+      "slug": "nl-sapphire-leather",
+      "name_en": "Sapphire Leather",
+      "name_ar": "سافاير ليذر",
+      "base_price": 1700,
+      "brand_id": "44563a21-c547-4dfa-851f-b5000b50e46a",
+      "section_id": "3e261eed-ef20-4cbb-bd6c-90740e576098",
+      "created_at": "2026-10-28T18:42:10.322858+00:00"
+    },
+    {
+      "id": "1f06c7d0-7213-4e48-a708-2c90398aa2a0",
+      "slug": "original-138",
+      "name_en": "Satin Body Oud",
+      "name_ar": null,
+      "base_price": 3500,
+      "brand_id": "029a8fa9-3874-45f3-818d-7f6cd6a8a7b5",
+      "section_id": "66d33c2f-f953-4086-ac78-78106d5a5928",
+      "created_at": "2026-10-28T18:42:10.322858+00:00"
+    },
+    {
+      "id": "5e2c74b0-8fea-4b59-acbb-385ac15c9816",
+      "slug": "men-20",
+      "name_en": "Sauvage",
+      "name_ar": null,
+      "base_price": 450,
+      "brand_id": null,
+      "section_id": "6e441f55-84f7-41d2-a464-4473b7136d2e",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "00e6fca3-0b72-41c0-a9e0-7dc6c92e0074",
+      "slug": "women-39",
+      "name_en": "Scandal",
+      "name_ar": null,
+      "base_price": 450,
+      "brand_id": null,
+      "section_id": "b96d3799-1995-486a-b8d8-711b6357915a",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "d82d87fd-ea0a-4253-9bb8-6d42b6fc27f8",
+      "slug": "original-129",
+      "name_en": "SEKOON",
+      "name_ar": null,
+      "base_price": 2300,
+      "brand_id": "543edbd7-ef0b-4a84-820a-90d4d2bf335c",
+      "section_id": "66d33c2f-f953-4086-ac78-78106d5a5928",
+      "created_at": "2026-10-28T18:42:10.322858+00:00"
+    },
+    {
+      "id": "2dd3f405-c2e1-4400-95ce-85aad6e6e676",
+      "slug": "special-77",
+      "name_en": "Seqmesk",
+      "name_ar": null,
+      "base_price": 700,
+      "brand_id": null,
+      "section_id": "a3cea774-a625-487b-b408-2302087161ef",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "51aeeabf-67c3-4628-bdf8-2fd5e35bf640",
+      "slug": "original-147",
+      "name_en": "Serious",
+      "name_ar": null,
+      "base_price": 3000,
+      "brand_id": "543edbd7-ef0b-4a84-820a-90d4d2bf335c",
+      "section_id": "66d33c2f-f953-4086-ac78-78106d5a5928",
+      "created_at": "2026-10-28T18:42:10.322858+00:00"
+    },
+    {
+      "id": "d850cdb2-5d8d-400a-852e-092ae982e101",
+      "slug": "special-109",
+      "name_en": "Shaghaf",
+      "name_ar": null,
+      "base_price": 700,
+      "brand_id": null,
+      "section_id": "a3cea774-a625-487b-b408-2302087161ef",
+      "created_at": "2026-10-28T18:42:10.322858+00:00"
+    },
+    {
+      "id": "c8e09d05-95d4-47c9-bf23-e11c56e40c9a",
+      "slug": "original-139",
+      "name_en": "Shahra",
+      "name_ar": null,
+      "base_price": 1500,
+      "brand_id": "93bf3527-a0c3-487b-8ad1-beb32eb85508",
+      "section_id": "66d33c2f-f953-4086-ac78-78106d5a5928",
+      "created_at": "2026-10-28T18:42:10.322858+00:00"
+    },
+    {
+      "id": "0c542ad6-7630-4c41-8544-ee00e171fdca",
+      "slug": "special-71",
+      "name_en": "She Oud",
+      "name_ar": null,
+      "base_price": 700,
+      "brand_id": null,
+      "section_id": "a3cea774-a625-487b-b408-2302087161ef",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "1aecee1d-5628-4fab-a618-ba179a1cd59c",
+      "slug": "women-54",
+      "name_en": "Sí",
+      "name_ar": null,
+      "base_price": 450,
+      "brand_id": null,
+      "section_id": "b96d3799-1995-486a-b8d8-711b6357915a",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "bcf0591e-22e0-420b-a7ba-388581c520ba",
+      "slug": "women-48",
+      "name_en": "Sí Passione",
+      "name_ar": null,
+      "base_price": 450,
+      "brand_id": null,
+      "section_id": "b96d3799-1995-486a-b8d8-711b6357915a",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "b2188b26-5765-43cb-b292-934e287b7a91",
+      "slug": "women-50",
+      "name_en": "Signature",
+      "name_ar": null,
+      "base_price": 450,
+      "brand_id": null,
+      "section_id": "b96d3799-1995-486a-b8d8-711b6357915a",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "0a7a3b15-c854-4523-8b9d-0e6ea1ad9be3",
+      "slug": "nd-dkhoon-signature-rose-gold",
+      "name_en": "Signature Rose Gold",
+      "name_ar": "عطر سيجنتشر روز جولد دخون الإمارات",
+      "base_price": 1950,
+      "brand_id": "41f5c0af-ce7c-4448-9fb1-8f38d66122b9",
+      "section_id": "908c13bf-6976-47c4-9435-a54ddb72b5c9",
+      "created_at": "2026-10-28T18:42:10.322858+00:00"
+    },
+    {
+      "id": "65161658-9f2c-470a-9c87-c32125f3fb79",
+      "slug": "special-79",
+      "name_en": "Silk Musk",
+      "name_ar": null,
+      "base_price": 700,
+      "brand_id": null,
+      "section_id": "a3cea774-a625-487b-b408-2302087161ef",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "d68f9cb9-cccc-486f-bf37-b3406caa96f5",
+      "slug": "nd-lithioo-silk-musk-uae",
+      "name_en": "Silk Musk Eau De Parfum (UAE)",
+      "name_ar": "عطر سيلك مسك أو دي بارفان (الإمارات)",
+      "base_price": 1500,
+      "brand_id": null,
+      "section_id": "908c13bf-6976-47c4-9435-a54ddb72b5c9",
+      "created_at": "2026-10-28T18:42:10.322858+00:00"
+    },
+    {
+      "id": "c582e611-2339-419d-a271-54ea2a268883",
+      "slug": "men-26",
+      "name_en": "Silver Mountain Water",
+      "name_ar": null,
+      "base_price": 450,
+      "brand_id": null,
+      "section_id": "6e441f55-84f7-41d2-a464-4473b7136d2e",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "e8454324-4475-4ed2-b055-c10d0a7f0f2a",
+      "slug": "men-30",
+      "name_en": "Silver Scent",
+      "name_ar": null,
+      "base_price": 450,
+      "brand_id": null,
+      "section_id": "6e441f55-84f7-41d2-a464-4473b7136d2e",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "32832079-e3b0-41b6-b361-becfedaa113f",
+      "slug": "special-108",
+      "name_en": "Sir Al Khulood",
+      "name_ar": null,
+      "base_price": 700,
+      "brand_id": "5b70c96d-cb37-4211-8d19-83c6d1318bfe",
+      "section_id": "a3cea774-a625-487b-b408-2302087161ef",
+      "created_at": "2026-10-28T18:42:10.322858+00:00"
+    },
+    {
+      "id": "44788093-9da7-4ffa-8585-5b17aa132f49",
+      "slug": "original-140",
+      "name_en": "Spanish Tobacco",
+      "name_ar": null,
+      "base_price": 1900,
+      "brand_id": "44563a21-c547-4dfa-851f-b5000b50e46a",
+      "section_id": "66d33c2f-f953-4086-ac78-78106d5a5928",
+      "created_at": "2026-10-28T18:42:10.322858+00:00"
+    },
+    {
+      "id": "b6814fff-0758-490e-8865-dafaea22b29e",
+      "slug": "special-105",
+      "name_en": "Special Nisho",
+      "name_ar": null,
+      "base_price": 700,
+      "brand_id": null,
+      "section_id": "a3cea774-a625-487b-b408-2302087161ef",
+      "created_at": "2026-10-28T18:42:10.322858+00:00"
+    },
+    {
+      "id": "6cfb0df8-4e26-42d1-a07c-f5bb185e8eef",
+      "slug": "nl-splandid",
+      "name_en": "Splandid Pour Homme",
+      "name_ar": "سبلانديد بور هوم",
+      "base_price": 1000,
+      "brand_id": null,
+      "section_id": "3e261eed-ef20-4cbb-bd6c-90740e576098",
+      "created_at": "2026-10-28T18:42:10.322858+00:00"
+    },
+    {
+      "id": "8297f47b-29b5-4225-bc2a-ccd6df719680",
+      "slug": "special-82",
+      "name_en": "Strawberry Musk",
+      "name_ar": null,
+      "base_price": 700,
+      "brand_id": null,
+      "section_id": "a3cea774-a625-487b-b408-2302087161ef",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "ec941ea6-b5ae-4f52-8a56-d611cdb3b26b",
+      "slug": "men-9",
+      "name_en": "Stronger With You",
+      "name_ar": null,
+      "base_price": 450,
+      "brand_id": null,
+      "section_id": "6e441f55-84f7-41d2-a464-4473b7136d2e",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "71392581-1dd8-40eb-8c39-b1aa9fe54c69",
+      "slug": "special-95",
+      "name_en": "Stronger With You Amber",
+      "name_ar": null,
+      "base_price": 700,
+      "brand_id": null,
+      "section_id": "a3cea774-a625-487b-b408-2302087161ef",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "842731a9-1121-4d53-9f63-de47c9ec0064",
+      "slug": "original-141",
+      "name_en": "Summer Collection",
+      "name_ar": null,
+      "base_price": 2000,
+      "brand_id": "44563a21-c547-4dfa-851f-b5000b50e46a",
+      "section_id": "66d33c2f-f953-4086-ac78-78106d5a5928",
+      "created_at": "2026-10-28T18:42:10.322858+00:00"
+    },
+    {
+      "id": "37c87220-8637-4768-bd95-08cc31009950",
+      "slug": "nd-sweet-edition-set",
+      "name_en": "Sweet Edition Collection",
+      "name_ar": "مجموعة سويت إيديشن",
+      "base_price": 3000,
+      "brand_id": null,
+      "section_id": "908c13bf-6976-47c4-9435-a54ddb72b5c9",
+      "created_at": "2026-10-28T18:42:10.322858+00:00"
+    },
+    {
+      "id": "8f0cc684-6375-40d3-b60a-7ed1265cbdc8",
+      "slug": "special-90",
+      "name_en": "Sweet Musk",
+      "name_ar": null,
+      "base_price": 700,
+      "brand_id": null,
+      "section_id": "a3cea774-a625-487b-b408-2302087161ef",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "e92d109a-d0b4-4295-b819-5419ddb46ebd",
+      "slug": "men-23",
+      "name_en": "The Most Wanted",
+      "name_ar": null,
+      "base_price": 450,
+      "brand_id": null,
+      "section_id": "6e441f55-84f7-41d2-a464-4473b7136d2e",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "e22769dc-02c3-4fc3-9ab9-79880243b23c",
+      "slug": "men-7",
+      "name_en": "The One",
+      "name_ar": null,
+      "base_price": 450,
+      "brand_id": null,
+      "section_id": "6e441f55-84f7-41d2-a464-4473b7136d2e",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "3bb240ec-cfb2-475d-ac52-6bf9db097a0c",
+      "slug": "titanium-100ml",
+      "name_en": "Titanium",
+      "name_ar": "تيتانيوم",
+      "base_price": 3200,
+      "brand_id": "516d4e05-0399-4b4d-bca0-500e9a87f965",
+      "section_id": "66d33c2f-f953-4086-ac78-78106d5a5928",
+      "created_at": "2026-11-20T16:02:13.034479+00:00"
+    },
+    {
+      "id": "abb022cc-1b59-4cf4-9d0e-1cd8c456f0c0",
+      "slug": "original-143",
+      "name_en": "Tobacco Body Oud",
+      "name_ar": null,
+      "base_price": 3500,
+      "brand_id": "029a8fa9-3874-45f3-818d-7f6cd6a8a7b5",
+      "section_id": "66d33c2f-f953-4086-ac78-78106d5a5928",
+      "created_at": "2026-10-28T18:42:10.322858+00:00"
+    },
+    {
+      "id": "4ca62bc8-2164-4b19-8677-7bbb418e3e78",
+      "slug": "nd-assaf-triple-aura-set",
+      "name_en": "Triple Aura Set",
+      "name_ar": "مجموعة ثلاثية أورا عساف",
+      "base_price": 3500,
+      "brand_id": "715b53f7-3330-4e99-90c3-f71e0e68c235",
+      "section_id": "908c13bf-6976-47c4-9435-a54ddb72b5c9",
+      "created_at": "2026-11-07T16:09:37.881611+00:00"
+    },
+    {
+      "id": "8466b2a3-9f53-4095-99f2-c3c33a31984d",
+      "slug": "tuwaiq-100ml",
+      "name_en": "Tuwaiq",
+      "name_ar": "طويق",
+      "base_price": 3200,
+      "brand_id": "516d4e05-0399-4b4d-bca0-500e9a87f965",
+      "section_id": "66d33c2f-f953-4086-ac78-78106d5a5928",
+      "created_at": "2026-11-20T16:02:13.034479+00:00"
+    },
+    {
+      "id": "2d52b945-998e-4558-95f8-f19898795743",
+      "slug": "special-89",
+      "name_en": "Tuxedo",
+      "name_ar": null,
+      "base_price": 700,
+      "brand_id": null,
+      "section_id": "a3cea774-a625-487b-b408-2302087161ef",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "11c71168-1d3b-4067-94af-6cdae4011918",
+      "slug": "men-13",
+      "name_en": "Ultra Male",
+      "name_ar": null,
+      "base_price": 450,
+      "brand_id": null,
+      "section_id": "6e441f55-84f7-41d2-a464-4473b7136d2e",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "80006652-743b-46ba-a61d-53220765d7fc",
+      "slug": "women-34",
+      "name_en": "Vanilla 28",
+      "name_ar": null,
+      "base_price": 450,
+      "brand_id": null,
+      "section_id": "b96d3799-1995-486a-b8d8-711b6357915a",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "984a88f4-cce1-4c38-898a-43ce159df10d",
+      "slug": "women-47",
+      "name_en": "Vanilla Candy Rock Sugar",
+      "name_ar": null,
+      "base_price": 450,
+      "brand_id": null,
+      "section_id": "b96d3799-1995-486a-b8d8-711b6357915a",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "75866050-f129-4c2d-ba90-fca5b61d248f",
+      "slug": "women-61",
+      "name_en": "Very Sexy Now",
+      "name_ar": null,
+      "base_price": 450,
+      "brand_id": null,
+      "section_id": "b96d3799-1995-486a-b8d8-711b6357915a",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "8f764499-02f8-40c2-ad4d-67bb27e0a44f",
+      "slug": "women-68",
+      "name_en": "Voce Viva",
+      "name_ar": null,
+      "base_price": 450,
+      "brand_id": null,
+      "section_id": "b96d3799-1995-486a-b8d8-711b6357915a",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "0c04586b-e413-4b4c-905a-692efe3131c9",
+      "slug": "men-15",
+      "name_en": "Voyage",
+      "name_ar": null,
+      "base_price": 450,
+      "brand_id": null,
+      "section_id": "6e441f55-84f7-41d2-a464-4473b7136d2e",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "201e9341-3043-42e4-b9e5-061ab0acf3f7",
+      "slug": "women-63",
+      "name_en": "Wanted Girl",
+      "name_ar": null,
+      "base_price": 450,
+      "brand_id": null,
+      "section_id": "b96d3799-1995-486a-b8d8-711b6357915a",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "832a7dd6-27da-421e-95f9-e8b3708a7b58",
+      "slug": "original-145",
+      "name_en": "White Regent Diamond",
+      "name_ar": null,
+      "base_price": 1700,
+      "brand_id": "44563a21-c547-4dfa-851f-b5000b50e46a",
+      "section_id": "66d33c2f-f953-4086-ac78-78106d5a5928",
+      "created_at": "2026-10-28T18:42:10.322858+00:00"
+    },
+    {
+      "id": "e82c74c9-1ffe-4023-99ce-bd5e3051f19a",
+      "slug": "nd-assaf-wild-colt",
+      "name_en": "Wild Colt by Assaf",
+      "name_ar": "عطر وايلد كولت من عساف",
+      "base_price": 2600,
+      "brand_id": "715b53f7-3330-4e99-90c3-f71e0e68c235",
+      "section_id": "908c13bf-6976-47c4-9435-a54ddb72b5c9",
+      "created_at": "2026-10-28T18:42:10.322858+00:00"
+    },
+    {
+      "id": "27018eea-d9b1-409b-bca6-a7a2b5029b05",
+      "slug": "special-69",
+      "name_en": "Xerjoff",
+      "name_ar": null,
+      "base_price": 700,
+      "brand_id": null,
+      "section_id": "a3cea774-a625-487b-b408-2302087161ef",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "0fd51902-2949-4c9c-8451-2ee2baad3c36",
+      "slug": "men-17",
+      "name_en": "Y",
+      "name_ar": null,
+      "base_price": 450,
+      "brand_id": null,
+      "section_id": "6e441f55-84f7-41d2-a464-4473b7136d2e",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    },
+    {
+      "id": "ded8eac9-8031-4a65-b3fd-2761f3991fc0",
+      "slug": "women-31",
+      "name_en": "Yara Candy",
+      "name_ar": null,
+      "base_price": 450,
+      "brand_id": "5b70c96d-cb37-4211-8d19-83c6d1318bfe",
+      "section_id": "b96d3799-1995-486a-b8d8-711b6357915a",
+      "created_at": "2026-10-28T18:42:09.762637+00:00"
+    }
+  ],
+  "section_products": [
+    {
+      "section_id": "908c13bf-6976-47c4-9435-a54ddb72b5c9",
+      "product_id": "00fb52a7-1ef9-46e4-b99c-4582ee573f79",
+      "position": 0
+    },
+    {
+      "section_id": "908c13bf-6976-47c4-9435-a54ddb72b5c9",
+      "product_id": "eae69910-0c84-454e-a11d-29da69d03645",
+      "position": 0
+    },
+    {
+      "section_id": "908c13bf-6976-47c4-9435-a54ddb72b5c9",
+      "product_id": "1124a37c-2818-442c-b537-221ec3a0002a",
+      "position": 0
+    },
+    {
+      "section_id": "908c13bf-6976-47c4-9435-a54ddb72b5c9",
+      "product_id": "563cc402-7a2b-43e4-a664-ff08e77bacfe",
+      "position": 0
+    },
+    {
+      "section_id": "908c13bf-6976-47c4-9435-a54ddb72b5c9",
+      "product_id": "bfdc5658-367b-4169-a1a9-dd0b8889ee32",
+      "position": 0
+    },
+    {
+      "section_id": "908c13bf-6976-47c4-9435-a54ddb72b5c9",
+      "product_id": "4ca62bc8-2164-4b19-8677-7bbb418e3e78",
+      "position": 0
+    },
+    {
+      "section_id": "908c13bf-6976-47c4-9435-a54ddb72b5c9",
+      "product_id": "a58628ec-b7c4-4b0b-98e3-6d00c7745ff1",
+      "position": 0
+    },
+    {
+      "section_id": "908c13bf-6976-47c4-9435-a54ddb72b5c9",
+      "product_id": "4c23b3f6-2501-424c-afeb-7467258f4290",
+      "position": 0
+    },
+    {
+      "section_id": "908c13bf-6976-47c4-9435-a54ddb72b5c9",
+      "product_id": "7992979d-147c-4b76-887c-e7049669cfdf",
+      "position": 0
+    },
+    {
+      "section_id": "b96d3799-1995-486a-b8d8-711b6357915a",
+      "product_id": "ca628bb8-62c9-42c5-a16f-4ed2859a1010",
+      "position": 0
+    },
+    {
+      "section_id": "6e441f55-84f7-41d2-a464-4473b7136d2e",
+      "product_id": "26d9fdf8-ccbc-4b6f-835a-9c5ba209734f",
+      "position": 0
+    },
+    {
+      "section_id": "6e441f55-84f7-41d2-a464-4473b7136d2e",
+      "product_id": "8a3ea325-a506-457b-8c8e-7abeeb6a9791",
+      "position": 0
+    },
+    {
+      "section_id": "6e441f55-84f7-41d2-a464-4473b7136d2e",
+      "product_id": "9f4bd9fa-8ba4-48e6-99e6-2b15f4c1c182",
+      "position": 0
+    },
+    {
+      "section_id": "6e441f55-84f7-41d2-a464-4473b7136d2e",
+      "product_id": "a5076ce0-17bf-46c6-bb25-185fadcb42b7",
+      "position": 0
+    },
+    {
+      "section_id": "6e441f55-84f7-41d2-a464-4473b7136d2e",
+      "product_id": "e22769dc-02c3-4fc3-9ab9-79880243b23c",
+      "position": 0
+    },
+    {
+      "section_id": "6e441f55-84f7-41d2-a464-4473b7136d2e",
+      "product_id": "ec941ea6-b5ae-4f52-8a56-d611cdb3b26b",
+      "position": 0
+    },
+    {
+      "section_id": "6e441f55-84f7-41d2-a464-4473b7136d2e",
+      "product_id": "84b22c3a-64e8-445c-9c3d-a8c7d4768625",
+      "position": 0
+    },
+    {
+      "section_id": "6e441f55-84f7-41d2-a464-4473b7136d2e",
+      "product_id": "7eb7c627-6b38-473a-b45c-b23f55871c81",
+      "position": 0
+    },
+    {
+      "section_id": "6e441f55-84f7-41d2-a464-4473b7136d2e",
+      "product_id": "fa577599-2f79-4588-b9e1-529dce7d6aae",
+      "position": 0
+    },
+    {
+      "section_id": "6e441f55-84f7-41d2-a464-4473b7136d2e",
+      "product_id": "11c71168-1d3b-4067-94af-6cdae4011918",
+      "position": 0
+    },
+    {
+      "section_id": "6e441f55-84f7-41d2-a464-4473b7136d2e",
+      "product_id": "940fc640-d23e-4d52-837b-db81793107c8",
+      "position": 0
+    },
+    {
+      "section_id": "6e441f55-84f7-41d2-a464-4473b7136d2e",
+      "product_id": "0c04586b-e413-4b4c-905a-692efe3131c9",
+      "position": 0
+    },
+    {
+      "section_id": "6e441f55-84f7-41d2-a464-4473b7136d2e",
+      "product_id": "2a4badb0-57e4-4f9f-b644-7b1d8a46c286",
+      "position": 0
+    },
+    {
+      "section_id": "6e441f55-84f7-41d2-a464-4473b7136d2e",
+      "product_id": "0fd51902-2949-4c9c-8451-2ee2baad3c36",
+      "position": 0
+    },
+    {
+      "section_id": "6e441f55-84f7-41d2-a464-4473b7136d2e",
+      "product_id": "0c3b806a-70b4-47c0-85e1-acfa88378703",
+      "position": 0
+    },
+    {
+      "section_id": "6e441f55-84f7-41d2-a464-4473b7136d2e",
+      "product_id": "5e2c74b0-8fea-4b59-acbb-385ac15c9816",
+      "position": 0
+    },
+    {
+      "section_id": "6e441f55-84f7-41d2-a464-4473b7136d2e",
+      "product_id": "1ea2c390-44ad-4ab7-b470-8b07713b8cb4",
+      "position": 0
+    },
+    {
+      "section_id": "6e441f55-84f7-41d2-a464-4473b7136d2e",
+      "product_id": "2d19fcd1-1645-494f-a092-6c18c7857624",
+      "position": 0
+    },
+    {
+      "section_id": "6e441f55-84f7-41d2-a464-4473b7136d2e",
+      "product_id": "e92d109a-d0b4-4295-b819-5419ddb46ebd",
+      "position": 0
+    },
+    {
+      "section_id": "6e441f55-84f7-41d2-a464-4473b7136d2e",
+      "product_id": "587ad725-0d9c-483c-81b6-cbda797a39c8",
+      "position": 0
+    },
+    {
+      "section_id": "6e441f55-84f7-41d2-a464-4473b7136d2e",
+      "product_id": "76f044dc-83d4-4c51-8d96-e0afc23ce8f5",
+      "position": 0
+    },
+    {
+      "section_id": "6e441f55-84f7-41d2-a464-4473b7136d2e",
+      "product_id": "c582e611-2339-419d-a271-54ea2a268883",
+      "position": 0
+    },
+    {
+      "section_id": "6e441f55-84f7-41d2-a464-4473b7136d2e",
+      "product_id": "3f686677-5e90-4a1c-87e3-df3a26144565",
+      "position": 0
+    },
+    {
+      "section_id": "6e441f55-84f7-41d2-a464-4473b7136d2e",
+      "product_id": "faa7c2bf-7988-4681-a182-8b262595d739",
+      "position": 0
+    },
+    {
+      "section_id": "6e441f55-84f7-41d2-a464-4473b7136d2e",
+      "product_id": "768f54c2-092a-4e4f-b2ed-b8238dd419df",
+      "position": 0
+    },
+    {
+      "section_id": "6e441f55-84f7-41d2-a464-4473b7136d2e",
+      "product_id": "e8454324-4475-4ed2-b055-c10d0a7f0f2a",
+      "position": 0
+    },
+    {
+      "section_id": "b96d3799-1995-486a-b8d8-711b6357915a",
+      "product_id": "ded8eac9-8031-4a65-b3fd-2761f3991fc0",
+      "position": 0
+    },
+    {
+      "section_id": "b96d3799-1995-486a-b8d8-711b6357915a",
+      "product_id": "ec350d17-79d7-4361-ae3f-0f8f3cd5461e",
+      "position": 0
+    },
+    {
+      "section_id": "b96d3799-1995-486a-b8d8-711b6357915a",
+      "product_id": "26c87c69-1764-4ca1-bae1-d2580c86c38a",
+      "position": 0
+    },
+    {
+      "section_id": "b96d3799-1995-486a-b8d8-711b6357915a",
+      "product_id": "80006652-743b-46ba-a61d-53220765d7fc",
+      "position": 0
+    },
+    {
+      "section_id": "b96d3799-1995-486a-b8d8-711b6357915a",
+      "product_id": "4d2eb3f8-1a38-4440-a075-f726752e825e",
+      "position": 0
+    },
+    {
+      "section_id": "b96d3799-1995-486a-b8d8-711b6357915a",
+      "product_id": "57cb884b-bda6-41aa-bbfd-3e117a57b14b",
+      "position": 0
+    },
+    {
+      "section_id": "b96d3799-1995-486a-b8d8-711b6357915a",
+      "product_id": "b74c80d7-b791-4594-982d-6a0f794de2e7",
+      "position": 0
+    },
+    {
+      "section_id": "b96d3799-1995-486a-b8d8-711b6357915a",
+      "product_id": "f13dc9b5-e6b9-4e93-9a8c-c89d39d6e340",
+      "position": 0
+    },
+    {
+      "section_id": "b96d3799-1995-486a-b8d8-711b6357915a",
+      "product_id": "00e6fca3-0b72-41c0-a9e0-7dc6c92e0074",
+      "position": 0
+    },
+    {
+      "section_id": "b96d3799-1995-486a-b8d8-711b6357915a",
+      "product_id": "6800587c-3f27-40e8-9179-d6997687875c",
+      "position": 0
+    },
+    {
+      "section_id": "b96d3799-1995-486a-b8d8-711b6357915a",
+      "product_id": "3893bbc1-521b-4477-b656-917de7202229",
+      "position": 0
+    },
+    {
+      "section_id": "b96d3799-1995-486a-b8d8-711b6357915a",
+      "product_id": "c3aaaf96-8461-4e21-942b-ebec288d2fda",
+      "position": 0
+    },
+    {
+      "section_id": "b96d3799-1995-486a-b8d8-711b6357915a",
+      "product_id": "ebce48da-49b6-4498-bda8-cfedb019d6a1",
+      "position": 0
+    },
+    {
+      "section_id": "b96d3799-1995-486a-b8d8-711b6357915a",
+      "product_id": "7ae4b2c9-7846-4e0b-a36b-60515786c52e",
+      "position": 0
+    },
+    {
+      "section_id": "b96d3799-1995-486a-b8d8-711b6357915a",
+      "product_id": "ca030e55-b9b4-4bd6-b413-e48aff2d235e",
+      "position": 0
+    },
+    {
+      "section_id": "b96d3799-1995-486a-b8d8-711b6357915a",
+      "product_id": "984a88f4-cce1-4c38-898a-43ce159df10d",
+      "position": 0
+    },
+    {
+      "section_id": "b96d3799-1995-486a-b8d8-711b6357915a",
+      "product_id": "bcf0591e-22e0-420b-a7ba-388581c520ba",
+      "position": 0
+    },
+    {
+      "section_id": "b96d3799-1995-486a-b8d8-711b6357915a",
+      "product_id": "fb8d8a71-5552-4c25-81b5-d79ce2c0ff7d",
+      "position": 0
+    },
+    {
+      "section_id": "b96d3799-1995-486a-b8d8-711b6357915a",
+      "product_id": "b2188b26-5765-43cb-b292-934e287b7a91",
+      "position": 0
+    },
+    {
+      "section_id": "b96d3799-1995-486a-b8d8-711b6357915a",
+      "product_id": "93292d43-9a14-477f-94b1-c4ee77b7351b",
+      "position": 0
+    },
+    {
+      "section_id": "b96d3799-1995-486a-b8d8-711b6357915a",
+      "product_id": "2fe441be-607c-4245-a7ab-91e0b40e067a",
+      "position": 0
+    },
+    {
+      "section_id": "b96d3799-1995-486a-b8d8-711b6357915a",
+      "product_id": "e2fe0583-0f44-4f1c-b241-9d91ffd7c3ea",
+      "position": 0
+    },
+    {
+      "section_id": "b96d3799-1995-486a-b8d8-711b6357915a",
+      "product_id": "1aecee1d-5628-4fab-a618-ba179a1cd59c",
+      "position": 0
+    },
+    {
+      "section_id": "b96d3799-1995-486a-b8d8-711b6357915a",
+      "product_id": "ff6e059d-ecd3-4f48-847d-92f98b0d00e9",
+      "position": 0
+    },
+    {
+      "section_id": "b96d3799-1995-486a-b8d8-711b6357915a",
+      "product_id": "1a1a6488-1cca-4e69-b6fa-704e8f96feeb",
+      "position": 0
+    },
+    {
+      "section_id": "b96d3799-1995-486a-b8d8-711b6357915a",
+      "product_id": "c7f1f4e7-f554-4798-9444-9753a3b2e52a",
+      "position": 0
+    },
+    {
+      "section_id": "a3cea774-a625-487b-b408-2302087161ef",
+      "product_id": "06b7ada7-6a6f-4347-8d7c-2203b316d149",
+      "position": 0
+    },
+    {
+      "section_id": "a3cea774-a625-487b-b408-2302087161ef",
+      "product_id": "6b92667d-1b57-44c2-ab5a-53691395fe55",
+      "position": 0
+    },
+    {
+      "section_id": "a3cea774-a625-487b-b408-2302087161ef",
+      "product_id": "76150b75-f7e4-4a4d-b2f6-380f7c9ac0d9",
+      "position": 0
+    },
+    {
+      "section_id": "b96d3799-1995-486a-b8d8-711b6357915a",
+      "product_id": "f6f083ac-3d35-44e6-bafc-1b8d7bec5acd",
+      "position": 0
+    },
+    {
+      "section_id": "b96d3799-1995-486a-b8d8-711b6357915a",
+      "product_id": "b638f081-700a-4e49-8192-b801f0a32225",
+      "position": 0
+    },
+    {
+      "section_id": "b96d3799-1995-486a-b8d8-711b6357915a",
+      "product_id": "95b8ab78-c3d6-4ffe-9ff5-3fd0e0f26c57",
+      "position": 0
+    },
+    {
+      "section_id": "b96d3799-1995-486a-b8d8-711b6357915a",
+      "product_id": "75866050-f129-4c2d-ba90-fca5b61d248f",
+      "position": 0
+    },
+    {
+      "section_id": "b96d3799-1995-486a-b8d8-711b6357915a",
+      "product_id": "fc4f0976-bfea-4e16-96a8-bb733513f8b0",
+      "position": 0
+    },
+    {
+      "section_id": "b96d3799-1995-486a-b8d8-711b6357915a",
+      "product_id": "201e9341-3043-42e4-b9e5-061ab0acf3f7",
+      "position": 0
+    },
+    {
+      "section_id": "b96d3799-1995-486a-b8d8-711b6357915a",
+      "product_id": "034ef321-76f2-4396-a623-25275a9171c3",
+      "position": 0
+    },
+    {
+      "section_id": "b96d3799-1995-486a-b8d8-711b6357915a",
+      "product_id": "2cf59358-6e06-4bbc-a036-059d1f001651",
+      "position": 0
+    },
+    {
+      "section_id": "b96d3799-1995-486a-b8d8-711b6357915a",
+      "product_id": "e50f6847-bb90-480f-93cc-6722239c1117",
+      "position": 0
+    },
+    {
+      "section_id": "b96d3799-1995-486a-b8d8-711b6357915a",
+      "product_id": "9536b3aa-8556-4546-803d-7f329eaef216",
+      "position": 0
+    },
+    {
+      "section_id": "b96d3799-1995-486a-b8d8-711b6357915a",
+      "product_id": "8f764499-02f8-40c2-ad4d-67bb27e0a44f",
+      "position": 0
+    },
+    {
+      "section_id": "a3cea774-a625-487b-b408-2302087161ef",
+      "product_id": "27018eea-d9b1-409b-bca6-a7a2b5029b05",
+      "position": 0
+    },
+    {
+      "section_id": "a3cea774-a625-487b-b408-2302087161ef",
+      "product_id": "0c542ad6-7630-4c41-8544-ee00e171fdca",
+      "position": 0
+    },
+    {
+      "section_id": "a3cea774-a625-487b-b408-2302087161ef",
+      "product_id": "8a75588c-fed1-407b-8bd6-074869ac2710",
+      "position": 0
+    },
+    {
+      "section_id": "a3cea774-a625-487b-b408-2302087161ef",
+      "product_id": "988d628e-d157-4f00-b4e6-4b63bed1529d",
+      "position": 0
+    },
+    {
+      "section_id": "a3cea774-a625-487b-b408-2302087161ef",
+      "product_id": "6acf9de2-cd18-4534-9c65-e60bff20605c",
+      "position": 0
+    },
+    {
+      "section_id": "a3cea774-a625-487b-b408-2302087161ef",
+      "product_id": "a180e4a5-3496-49d5-bb65-16b34045cfe2",
+      "position": 0
+    },
+    {
+      "section_id": "a3cea774-a625-487b-b408-2302087161ef",
+      "product_id": "d61bca94-4d46-4607-923b-83dd45486373",
+      "position": 0
+    },
+    {
+      "section_id": "a3cea774-a625-487b-b408-2302087161ef",
+      "product_id": "2dd3f405-c2e1-4400-95ce-85aad6e6e676",
+      "position": 0
+    },
+    {
+      "section_id": "a3cea774-a625-487b-b408-2302087161ef",
+      "product_id": "a08645e4-a49c-42cb-9235-3cd7eee480c1",
+      "position": 0
+    },
+    {
+      "section_id": "a3cea774-a625-487b-b408-2302087161ef",
+      "product_id": "65161658-9f2c-470a-9c87-c32125f3fb79",
+      "position": 0
+    },
+    {
+      "section_id": "a3cea774-a625-487b-b408-2302087161ef",
+      "product_id": "dc394620-486c-434e-8fd8-f0c225d3c880",
+      "position": 0
+    },
+    {
+      "section_id": "a3cea774-a625-487b-b408-2302087161ef",
+      "product_id": "8297f47b-29b5-4225-bc2a-ccd6df719680",
+      "position": 0
+    },
+    {
+      "section_id": "a3cea774-a625-487b-b408-2302087161ef",
+      "product_id": "9ef8407c-7240-41a7-b1d4-0ddac29a3254",
+      "position": 0
+    },
+    {
+      "section_id": "a3cea774-a625-487b-b408-2302087161ef",
+      "product_id": "82f1052a-80a5-45e2-8e08-503115f09d0d",
+      "position": 0
+    },
+    {
+      "section_id": "a3cea774-a625-487b-b408-2302087161ef",
+      "product_id": "b118398a-3cb7-431a-a3c7-e87bf7f11f50",
+      "position": 0
+    },
+    {
+      "section_id": "a3cea774-a625-487b-b408-2302087161ef",
+      "product_id": "3249d35c-7161-4980-b38f-f28dc9195952",
+      "position": 0
+    },
+    {
+      "section_id": "a3cea774-a625-487b-b408-2302087161ef",
+      "product_id": "50b7dd31-f3df-4590-8bef-f9e237eb0967",
+      "position": 0
+    },
+    {
+      "section_id": "a3cea774-a625-487b-b408-2302087161ef",
+      "product_id": "581eaaa6-e28a-4f7c-a7d5-bac7432aca01",
+      "position": 0
+    },
+    {
+      "section_id": "a3cea774-a625-487b-b408-2302087161ef",
+      "product_id": "2d52b945-998e-4558-95f8-f19898795743",
+      "position": 0
+    },
+    {
+      "section_id": "a3cea774-a625-487b-b408-2302087161ef",
+      "product_id": "8f0cc684-6375-40d3-b60a-7ed1265cbdc8",
+      "position": 0
+    },
+    {
+      "section_id": "a3cea774-a625-487b-b408-2302087161ef",
+      "product_id": "63a487f5-231a-4d50-b34a-e808439b92bb",
+      "position": 0
+    },
+    {
+      "section_id": "a3cea774-a625-487b-b408-2302087161ef",
+      "product_id": "ac97bc28-35df-4cee-ada1-ef20598e79f3",
+      "position": 0
+    },
+    {
+      "section_id": "a3cea774-a625-487b-b408-2302087161ef",
+      "product_id": "d640570c-ad7f-4e6f-8fd3-d8d2b58f4f95",
+      "position": 0
+    },
+    {
+      "section_id": "a3cea774-a625-487b-b408-2302087161ef",
+      "product_id": "4637c0b8-2d1b-4913-897b-40a8943598da",
+      "position": 0
+    },
+    {
+      "section_id": "a3cea774-a625-487b-b408-2302087161ef",
+      "product_id": "71392581-1dd8-40eb-8c39-b1aa9fe54c69",
+      "position": 0
+    },
+    {
+      "section_id": "a3cea774-a625-487b-b408-2302087161ef",
+      "product_id": "1e8de79e-3053-4158-aaec-4398f6328f5c",
+      "position": 0
+    },
+    {
+      "section_id": "a3cea774-a625-487b-b408-2302087161ef",
+      "product_id": "c2c14769-3a75-4148-8068-7967699c3fc1",
+      "position": 0
+    },
+    {
+      "section_id": "a3cea774-a625-487b-b408-2302087161ef",
+      "product_id": "473d05b2-0a8d-48e4-a67f-ba92d7bc3dd1",
+      "position": 0
+    },
+    {
+      "section_id": "a3cea774-a625-487b-b408-2302087161ef",
+      "product_id": "8853aeb3-8169-431b-bed3-c54e57592e00",
+      "position": 0
+    },
+    {
+      "section_id": "a3cea774-a625-487b-b408-2302087161ef",
+      "product_id": "74f629e0-4aa0-47ad-8176-452e6d5378a3",
+      "position": 0
+    },
+    {
+      "section_id": "6e441f55-84f7-41d2-a464-4473b7136d2e",
+      "product_id": "3152411f-de79-434a-b894-fc1012dac9f9",
+      "position": 0
+    },
+    {
+      "section_id": "a3cea774-a625-487b-b408-2302087161ef",
+      "product_id": "2ec896eb-2eca-48b3-9fd3-46b0f0b8c851",
+      "position": 0
+    },
+    {
+      "section_id": "a3cea774-a625-487b-b408-2302087161ef",
+      "product_id": "b6814fff-0758-490e-8865-dafaea22b29e",
+      "position": 0
+    },
+    {
+      "section_id": "a3cea774-a625-487b-b408-2302087161ef",
+      "product_id": "e7f47df1-567d-4d8a-a671-5797edbd787f",
+      "position": 0
+    },
+    {
+      "section_id": "a3cea774-a625-487b-b408-2302087161ef",
+      "product_id": "fd919ade-a5ff-4a06-b1f6-928971d4b19a",
+      "position": 0
+    },
+    {
+      "section_id": "a3cea774-a625-487b-b408-2302087161ef",
+      "product_id": "32832079-e3b0-41b6-b361-becfedaa113f",
+      "position": 0
+    },
+    {
+      "section_id": "a3cea774-a625-487b-b408-2302087161ef",
+      "product_id": "d850cdb2-5d8d-400a-852e-092ae982e101",
+      "position": 0
+    },
+    {
+      "section_id": "a3cea774-a625-487b-b408-2302087161ef",
+      "product_id": "b783aded-b1b4-4ef0-9395-605e79f4fdba",
+      "position": 0
+    },
+    {
+      "section_id": "a3cea774-a625-487b-b408-2302087161ef",
+      "product_id": "9b5ec660-07c1-4966-b2a6-5d27a547fc31",
+      "position": 0
+    },
+    {
+      "section_id": "a3cea774-a625-487b-b408-2302087161ef",
+      "product_id": "8beba253-e537-4049-a8f5-e2b5b2c8a4b6",
+      "position": 0
+    },
+    {
+      "section_id": "a3cea774-a625-487b-b408-2302087161ef",
+      "product_id": "caafa0d0-27f9-49a2-834e-4d04ba359d43",
+      "position": 0
+    },
+    {
+      "section_id": "a3cea774-a625-487b-b408-2302087161ef",
+      "product_id": "94a3f781-f705-4f7d-8ec1-9f1eeacec540",
+      "position": 0
+    },
+    {
+      "section_id": "66d33c2f-f953-4086-ac78-78106d5a5928",
+      "product_id": "adfb0b7d-5955-4d8a-b082-ff028badca33",
+      "position": 0
+    },
+    {
+      "section_id": "66d33c2f-f953-4086-ac78-78106d5a5928",
+      "product_id": "697fb750-f72b-4fdc-88fc-9a7799666a34",
+      "position": 0
+    },
+    {
+      "section_id": "6e441f55-84f7-41d2-a464-4473b7136d2e",
+      "product_id": "91de8a3c-6d60-4a8d-82ff-82fbbed8265a",
+      "position": 0
+    },
+    {
+      "section_id": "66d33c2f-f953-4086-ac78-78106d5a5928",
+      "product_id": "ee2029e3-2911-456f-a63d-d449c41f53fb",
+      "position": 0
+    },
+    {
+      "section_id": "66d33c2f-f953-4086-ac78-78106d5a5928",
+      "product_id": "549bb2b5-f91d-457b-ade0-6b4d316301fe",
+      "position": 0
+    },
+    {
+      "section_id": "66d33c2f-f953-4086-ac78-78106d5a5928",
+      "product_id": "ab13a66a-652b-4e66-8c96-3a98f6969b67",
+      "position": 0
+    },
+    {
+      "section_id": "66d33c2f-f953-4086-ac78-78106d5a5928",
+      "product_id": "edbae61b-2d93-4554-b8b2-2e4e795030f3",
+      "position": 0
+    },
+    {
+      "section_id": "66d33c2f-f953-4086-ac78-78106d5a5928",
+      "product_id": "a277b626-3ba6-48db-aff7-96e17e604750",
+      "position": 0
+    },
+    {
+      "section_id": "66d33c2f-f953-4086-ac78-78106d5a5928",
+      "product_id": "d301b7a7-4bac-4eb1-8bf2-c7dabe502040",
+      "position": 0
+    },
+    {
+      "section_id": "66d33c2f-f953-4086-ac78-78106d5a5928",
+      "product_id": "7190ab44-0ab2-487a-90cc-4c755cb88b82",
+      "position": 0
+    },
+    {
+      "section_id": "66d33c2f-f953-4086-ac78-78106d5a5928",
+      "product_id": "476e14c4-2c18-4a4d-9d15-842b71c89f9b",
+      "position": 0
+    },
+    {
+      "section_id": "66d33c2f-f953-4086-ac78-78106d5a5928",
+      "product_id": "9983a30b-f972-45e6-bf8f-fa31f716cc85",
+      "position": 0
+    },
+    {
+      "section_id": "66d33c2f-f953-4086-ac78-78106d5a5928",
+      "product_id": "ad3cdd90-01d2-4bad-a400-748b527a0ecd",
+      "position": 0
+    },
+    {
+      "section_id": "66d33c2f-f953-4086-ac78-78106d5a5928",
+      "product_id": "c8e09d05-95d4-47c9-bf23-e11c56e40c9a",
+      "position": 0
+    },
+    {
+      "section_id": "66d33c2f-f953-4086-ac78-78106d5a5928",
+      "product_id": "44788093-9da7-4ffa-8585-5b17aa132f49",
+      "position": 0
+    },
+    {
+      "section_id": "66d33c2f-f953-4086-ac78-78106d5a5928",
+      "product_id": "842731a9-1121-4d53-9f63-de47c9ec0064",
+      "position": 0
+    },
+    {
+      "section_id": "66d33c2f-f953-4086-ac78-78106d5a5928",
+      "product_id": "832a7dd6-27da-421e-95f9-e8b3708a7b58",
+      "position": 0
+    },
+    {
+      "section_id": "3e261eed-ef20-4cbb-bd6c-90740e576098",
+      "product_id": "d442b56f-40c6-4763-99f3-6c33ba00e157",
+      "position": 0
+    },
+    {
+      "section_id": "3e261eed-ef20-4cbb-bd6c-90740e576098",
+      "product_id": "28068ad1-4615-4813-9317-d47c4a79c697",
+      "position": 0
+    },
+    {
+      "section_id": "3e261eed-ef20-4cbb-bd6c-90740e576098",
+      "product_id": "4e289a04-08e4-4199-a67f-ac252141c51d",
+      "position": 0
+    },
+    {
+      "section_id": "3e261eed-ef20-4cbb-bd6c-90740e576098",
+      "product_id": "6ce9f705-facf-4be4-a1d2-f21d9089796a",
+      "position": 0
+    },
+    {
+      "section_id": "3e261eed-ef20-4cbb-bd6c-90740e576098",
+      "product_id": "8cca72af-898b-4422-8979-b96e613eb92b",
+      "position": 0
+    },
+    {
+      "section_id": "3e261eed-ef20-4cbb-bd6c-90740e576098",
+      "product_id": "ee181a17-7f12-4656-9b8e-b867f6e50e72",
+      "position": 0
+    },
+    {
+      "section_id": "908c13bf-6976-47c4-9435-a54ddb72b5c9",
+      "product_id": "31eb3895-8c9d-458e-beb1-b884f13d3198",
+      "position": 0
+    },
+    {
+      "section_id": "3e261eed-ef20-4cbb-bd6c-90740e576098",
+      "product_id": "d538540c-f187-4e4f-9902-e79ffbfcef5b",
+      "position": 0
+    },
+    {
+      "section_id": "3e261eed-ef20-4cbb-bd6c-90740e576098",
+      "product_id": "508977df-5cbc-4225-905e-5d251b9083c4",
+      "position": 0
+    },
+    {
+      "section_id": "3e261eed-ef20-4cbb-bd6c-90740e576098",
+      "product_id": "a40f1c74-3467-4a6d-b4b7-59bf80d429f1",
+      "position": 0
+    },
+    {
+      "section_id": "3e261eed-ef20-4cbb-bd6c-90740e576098",
+      "product_id": "dd753c8e-23ae-44a8-b6eb-c4eed328ca6b",
+      "position": 0
+    },
+    {
+      "section_id": "3e261eed-ef20-4cbb-bd6c-90740e576098",
+      "product_id": "6cfb0df8-4e26-42d1-a07c-f5bb185e8eef",
+      "position": 0
+    },
+    {
+      "section_id": "3e261eed-ef20-4cbb-bd6c-90740e576098",
+      "product_id": "581cd312-23be-4a70-a82a-27a526e22925",
+      "position": 0
+    },
+    {
+      "section_id": "3e261eed-ef20-4cbb-bd6c-90740e576098",
+      "product_id": "67a211db-52b6-4054-beed-051511ce6619",
+      "position": 0
+    },
+    {
+      "section_id": "3e261eed-ef20-4cbb-bd6c-90740e576098",
+      "product_id": "bd9af7f7-7e32-4be5-96b6-3d65d0e58733",
+      "position": 0
+    },
+    {
+      "section_id": "3e261eed-ef20-4cbb-bd6c-90740e576098",
+      "product_id": "865423c4-efc1-4a0c-a8de-3db5d6a13505",
+      "position": 0
+    },
+    {
+      "section_id": "3e261eed-ef20-4cbb-bd6c-90740e576098",
+      "product_id": "ab72d5dd-11fd-4b20-b19b-fab1dce7b57e",
+      "position": 0
+    },
+    {
+      "section_id": "3e261eed-ef20-4cbb-bd6c-90740e576098",
+      "product_id": "0bb58b3d-afe6-4231-94b0-ea42bbb383ee",
+      "position": 0
+    },
+    {
+      "section_id": "3e261eed-ef20-4cbb-bd6c-90740e576098",
+      "product_id": "874a0455-ad1f-4ee6-af15-7f383570fa32",
+      "position": 0
+    },
+    {
+      "section_id": "908c13bf-6976-47c4-9435-a54ddb72b5c9",
+      "product_id": "e4fbd3b1-b83d-4f08-90d4-73b64880dd94",
+      "position": 0
+    },
+    {
+      "section_id": "908c13bf-6976-47c4-9435-a54ddb72b5c9",
+      "product_id": "9f3176c9-4279-4842-8c36-3d735a4e48a3",
+      "position": 0
+    },
+    {
+      "section_id": "908c13bf-6976-47c4-9435-a54ddb72b5c9",
+      "product_id": "77157b56-58c1-4c9a-a7dd-4f96ab7adcda",
+      "position": 0
+    },
+    {
+      "section_id": "908c13bf-6976-47c4-9435-a54ddb72b5c9",
+      "product_id": "e4833ecb-190c-441d-a67d-be5cd1e1dd6c",
+      "position": 0
+    },
+    {
+      "section_id": "908c13bf-6976-47c4-9435-a54ddb72b5c9",
+      "product_id": "d1efaf61-ee69-468c-9964-aead3c104a2d",
+      "position": 0
+    },
+    {
+      "section_id": "908c13bf-6976-47c4-9435-a54ddb72b5c9",
+      "product_id": "37c87220-8637-4768-bd95-08cc31009950",
+      "position": 0
+    },
+    {
+      "section_id": "908c13bf-6976-47c4-9435-a54ddb72b5c9",
+      "product_id": "cae4a0b5-8b2d-444e-9afc-956b42d17dad",
+      "position": 0
+    },
+    {
+      "section_id": "908c13bf-6976-47c4-9435-a54ddb72b5c9",
+      "product_id": "73558e3e-6587-4da2-a0de-07b7d6f54bc1",
+      "position": 0
+    },
+    {
+      "section_id": "908c13bf-6976-47c4-9435-a54ddb72b5c9",
+      "product_id": "0a7a3b15-c854-4523-8b9d-0e6ea1ad9be3",
+      "position": 0
+    },
+    {
+      "section_id": "908c13bf-6976-47c4-9435-a54ddb72b5c9",
+      "product_id": "679f440e-69b1-463e-bd2c-4677ea6354ac",
+      "position": 0
+    },
+    {
+      "section_id": "908c13bf-6976-47c4-9435-a54ddb72b5c9",
+      "product_id": "20adae2c-2af0-42c4-8c50-15f474fa4f8a",
+      "position": 0
+    },
+    {
+      "section_id": "908c13bf-6976-47c4-9435-a54ddb72b5c9",
+      "product_id": "d01145b7-c7dd-4cf0-892d-44d0a7a69e28",
+      "position": 0
+    },
+    {
+      "section_id": "908c13bf-6976-47c4-9435-a54ddb72b5c9",
+      "product_id": "e82c74c9-1ffe-4023-99ce-bd5e3051f19a",
+      "position": 0
+    },
+    {
+      "section_id": "908c13bf-6976-47c4-9435-a54ddb72b5c9",
+      "product_id": "25aafeb2-c5e2-4565-8324-3b79d85be0c5",
+      "position": 0
+    },
+    {
+      "section_id": "908c13bf-6976-47c4-9435-a54ddb72b5c9",
+      "product_id": "5fbb53d5-3f92-4b04-9a90-1533f63d7ff6",
+      "position": 0
+    },
+    {
+      "section_id": "908c13bf-6976-47c4-9435-a54ddb72b5c9",
+      "product_id": "5363674c-3327-4402-8809-315f2aecc39c",
+      "position": 0
+    },
+    {
+      "section_id": "908c13bf-6976-47c4-9435-a54ddb72b5c9",
+      "product_id": "d68f9cb9-cccc-486f-bf37-b3406caa96f5",
+      "position": 0
+    },
+    {
+      "section_id": "908c13bf-6976-47c4-9435-a54ddb72b5c9",
+      "product_id": "0cd49420-a0d4-4d5a-b712-bf8f8be65630",
+      "position": 0
+    },
+    {
+      "section_id": "908c13bf-6976-47c4-9435-a54ddb72b5c9",
+      "product_id": "fb6d0e66-29e4-4ebb-8a8e-6d373e779667",
+      "position": 0
+    },
+    {
+      "section_id": "66d33c2f-f953-4086-ac78-78106d5a5928",
+      "product_id": "b1ecea5c-2123-40bf-89ad-08844018d75f",
+      "position": 1
+    },
+    {
+      "section_id": "66d33c2f-f953-4086-ac78-78106d5a5928",
+      "product_id": "106e9038-6ac4-4531-a77a-cb8eb4d0da16",
+      "position": 0
+    },
+    {
+      "section_id": "66d33c2f-f953-4086-ac78-78106d5a5928",
+      "product_id": "73085880-c046-4795-a56c-2e5b594d958f",
+      "position": 0
+    },
+    {
+      "section_id": "66d33c2f-f953-4086-ac78-78106d5a5928",
+      "product_id": "47a5af91-6c4d-4355-89a5-f5f1f72e1e9c",
+      "position": 0
+    },
+    {
+      "section_id": "66d33c2f-f953-4086-ac78-78106d5a5928",
+      "product_id": "c6c71e8f-da52-4c1e-aa78-18190a1d43a9",
+      "position": 0
+    },
+    {
+      "section_id": "66d33c2f-f953-4086-ac78-78106d5a5928",
+      "product_id": "8fdc6f37-3bc9-441c-bcf3-09065850e1e4",
+      "position": 0
+    },
+    {
+      "section_id": "66d33c2f-f953-4086-ac78-78106d5a5928",
+      "product_id": "3bb240ec-cfb2-475d-ac52-6bf9db097a0c",
+      "position": 0
+    },
+    {
+      "section_id": "66d33c2f-f953-4086-ac78-78106d5a5928",
+      "product_id": "8466b2a3-9f53-4095-99f2-c3c33a31984d",
+      "position": 0
+    },
+    {
+      "section_id": "66d33c2f-f953-4086-ac78-78106d5a5928",
+      "product_id": "570de006-3b2f-4c17-a417-a4ebf8d858e4",
+      "position": 0
+    },
+    {
+      "section_id": "66d33c2f-f953-4086-ac78-78106d5a5928",
+      "product_id": "12b869fa-3809-4b82-a539-c15540d22c37",
+      "position": 0
+    },
+    {
+      "section_id": "66d33c2f-f953-4086-ac78-78106d5a5928",
+      "product_id": "d5ce28b4-0b73-48a7-b24d-9e67b0989ed0",
+      "position": 0
+    },
+    {
+      "section_id": "66d33c2f-f953-4086-ac78-78106d5a5928",
+      "product_id": "5dedc69d-43bc-4e3b-8257-ac5ad49ea706",
+      "position": 0
+    },
+    {
+      "section_id": "66d33c2f-f953-4086-ac78-78106d5a5928",
+      "product_id": "6b0968c3-5cae-4362-9e5f-54d484212660",
+      "position": 0
+    },
+    {
+      "section_id": "6e441f55-84f7-41d2-a464-4473b7136d2e",
+      "product_id": "8e8abc2b-6db0-46c7-8a17-d35ca3e17b2d",
+      "position": 0
+    },
+    {
+      "section_id": "6e441f55-84f7-41d2-a464-4473b7136d2e",
+      "product_id": "ad84bf2f-9e01-4330-99df-8214bb632996",
+      "position": 0
+    },
+    {
+      "section_id": "66d33c2f-f953-4086-ac78-78106d5a5928",
+      "product_id": "33a6bed1-ab4c-4cee-8dcd-59841d276691",
+      "position": 0
+    },
+    {
+      "section_id": "66d33c2f-f953-4086-ac78-78106d5a5928",
+      "product_id": "83842b4a-ae87-40b3-841c-82f22bcb6e5a",
+      "position": 0
+    },
+    {
+      "section_id": "66d33c2f-f953-4086-ac78-78106d5a5928",
+      "product_id": "12674cd6-8a17-4d2b-99d8-8f1fd67c569e",
+      "position": 0
+    },
+    {
+      "section_id": "66d33c2f-f953-4086-ac78-78106d5a5928",
+      "product_id": "abb022cc-1b59-4cf4-9d0e-1cd8c456f0c0",
+      "position": 0
+    },
+    {
+      "section_id": "66d33c2f-f953-4086-ac78-78106d5a5928",
+      "product_id": "80b89823-375e-447e-8030-c3cc070a8e8f",
+      "position": 0
+    },
+    {
+      "section_id": "66d33c2f-f953-4086-ac78-78106d5a5928",
+      "product_id": "d82d87fd-ea0a-4253-9bb8-6d42b6fc27f8",
+      "position": 0
+    },
+    {
+      "section_id": "66d33c2f-f953-4086-ac78-78106d5a5928",
+      "product_id": "37993829-27f9-4f79-8c94-355e291437aa",
+      "position": 0
+    },
+    {
+      "section_id": "66d33c2f-f953-4086-ac78-78106d5a5928",
+      "product_id": "1f06c7d0-7213-4e48-a708-2c90398aa2a0",
+      "position": 0
+    },
+    {
+      "section_id": "3e261eed-ef20-4cbb-bd6c-90740e576098",
+      "product_id": "86d86e4d-a9bb-4c7e-83bf-8360bbc6529f",
+      "position": 0
+    },
+    {
+      "section_id": "66d33c2f-f953-4086-ac78-78106d5a5928",
+      "product_id": "cfa69031-7d68-40bf-9beb-aacab8485a5e",
+      "position": 0
+    },
+    {
+      "section_id": "66d33c2f-f953-4086-ac78-78106d5a5928",
+      "product_id": "51aeeabf-67c3-4628-bdf8-2fd5e35bf640",
+      "position": 0
+    },
+    {
+      "section_id": "3e261eed-ef20-4cbb-bd6c-90740e576098",
+      "product_id": "a361e2a4-c7cf-44a0-88af-1719b8805492",
+      "position": 0
+    },
+    {
+      "section_id": "66d33c2f-f953-4086-ac78-78106d5a5928",
+      "product_id": "737cdaa0-05b5-4e7c-a307-f12e88ea6c10",
+      "position": 0
+    },
+    {
+      "section_id": "908c13bf-6976-47c4-9435-a54ddb72b5c9",
+      "product_id": "24adf9ed-59ad-4677-b7a0-e031c45780e8",
+      "position": 0
+    },
+    {
+      "section_id": "908c13bf-6976-47c4-9435-a54ddb72b5c9",
+      "product_id": "d272ccc0-44b0-4919-ae7d-155de3872254",
+      "position": 0
+    }
+  ]
+}

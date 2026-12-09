@@ -10,6 +10,7 @@ export const OverviewPage = React.lazy(() => import('./pages/OverviewPage'));
 export const ProductsPage = React.lazy(() => import('./pages/products/ProductsPage'));
 export const ProductFormPage = React.lazy(() => import('./pages/products/ProductFormPage'));
 export const BrandsPage = React.lazy(() => import('./pages/BrandsPage'));
+export const BrandProductsPage = React.lazy(() => import('./pages/brands/BrandProductsPage'));
 export const OrdersPage = React.lazy(() => import('./pages/orders/OrdersPage'));
 export const OrderDetailPage = React.lazy(() => import('./pages/orders/OrderDetailPage'));
 export const SettingsPage = React.lazy(() => import('./pages/SettingsPage'));
@@ -47,6 +48,11 @@ export const adminRoutes = [
     path: 'brands',
     titleKey: 'brands',
     Component: BrandsPage,
+  },
+  {
+    path: 'brands/:brandSlug',
+    titleKey: 'brandProducts',
+    Component: BrandProductsPage,
   },
   {
     path: 'orders',

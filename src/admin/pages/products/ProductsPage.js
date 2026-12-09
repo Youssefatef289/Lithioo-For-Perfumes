@@ -11,8 +11,6 @@ import {
   FiTag,
   FiPause,
   FiPlay,
-  FiCheck,
-  FiX,
 } from 'react-icons/fi';
 import { useAdminLang } from '../../contexts/AdminLangContext';
 import { useToast } from '../../components/ui/Toast';
@@ -22,128 +20,22 @@ import { BRAND_LOGOS } from '../../../data/brands';
 import {
   fetchSections,
   fetchOffers,
-  createOffer,
   updateOffer,
   deleteOffer,
-  setSectionProducts,
 } from '../../../services/sections';
 import { subscribeToProducts } from '../../../services/products';
+import InlinePriceCell from '../../components/InlinePriceCell';
+import OfferFormModal from '../../components/OfferFormModal';
 import {
   Button,
   Input,
-  Textarea,
   Select,
   Switch,
   DataTable,
   ConfirmDialog,
   Tabs,
   Badge,
-  Modal,
-  ImageUploader,
 } from '../../components/ui';
-
-function InlinePriceCell({ product, currencyLabel, language, toast, onUpdated }) {
-  const [isEditing, setIsEditing] = useState(false);
-  const [priceVal, setPriceVal] = useState(product.base_price ?? '');
-  const [saving, setSaving] = useState(false);
-
-  useEffect(() => {
-    setPriceVal(product.base_price ?? '');
-  }, [product.base_price]);
-
-  const handleSave = async (e) => {
-    if (e) {
-      e.preventDefault();
-      e.stopPropagation();
-    }
-    const num = Number(priceVal);
-    if (isNaN(num) || num < 0) return;
-    setSaving(true);
-    try {
-      if (isSupabaseConfigured) {
-        const { error } = await supabase
-          .from('products')
-          .update({ base_price: num })
-          .eq('id', product.id);
-        if (error) throw error;
-      }
-      onUpdated({ ...product, base_price: num });
-      setIsEditing(false);
-      toast?.({
-        message: language === 'ar' ? 'تم تحديث السعر بنجاح' : 'Price updated successfully',
-        type: 'success',
-      });
-    } catch (err) {
-      console.error('Quick price update error:', err);
-      toast?.({ message: err.message || 'Error updating price', type: 'error' });
-    } finally {
-      setSaving(false);
-    }
-  };
-
-  if (isEditing) {
-    return (
-      <div className="flex items-center gap-1" onClick={(e) => e.stopPropagation()}>
-        <input
-          type="number"
-          value={priceVal}
-          onChange={(e) => setPriceVal(e.target.value)}
-          onKeyDown={(e) => {
-            if (e.key === 'Enter') handleSave(e);
-            if (e.key === 'Escape') setIsEditing(false);
-          }}
-          autoFocus
-          className="w-20 rounded border border-brand px-1.5 py-0.5 text-xs font-semibold text-neutral-900 focus:outline-none dark:bg-neutral-800 dark:text-white"
-        />
-        <button
-          type="button"
-          onClick={handleSave}
-          disabled={saving}
-          className="rounded bg-brand p-1 text-white hover:bg-brand-dark"
-          title={language === 'ar' ? 'حفظ السعر' : 'Save Price'}
-        >
-          <FiCheck size={12} />
-        </button>
-        <button
-          type="button"
-          onClick={() => setIsEditing(false)}
-          className="rounded bg-neutral-200 p-1 text-neutral-600 hover:bg-neutral-300 dark:bg-neutral-700 dark:text-neutral-300"
-          title={language === 'ar' ? 'إلغاء' : 'Cancel'}
-        >
-          <FiX size={12} />
-        </button>
-      </div>
-    );
-  }
-
-  return (
-    <div
-      className="group flex cursor-pointer items-center gap-1.5"
-      onClick={() => setIsEditing(true)}
-      title={language === 'ar' ? 'انقر لتعديل السعر مباشرة' : 'Click to edit price directly'}
-    >
-      <div className="flex flex-col">
-        {product.sale_price ? (
-          <div className="flex items-center gap-1.5">
-            <span className="font-bold text-brand">
-              {Number(product.sale_price).toLocaleString()} {currencyLabel}
-            </span>
-            <span className="text-xs text-neutral-400 line-through">
-              {Number(product.base_price).toLocaleString()}
-            </span>
-          </div>
-        ) : (
-          <span className="font-semibold text-neutral-900 dark:text-white">
-            {product.base_price ? `${Number(product.base_price).toLocaleString()} ${currencyLabel}` : '—'}
-          </span>
-        )}
-      </div>
-      <span className="text-neutral-400 opacity-0 transition-opacity group-hover:opacity-100">
-        <FiEdit2 size={12} />
-      </span>
-    </div>
-  );
-}
 
 export default function ProductsPage() {
   const { t, language, isRTL } = useAdminLang();
@@ -169,21 +61,6 @@ export default function ProductsPage() {
   // Offer Section Modal State
   const [offerModalOpen, setOfferModalOpen] = useState(false);
   const [editingOffer, setEditingOffer] = useState(null);
-  const [savingOffer, setSavingOffer] = useState(false);
-  const [offerForm, setOfferForm] = useState({
-    title_ar: '',
-    title_en: '',
-    description_ar: '',
-    description_en: '',
-    image_url: '',
-    section_id: '',
-    start_date: '',
-    end_date: '',
-    discount_percentage: '',
-    offer_link: '',
-    is_active: true,
-    selectedProductIds: [],
-  });
 
   // Deletion targets
   const [deleteProductTarget, setDeleteProductTarget] = useState(null);
@@ -340,7 +217,7 @@ export default function ProductsPage() {
       if (secs.includes('men')) res.men += 1;
       if (secs.includes('women')) res.women += 1;
       if (secs.includes('original') || secs.includes('new-luxury')) res.original += 1;
-      if (secs.includes('oriental') || secs.includes('eastern')) res.oriental += 1;
+      if (secs.includes('oriental') || secs.includes('eastern') || secs.includes('special')) res.oriental += 1;
       if (secs.includes('variety') || secs.includes('miscellaneous') || secs.includes('new-diverse')) res.variety += 1;
     });
 
@@ -369,7 +246,7 @@ export default function ProductsPage() {
         if (activeTab === 'original') {
           if (!secs.includes('original') && !secs.includes('new-luxury')) return false;
         } else if (activeTab === 'oriental') {
-          if (!secs.includes('oriental') && !secs.includes('eastern')) return false;
+          if (!secs.includes('oriental') && !secs.includes('eastern') && !secs.includes('special')) return false;
         } else if (activeTab === 'variety') {
           if (!secs.includes('variety') && !secs.includes('miscellaneous') && !secs.includes('new-diverse')) return false;
         } else if (!secs.includes(activeTab)) {
@@ -475,85 +352,9 @@ export default function ProductsPage() {
 
   // --- Offers Management ---
   const handleOpenOfferModal = (offer = null) => {
-    if (offer) {
-      setEditingOffer(offer);
-      setOfferForm({
-        title_ar: offer.title_ar || '',
-        title_en: offer.title_en || '',
-        description_ar: offer.description_ar || '',
-        description_en: offer.description_en || '',
-        image_url: offer.image_url || '',
-        section_id: offer.section_id || '',
-        start_date: offer.start_date ? offer.start_date.slice(0, 10) : '',
-        end_date: offer.end_date ? offer.end_date.slice(0, 10) : '',
-        discount_percentage: offer.discount_percentage ? String(offer.discount_percentage) : '',
-        offer_link: offer.offer_link || '',
-        is_active: offer.is_active !== false,
-        selectedProductIds: [],
-      });
-    } else {
-      setEditingOffer(null);
-      setOfferForm({
-        title_ar: '',
-        title_en: '',
-        description_ar: '',
-        description_en: '',
-        image_url: '',
-        section_id: sections[0]?.id || '',
-        start_date: new Date().toISOString().slice(0, 10),
-        end_date: '',
-        discount_percentage: '',
-        offer_link: '',
-        is_active: true,
-        selectedProductIds: [],
-      });
-    }
+    setEditingOffer(offer);
     setOfferModalOpen(true);
     setShowNewMenu(false);
-  };
-
-  const handleSaveOffer = async (e) => {
-    e.preventDefault();
-    if (!offerForm.title_ar && !offerForm.title_en) {
-      toast({ message: language === 'ar' ? 'عنوان العرض مطلوب' : 'Offer title is required', type: 'warning' });
-      return;
-    }
-    setSavingOffer(true);
-
-    try {
-      const payload = {
-        title_ar: offerForm.title_ar || offerForm.title_en,
-        title_en: offerForm.title_en || offerForm.title_ar,
-        description_ar: offerForm.description_ar || null,
-        description_en: offerForm.description_en || null,
-        image_url: offerForm.image_url || null,
-        section_id: offerForm.section_id || null,
-        start_date: offerForm.start_date ? new Date(offerForm.start_date).toISOString() : null,
-        end_date: offerForm.end_date ? new Date(offerForm.end_date).toISOString() : null,
-        discount_percentage: offerForm.discount_percentage ? Number(offerForm.discount_percentage) : null,
-        offer_link: offerForm.offer_link || null,
-        is_active: offerForm.is_active,
-      };
-
-      if (editingOffer) {
-        await updateOffer(editingOffer.id, payload);
-        toast({ message: language === 'ar' ? 'تم تحديث قسم العرض' : 'Offer section updated', type: 'success' });
-      } else {
-        await createOffer(payload);
-        if (offerForm.selectedProductIds.length > 0 && offerForm.section_id) {
-          await setSectionProducts(offerForm.section_id, offerForm.selectedProductIds);
-        }
-        toast({ message: language === 'ar' ? 'تم إنشاء قسم العرض بنجاح' : 'Offer section created', type: 'success' });
-      }
-
-      setOfferModalOpen(false);
-      await loadData();
-    } catch (err) {
-      console.error('Error saving offer:', err);
-      toast({ message: err.message || t.common.error, type: 'error' });
-    } finally {
-      setSavingOffer(false);
-    }
   };
 
   const handleToggleOfferActive = async (offer) => {
@@ -928,174 +729,17 @@ export default function ProductsPage() {
         </div>
       )}
 
-      {/* Offer Section Modal (Create / Edit) */}
-      <Modal
-        isOpen={offerModalOpen}
+      {/* Shared Offer Modal (Create / Edit) */}
+      <OfferFormModal
+        open={offerModalOpen}
         onClose={() => setOfferModalOpen(false)}
-        title={editingOffer ? t.products.editOffer || 'Edit Offer' : t.products.createOffer || 'Add Offer Section'}
-        size="lg"
-      >
-        <form onSubmit={handleSaveOffer} className="space-y-4">
-          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
-            <Input
-              label={t.products.offerTitleAr || 'Offer Title (Arabic)'}
-              value={offerForm.title_ar}
-              onChange={(e) => setOfferForm((p) => ({ ...p, title_ar: e.target.value }))}
-              dir="rtl"
-              required
-            />
-            <Input
-              label={t.products.offerTitleEn || 'Offer Title (English)'}
-              value={offerForm.title_en}
-              onChange={(e) => setOfferForm((p) => ({ ...p, title_en: e.target.value }))}
-            />
-          </div>
-
-          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
-            <Textarea
-              label={t.products.offerDescAr || 'Description (Arabic)'}
-              rows={2}
-              value={offerForm.description_ar}
-              onChange={(e) => setOfferForm((p) => ({ ...p, description_ar: e.target.value }))}
-              dir="rtl"
-            />
-            <Textarea
-              label={t.products.offerDescEn || 'Description (English)'}
-              rows={2}
-              value={offerForm.description_en}
-              onChange={(e) => setOfferForm((p) => ({ ...p, description_en: e.target.value }))}
-            />
-          </div>
-
-          {/* Banner Image Upload to Storage 'products' */}
-          <ImageUploader
-            label={language === 'ar' ? 'صورة بانر العرض (Supabase products)' : 'Offer Banner Image (products bucket)'}
-            value={offerForm.image_url}
-            onChange={async (file, preview) => {
-              if (file && isSupabaseConfigured) {
-                const ext = file.name.split('.').pop();
-                const path = `offer-${Date.now()}.${ext}`;
-                let res = await supabase.storage.from('products').upload(path, file);
-                let bName = 'products';
-                if (res.error) {
-                  res = await supabase.storage.from('product-images').upload(path, file);
-                  bName = 'product-images';
-                }
-                if (!res.error) {
-                  const { data } = supabase.storage.from(bName).getPublicUrl(path);
-                  setOfferForm((p) => ({ ...p, image_url: data?.publicUrl }));
-                  return;
-                }
-              }
-              setOfferForm((p) => ({ ...p, image_url: preview || '' }));
-            }}
-            onDelete={() => setOfferForm((p) => ({ ...p, image_url: '' }))}
-          />
-          <Input
-            placeholder="Or paste banner image URL"
-            value={offerForm.image_url}
-            onChange={(e) => setOfferForm((p) => ({ ...p, image_url: e.target.value }))}
-            className="text-xs"
-          />
-
-          <div className="grid grid-cols-1 gap-4 sm:grid-cols-3">
-            <Input
-              label={t.products.discountPercent || 'Discount (%)'}
-              type="number"
-              min="0"
-              max="100"
-              value={offerForm.discount_percentage}
-              onChange={(e) => setOfferForm((p) => ({ ...p, discount_percentage: e.target.value }))}
-              placeholder="20"
-            />
-            <Input
-              label={t.products.startDate || 'Start Date'}
-              type="date"
-              value={offerForm.start_date}
-              onChange={(e) => setOfferForm((p) => ({ ...p, start_date: e.target.value }))}
-            />
-            <Input
-              label={t.products.endDate || 'End Date'}
-              type="date"
-              value={offerForm.end_date}
-              onChange={(e) => setOfferForm((p) => ({ ...p, end_date: e.target.value }))}
-            />
-          </div>
-
-          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
-            <Select
-              label={language === 'ar' ? 'القسم المرتبط' : 'Associated Section'}
-              value={offerForm.section_id}
-              onChange={(e) => setOfferForm((p) => ({ ...p, section_id: e.target.value }))}
-            >
-              <option value="">{language === 'ar' ? 'بدون قسم محدد' : 'None / Standalone'}</option>
-              {sections.map((s) => (
-                <option key={s.id} value={s.id}>
-                  {language === 'ar' && s.name_ar ? s.name_ar : s.name_en}
-                </option>
-              ))}
-            </Select>
-
-            <Input
-              label={t.products.offerLink || 'Campaign Link (Optional)'}
-              value={offerForm.offer_link}
-              onChange={(e) => setOfferForm((p) => ({ ...p, offer_link: e.target.value }))}
-              placeholder="https://..."
-            />
-          </div>
-
-          {/* Product checklist if creating a new section */}
-          {!editingOffer && (
-            <div className="rounded-xl border border-neutral-200 p-3 dark:border-neutral-800 space-y-2">
-              <label className="text-xs font-bold text-neutral-700 dark:text-neutral-300">
-                {t.products.productsIncluded || (language === 'ar' ? 'المنتجات المشمولة في هذا العرض' : 'Products Included')}
-              </label>
-              <div className="max-h-36 overflow-y-auto divide-y divide-neutral-100 dark:divide-neutral-800">
-                {products.slice(0, 30).map((prod) => {
-                  const isChecked = offerForm.selectedProductIds.includes(prod.id);
-                  return (
-                    <label
-                      key={prod.id}
-                      className="flex cursor-pointer items-center justify-between py-1.5 text-xs text-neutral-700 hover:text-brand dark:text-neutral-300"
-                    >
-                      <span>{prod.name_en} {prod.name_ar ? `(${prod.name_ar})` : ''}</span>
-                      <input
-                        type="checkbox"
-                        checked={isChecked}
-                        onChange={() => {
-                          setOfferForm((p) => ({
-                            ...p,
-                            selectedProductIds: isChecked
-                              ? p.selectedProductIds.filter((x) => x !== prod.id)
-                              : [...p.selectedProductIds, prod.id],
-                          }));
-                        }}
-                        className="rounded text-brand focus:ring-brand"
-                      />
-                    </label>
-                  );
-                })}
-              </div>
-            </div>
-          )}
-
-          <div className="flex items-center justify-between pt-2">
-            <Switch
-              label={language === 'ar' ? 'نشط الآن' : 'Active'}
-              checked={offerForm.is_active}
-              onChange={(val) => setOfferForm((p) => ({ ...p, is_active: val }))}
-            />
-            <div className="flex gap-2">
-              <Button type="button" variant="outline" onClick={() => setOfferModalOpen(false)}>
-                {t.common.cancel}
-              </Button>
-              <Button type="submit" variant="primary" loading={savingOffer}>
-                {t.common.save}
-              </Button>
-            </div>
-          </div>
-        </form>
-      </Modal>
+        offer={editingOffer}
+        defaultSectionId={sections[0]?.id || ''}
+        brands={brands}
+        sections={sections}
+        products={products}
+        onSaved={loadData}
+      />
 
       {/* Product Delete Confirm */}
       <ConfirmDialog

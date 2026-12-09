@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
-import { useParams, useNavigate, Link } from 'react-router-dom';
-import { FiArrowLeft, FiArrowRight, FiSave, FiCheck } from 'react-icons/fi';
+import { useParams, useNavigate, useSearchParams, Link } from 'react-router-dom';
+import { FiArrowLeft, FiArrowRight, FiSave, FiCheck, FiLock } from 'react-icons/fi';
 import { useAdminLang } from '../../contexts/AdminLangContext';
 import { useToast } from '../../components/ui/Toast';
 import { supabase, isSupabaseConfigured } from '../../../lib/supabaseClient';
@@ -20,13 +20,23 @@ import {
 export default function ProductFormPage() {
   const { id } = useParams();
   const navigate = useNavigate();
+  const [searchParams] = useSearchParams();
   const { t, isRTL, language } = useAdminLang();
   const toast = useToast();
+
+  // Optional presets coming from the Brand products page
+  const brandParam = searchParams.get('brand') || '';
+  const sectionParam = searchParams.get('section') || '';
+  const rawReturnTo = searchParams.get('returnTo') || '';
+  const returnTo = rawReturnTo.startsWith('/admin/') ? rawReturnTo : '';
+  const backTo = returnTo || '/admin/products';
 
   const isEditing = Boolean(id && id !== 'new');
   const [activeTab, setActiveTab] = useState('general');
   const [loading, setLoading] = useState(isEditing);
   const [saving, setSaving] = useState(false);
+  const [brandLocked, setBrandLocked] = useState(Boolean(brandParam));
+  const [prefilledBrandName, setPrefilledBrandName] = useState('');
 
   // Lookups
   const [brands, setBrands] = useState([]);
@@ -97,6 +107,34 @@ export default function ProductFormPage() {
         if (sectionRes) setSections(sectionRes);
         if (catRes.data) setCategories(catRes.data);
 
+        // Preset brand + section when arriving from the Brand products page.
+        if (!isEditing && brandParam) {
+          const match = (brandRes.data || []).find(
+            (b) =>
+              b.slug === brandParam ||
+              b.id === brandParam ||
+              String(b.name_en || '').toLowerCase() === brandParam.toLowerCase()
+          );
+          if (match) {
+            setFormData((prev) => ({ ...prev, brand_id: match.id }));
+            setCustomBrandName(match.name_en || '');
+            setPrefilledBrandName(match.name_en || '');
+          } else {
+            setPrefilledBrandName(brandParam);
+          }
+        }
+
+        if (!isEditing && sectionParam) {
+          const match = (sectionRes || []).find(
+            (s) => s.slug === sectionParam || s.id === sectionParam
+          );
+          if (match) {
+            setSelectedSectionIds((prev) =>
+              prev.includes(match.id) ? prev : [...prev, match.id]
+            );
+          }
+        }
+
         if (isEditing) {
           // Fetch existing product
           const { data: prod } = await supabase
@@ -150,9 +188,14 @@ export default function ProductFormPage() {
               .select('section_id')
               .eq('product_id', prod.id);
 
-            const initialSecs = (sps || []).map((sp) => sp.section_id);
-            if (prod.section_id && !initialSecs.includes(prod.section_id)) {
-              initialSecs.push(prod.section_id);
+            // Keep the product's primary section first so saving an edit
+            // does not move it back to a legacy secondary section.
+            const initialSecs = [];
+            if (prod.section_id) initialSecs.push(prod.section_id);
+            for (const sp of sps || []) {
+              if (sp.section_id && !initialSecs.includes(sp.section_id)) {
+                initialSecs.push(sp.section_id);
+              }
             }
             setSelectedSectionIds(initialSecs);
 
@@ -176,7 +219,7 @@ export default function ProductFormPage() {
       }
     }
     init();
-  }, [id, isEditing]);
+  }, [id, isEditing, brandParam, sectionParam]);
 
   const handleChange = (field, val) => {
     setFormData((prev) => {
@@ -240,7 +283,7 @@ export default function ProductFormPage() {
           type: 'success',
         });
         if (shouldExit || !isEditing) {
-          navigate('/admin/products');
+          navigate(backTo);
         }
         return;
       }
@@ -373,7 +416,7 @@ export default function ProductFormPage() {
       });
 
       if (shouldExit || !isEditing) {
-        navigate('/admin/products');
+        navigate(backTo);
       }
     } catch (err) {
       console.error('Failed to save product:', err);
@@ -390,6 +433,10 @@ export default function ProductFormPage() {
     { key: 'media', label: t.products.tabMedia || (language === 'ar' ? 'الصور والميديا' : 'Media') },
     { key: 'visibility', label: t.products.tabVisibility || (language === 'ar' ? 'المخزون والحالة' : 'Inventory & Status') },
   ];
+
+  const lockedBrandName =
+    brands.find((b) => b.id === formData.brand_id)?.name_en || prefilledBrandName;
+  const isBrandLocked = brandLocked && !isEditing;
 
   if (loading) {
     return (
@@ -414,7 +461,7 @@ export default function ProductFormPage() {
       <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
         <div className="flex items-center gap-3">
           <Link
-            to="/admin/products"
+            to={backTo}
             className="rounded-xl border border-neutral-200 p-2 text-neutral-600 hover:bg-neutral-100 dark:border-neutral-800 dark:text-neutral-400"
           >
             {isRTL ? <FiArrowRight size={18} /> : <FiArrowLeft size={18} />}
@@ -489,6 +536,32 @@ export default function ProductFormPage() {
                 }}
                 hint="Unique identifier used in URLs"
               />
+              {isBrandLocked && (
+                <div className="flex flex-col gap-2 rounded-xl border border-brand/40 bg-brand/5 px-4 py-3 sm:col-span-2 sm:flex-row sm:items-center sm:justify-between">
+                  <div className="flex items-start gap-2">
+                    <FiLock size={16} className="mt-0.5 shrink-0 text-brand" />
+                    <div>
+                      <p className="text-sm font-semibold text-brand">
+                        {language === 'ar'
+                          ? `المنتج سيُضاف إلى براند: ${lockedBrandName || '—'}`
+                          : `This product will be added to brand: ${lockedBrandName || '—'}`}
+                      </p>
+                      <p className="text-xs text-neutral-500 dark:text-neutral-400">
+                        {language === 'ar'
+                          ? 'البراند مُختار مسبقاً من صفحة البراند. اضغط "تغيير" لتعديله.'
+                          : 'Preselected from the brand page. Click "Change" to edit it.'}
+                      </p>
+                    </div>
+                  </div>
+                  <button
+                    type="button"
+                    onClick={() => setBrandLocked(false)}
+                    className="self-start text-xs font-semibold text-brand hover:underline sm:self-auto"
+                  >
+                    {language === 'ar' ? 'تغيير' : 'Change'}
+                  </button>
+                </div>
+              )}
               <div className="flex flex-col gap-1.5">
                 <div className="flex items-center justify-between">
                   <label className="text-sm font-semibold text-neutral-800 dark:text-neutral-200">
@@ -496,6 +569,7 @@ export default function ProductFormPage() {
                   </label>
                   <button
                     type="button"
+                    disabled={isBrandLocked}
                     onClick={() => {
                       const nextMode = !customBrandMode;
                       setCustomBrandMode(nextMode);
@@ -504,7 +578,7 @@ export default function ProductFormPage() {
                         if (currentBrand) setCustomBrandName(currentBrand.name_en);
                       }
                     }}
-                    className="text-xs font-semibold text-brand hover:underline"
+                    className="text-xs font-semibold text-brand hover:underline disabled:cursor-not-allowed disabled:opacity-40"
                   >
                     {customBrandMode
                       ? (language === 'ar' ? '← اختيار من القائمة' : '← Select from list')
@@ -536,6 +610,7 @@ export default function ProductFormPage() {
                 ) : (
                   <Select
                     value={formData.brand_id}
+                    disabled={isBrandLocked}
                     onChange={(e) => {
                       if (e.target.value === '__NEW__') {
                         setCustomBrandMode(true);
@@ -878,7 +953,7 @@ export default function ProductFormPage() {
       {/* Bottom Sticky Action Bar */}
       <div className="sticky bottom-4 z-20 flex items-center justify-between rounded-2xl border border-neutral-200/80 bg-white/95 p-4 shadow-lg backdrop-blur dark:border-neutral-800 dark:bg-neutral-900/95">
         <Link
-          to="/admin/products"
+          to={backTo}
           className="rounded-xl border border-neutral-200 px-4 py-2 text-sm font-medium text-neutral-600 hover:bg-neutral-100 dark:border-neutral-800 dark:text-neutral-300 dark:hover:bg-neutral-800"
         >
           {language === 'ar' ? 'إلغاء ورجوع' : 'Cancel & Back'}
